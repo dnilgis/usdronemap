@@ -141,3 +141,31 @@ test('pages with claim links stay under 150 KB', () => {
     assert.ok(fs.statSync(path.join(ROOT, f)).size < 150000, `${f} is ${fs.statSync(path.join(ROOT, f)).size} bytes`);
   }
 });
+
+test('verify.html: the FAQ markup for search engines says what the visible FAQ says', () => {
+  const s = read('verify.html');
+  const ld = JSON.parse(s.match(/<script type="application\/ld\+json">(\{"@context":"https:\/\/schema.org","@type":"FAQPage".*?)<\/script>/)[1]);
+  const visible = {};
+  for (const m of s.matchAll(/<button class="faq-question">([^<]+)<svg[\s\S]*?<div class="faq-answer">([^<]+)<\/div>/g)) visible[m[1].trim()] = m[2].trim();
+  const appear = ld.mainEntity.find(q => q.name === 'When will my listing appear?');
+  assert.ok(appear.acceptedAnswer.text.startsWith('Usually within a day'), appear.acceptedAnswer.text);
+  assert.equal(appear.acceptedAnswer.text, visible['When will my listing appear?']);
+  assert.ok(!/Immediately/.test(s));
+});
+
+test('verified-partners.html makes no claim the verification step cannot back', () => {
+  const s = read('verified-partners.html');
+  assert.ok(!/We confirm an active Part 107|reached every partner|independently (verified|confirmed)|friends and family|Part 107 confirmed|top of every directory search/i.test(s));
+  assert.ok(s.includes('We check the FAA registration or Part 107 number you send'));
+});
+
+test('pages whose address carries a listing id keep it out of analytics', () => {
+  for (const f of ['pilot.html', 'claim.html']) {
+    const s = read(f);
+    assert.ok(s.includes("gtag('config','G-WX7S46H7W1',{page_location:location.origin+location.pathname})"), `${f}: page_location without the query`);
+    assert.ok(s.includes('<meta name="referrer" content="strict-origin">'), `${f}: links out send only the site`);
+    assert.equal((s.match(/gtag\('config'/g) || []).length, 1, f);
+  }
+  // Old ?id= profile links keep working: the profile page still reads the id from the query.
+  assert.ok(read('pilot.html').includes("new URLSearchParams(location.search).get('id')"));
+});

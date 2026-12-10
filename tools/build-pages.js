@@ -36,13 +36,15 @@ const STATUS_LABEL = { verified: 'Verified partner', faa: 'FAA registered', list
 const STATUS_CODE = { verified: 'v', faa: 'f', listed: 'l', unverified: 'u' };
 
 // claim: the page lists operators, so it loads assets/claim.js, which adds the "Claim it" link to each card or row.
-function shell({ title, description, canonical, jsonld, body, depth = 1, head = '', claim = false }) {
+// bare: the page address carries a listing id (pilot.html?id=), so analytics gets the address without the query and
+// links out of the page send only the site as referrer. The id never reaches analytics.
+function shell({ title, description, canonical, jsonld, body, depth = 1, head = '', claim = false, bare = false }) {
   const up = '../'.repeat(depth);
   return `<!DOCTYPE html>
 <html lang="en">
 <head>
 <script async src="https://www.googletagmanager.com/gtag/js?id=${GA}"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('consent','default',{'analytics_storage':'denied'});gtag('js',new Date());gtag('config','${GA}');</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('consent','default',{'analytics_storage':'denied'});gtag('js',new Date());gtag('config','${GA}'${bare ? ",{page_location:location.origin+location.pathname}" : ''});</script>${bare ? '\n<meta name="referrer" content="strict-origin">' : ''}
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(title)}</title>
@@ -292,7 +294,7 @@ card.innerHTML='<table style="width:100%;border-collapse:collapse">'+rows.map(fu
 +'<p style="margin-top:12px;font-size:.85rem;color:#666">'+(p.status==='v'?'Is this your business? <a href="'+fix+'">Ask us to update or remove it</a>.':UDMClaim.line(UDMClaim.href(p.id,''),'profile')+' or <a href="'+fix+'">ask us to fix or remove it</a>.')+'</p>';
 }).catch(function(){document.getElementById('pCard').innerHTML='<p>Could not load listings. Please refresh.</p>'});})();
 </script>`;
-  return shell({ title: 'Drone Operator Profile | US Drone Map', description: 'Drone operator profile on US Drone Map.', canonical: `${BASE}/directory.html`, jsonld: [], body, depth: 0, head: '<meta name="robots" content="noindex, follow">\n' });
+  return shell({ title: 'Drone Operator Profile | US Drone Map', description: 'Drone operator profile on US Drone Map.', canonical: `${BASE}/directory.html`, jsonld: [], body, depth: 0, head: '<meta name="robots" content="noindex, follow">\n', bare: true });
 }
 
 // The Verified upgrade is the existing Stripe payment link on verify.html; claim.html reuses it and its price.
@@ -385,7 +387,7 @@ location.href='mailto:contact@usdronemap.com?subject='+encodeURIComponent('Claim
 $('cCopy').addEventListener('click',function(){var t=$('cText');t.select();try{navigator.clipboard.writeText(t.value)}catch(e){try{document.execCommand('copy')}catch(x){}}this.textContent='Copied'});
 })();
 </script>`;
-  return shell({ title: 'Claim Your Listing | US Drone Map', description: 'Claim your drone business listing on US Drone Map: show your own phone, website and services with the Verified partner badge.', canonical: `${BASE}/claim.html`, jsonld: [], body, depth: 0, head: '<meta name="robots" content="noindex, follow">\n' });
+  return shell({ title: 'Claim Your Listing | US Drone Map', description: 'Claim your drone business listing on US Drone Map: show your own phone, website and services with the Verified partner badge.', canonical: `${BASE}/claim.html`, jsonld: [], body, depth: 0, head: '<meta name="robots" content="noindex, follow">\n', bare: true });
 }
 
 function main() {

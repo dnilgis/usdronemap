@@ -187,6 +187,9 @@ test('profile page carries a claim link with its id; a verified profile does not
   const { page, errors, close } = await open(`pilot.html?id=${encodeURIComponent(p.id)}`, 390);
   await page.waitForSelector('#pCard table');
   assert.equal(await page.getAttribute('#pCard a.claim-link', 'href'), 'claim.html#id=' + encodeURIComponent(p.id));
+  const cfg = await page.evaluate(() => JSON.stringify([...window.dataLayer].filter(x => x && x[0] === 'config')));
+  assert.ok(cfg.includes('page_location') && !cfg.includes(p.id) && !cfg.includes('?'), cfg);
+  assert.equal(await page.evaluate(() => document.querySelector('meta[name=referrer]').content), 'strict-origin');
   assert.deepStrictEqual(errors, []);
   await close();
   const o = await open(`pilot.html?id=${encodeURIComponent(v.id)}`, 390);
