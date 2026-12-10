@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-WX7S46H7W1"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('consent','default',{'analytics_storage':'denied'});gtag('js',new Date());gtag('config','G-WX7S46H7W1',{page_location:location.origin+location.pathname});</script>
+<meta name="referrer" content="strict-origin">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claim Your Listing | US Drone Map</title>
+<meta name="description" content="Claim your drone business listing on US Drone Map: show your own phone, website and services with the Verified partner badge.">
+<link rel="canonical" href="https://usdronemap.com/claim.html">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://usdronemap.com/claim.html">
+<meta property="og:title" content="Claim Your Listing | US Drone Map">
+<meta property="og:description" content="Claim your drone business listing on US Drone Map: show your own phone, website and services with the Verified partner badge.">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='14' fill='%23f97316'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/state.css">
+
+<meta name="robots" content="noindex, follow">
+</head>
+<body>
+<a href="#main" class="skip-link">Skip to main content</a>
+<header><div class="header-inner"><a href="index.html" class="logo">US<span>Drone</span>Map</a><nav><a href="index.html">Map</a><a href="directory.html">Directory</a><a href="ag-spraying.html">Ag Spraying</a><a href="deer-recovery.html">Deer Recovery</a><a href="verify.html" class="nav-cta">Get Verified</a></nav><button class="nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false" aria-controls="navMobile"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg></button></div></header>
+<nav class="nav-mobile" id="navMobile" aria-label="Menu"><a href="index.html">Map</a><a href="directory.html">Directory</a><a href="ag-spraying.html">Ag Spraying</a><a href="deer-recovery.html">Deer Recovery</a><a href="pet-recovery.html">Pet Recovery</a><a href="models/">Drone models</a><a href="about.html">About the data</a><a href="verify.html" class="nav-cta">Get Verified</a></nav>
+<main id="main"><section class="hero"><div class="hero-inner"><div class="hero-badge">&#10003; Claim your listing</div><h1>Is this your business?</h1><p>Claim your US Drone Map listing to show your own phone, website and services, with the Verified partner badge.</p></div></section>
+<section><div class="section-inner claim-wrap">
+<div class="lcard" id="cListing"><p>Loading the listing...</p></div>
+<div class="claim-grid">
+<div class="lcard claim-what"><h2>What Verified gets you</h2>
+<ul class="claim-list">
+<li><strong>The Verified partner badge</strong> on your listing in the directory, on the map, on your state page and on your profile.</li>
+<li><strong>Listed first.</strong> Verified partners sort to the top of your state page and the directory. When someone sorts by distance, partners within 150 miles come first.</li>
+<li><strong>A gold pin</strong> on the map instead of a grey one.</li>
+<li><strong>Your own details:</strong> the phone, website and services you give us, shown as you want them. Email us any change and we update it.</li>
+</ul>
+<p class="claim-price">$149<span>/year</span></p>
+<p class="note">The same Verified plan as <a href="verify.html">Get Verified</a>. No commissions or booking fees. Cancel anytime. Verified does not promise calls or a place in Google results.</p>
+</div>
+<div class="lcard claim-form-card">
+<h2><span class="claim-step">1</span> Tell us it is yours</h2>
+<form id="claimForm" novalidate>
+<input type="hidden" id="cId" name="listing">
+<label for="cName">Business name</label><input id="cName" name="name" autocomplete="organization" required maxlength="120">
+<div id="cWhereRow" hidden><label for="cWhere">City and state of your listing</label><input id="cWhere" name="where" maxlength="80"></div>
+<label for="cEmail">Contact email</label><input id="cEmail" name="email" type="email" autocomplete="email" required maxlength="160">
+<p class="hint">Only for us to reach you about this claim. It is never shown on the site unless you ask us to show it.</p>
+<label for="cPhone">Phone to show on your listing <span class="opt">(optional)</span></label><input id="cPhone" name="phone" type="tel" autocomplete="tel" maxlength="40">
+<label for="cProof">Proof: FAA registration (N-number) or Part 107 certificate number</label><input id="cProof" name="proof" required maxlength="80">
+<p class="hint">We check it before we turn on Verified.</p>
+<p class="claim-err" id="cErr" role="alert" hidden></p>
+<button type="submit" class="btn btn-primary claim-btn">Send my claim</button>
+<p class="hint">This opens your email app with the claim written out, addressed to contact@usdronemap.com. Nothing is sent until you press send there, and this site keeps no copy.</p>
+</form>
+<div id="cSent" hidden><p><strong>Your email app should be open with your claim.</strong> If it did not open, send this text to <a href="mailto:contact@usdronemap.com">contact@usdronemap.com</a>:</p><textarea id="cText" readonly rows="8"></textarea><button type="button" class="btn btn-secondary" id="cCopy">Copy the text</button></div>
+<h2 class="claim-h2b"><span class="claim-step">2</span> Pay for Verified</h2>
+<p>$149 a year through Stripe, the same checkout as Get Verified. Use the same email at checkout so we can match your payment to your claim. Your claim code is <strong id="cCode">...</strong>.</p>
+<a class="btn btn-primary claim-btn" id="cPay" href="https://buy.stripe.com/cNi28r8FVc616kb2WO1wY05" rel="noopener">Pay $149/year</a>
+<p class="hint">We turn on Verified once your proof checks out and the payment has gone through.</p>
+</div>
+</div>
+</div></section></main>
+<style>
+[hidden]{display:none!important}.claim-wrap{max-width:980px}.claim-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:20px}
+.claim-wrap h2{font-size:1.15rem;font-weight:800;margin-bottom:12px;text-align:left}
+.claim-list{list-style:none;padding:0}.claim-list li{padding:8px 0 8px 28px;position:relative;font-size:.93rem;color:#374151}
+.claim-list li::before{content:'\2713';position:absolute;left:0;top:9px;width:20px;height:20px;background:#dcfce7;color:#16a34a;border-radius:50%;font-size:.72rem;font-weight:800;display:flex;align-items:center;justify-content:center}
+.claim-price{font-size:2.6rem;font-weight:800;margin:12px 0 4px;line-height:1}.claim-price span{font-size:1rem;color:#666;font-weight:500}
+.claim-form-card label{display:block;font-size:.85rem;font-weight:600;margin:12px 0 4px}.claim-form-card .opt{font-weight:400;color:#888}
+.claim-form-card input,.claim-form-card textarea{width:100%;padding:10px 12px;border:1px solid #d1d5db;border-radius:8px;font:inherit;font-size:16px;background:#fff}
+.claim-form-card input:focus,.claim-form-card textarea:focus{outline:2px solid #f97316;border-color:#f97316}
+.claim-form-card .hint{font-size:.78rem;color:#777;margin-top:6px}.claim-err{color:#b91c1c;font-size:.85rem;margin-top:10px}
+.claim-btn{width:100%;margin-top:14px;justify-content:center;border:0;font:inherit;font-weight:700;cursor:pointer}
+.claim-wrap .note{text-align:left;margin:12px 0 0}.claim-wrap .note a,.claim-form-card p a{color:#c2410c}
+#cCopy{background:#f3f4f6;color:#1a1a1a;border:1px solid #e5e5e5;margin-top:10px;font:inherit;font-weight:600;cursor:pointer}.claim-h2b{margin-top:28px;padding-top:20px;border-top:1px solid #f0f0f0}
+.claim-step{display:inline-flex;width:26px;height:26px;border-radius:50%;background:#f97316;color:#fff;font-size:.85rem;align-items:center;justify-content:center;margin-right:6px;vertical-align:2px}
+#cSent{margin-top:12px;font-size:.9rem}#cSent textarea{margin:10px 0 0;font-size:.8rem}
+@media(max-width:760px){.claim-grid{grid-template-columns:1fr}}
+</style>
+<script src="assets/udm.js"></script>
+<script>
+(function(){
+var E=UDM.esc,$=function(i){return document.getElementById(i)},P=new URLSearchParams(location.hash.replace(/^#/,'')),row=null;
+function count(n,o){if(typeof window.gtag==='function')window.gtag('event',n,o||{})}
+// A random code joins the claim email to the Stripe payment. It is not tied to the listing in analytics.
+var A='ABCDEFGHJKMNPQRSTVWXYZ23456789',code='C';try{var b=new Uint8Array(7);crypto.getRandomValues(b);for(var i=0;i<7;i++)code+=A[b[i]%A.length]}catch(e){code+=Date.now().toString(36).toUpperCase().slice(-7)}
+$('cCode').textContent=code;$('cPay').href='https://buy.stripe.com/cNi28r8FVc616kb2WO1wY05?client_reference_id='+code;
+$('cPay').addEventListener('click',function(){count('claim_pay_click')});
+function show(p){var box=$('cListing');row=p;
+if(!p){$('cWhereRow').hidden=false;$('cWhere').required=true;box.innerHTML='<p><strong>Which listing?</strong> Find your business in the <a href="directory.html">directory</a> and tap "Claim it", or fill in the form with the city and state your listing shows.</p>';return}
+var st=UDM.STATUS[p.status]||UDM.STATUS.u;$('cId').value=p.id;$('cName').value=p.name;
+box.innerHTML='<p class="note" style="margin:0 0 4px">You are claiming</p><h3>'+E(p.name)+'<span class="st s-'+E(p.status)+'">'+E(st.label)+'</span></h3><div class="where">'+E((p.city?p.city+', ':'')+(UDM.STATE_NAMES[p.st]||p.st))+'</div><a class="more" href="'+E(UDM.profileUrl(p))+'">See the listing</a>';
+if(p.status==='v'){box.innerHTML+='<p style="margin-top:10px">This listing is already a Verified partner. If it is your business and you did not set that up, email <a href="mailto:contact@usdronemap.com">contact@usdronemap.com</a>.</p>';document.querySelector('.claim-grid').hidden=true}}
+UDM.load().then(function(d){var p=null,id=P.get('id');
+if(id)p=d.rows.find(function(r){return r.id===id})||null;
+else if(P.get('n')){var n=P.get('n'),c=P.get('c')||'',s=P.get('s');p=d.rows.find(function(r){return r.name===n&&r.city===c&&r.st===s})||null}
+show(p)}).catch(function(){show(null)});
+$('claimForm').addEventListener('submit',function(e){e.preventDefault();
+var f={name:$('cName').value.trim(),email:$('cEmail').value.trim(),phone:$('cPhone').value.trim(),proof:$('cProof').value.trim(),where:$('cWhere').value.trim()},err=[];
+if(!f.name)err.push('your business name');if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(f.email))err.push('a contact email');if(!f.proof)err.push('an FAA registration or Part 107 number');if(!row&&!f.where)err.push('the city and state');
+if(err.length){$('cErr').textContent='Please add '+err.join(', ')+'.';$('cErr').hidden=false;return}$('cErr').hidden=true;
+var lines=['Listing: '+(row?row.id+' (https://usdronemap.com/pilot.html?id='+encodeURIComponent(row.id)+')':'not picked; city and state: '+f.where),'Business name: '+f.name,'Contact email: '+f.email,'Phone to show: '+(f.phone||'(none)'),'Proof (FAA registration or Part 107 number): '+f.proof,'Claim code: '+code];
+var text=lines.join('\n');$('cText').value=text;$('cSent').hidden=false;
+count('claim_form_submit',{has_listing:row?'yes':'no'});
+location.href='mailto:contact@usdronemap.com?subject='+encodeURIComponent('Claim listing '+code+': '+f.name)+'&body='+encodeURIComponent(text);});
+$('cCopy').addEventListener('click',function(){var t=$('cText');t.select();try{navigator.clipboard.writeText(t.value)}catch(e){try{document.execCommand('copy')}catch(x){}}this.textContent='Copied'});
+})();
+</script>
+<div class="faa-disclaimer">Listings come from the FAA aircraft registry and public drone directories. Check Part 107 and Part 137 certificates before you hire. <a href="about.html">About the data</a></div>
+<footer><div class="footer-inner"><div>&copy; 2026 US Drone Map. Sister site of <a href="https://agsist.com">AGSIST</a>.</div><div class="footer-links"><a href="models/">Drone models</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="cookie-policy.html">Cookies</a><a href="mailto:contact@usdronemap.com">Contact</a></div></div></footer>
+<div class="cookie-consent" id="cookieConsent"><div class="cookie-consent-inner"><p>We use cookies to improve your experience. <a href="cookie-policy.html">Learn more</a></p><div class="cookie-consent-buttons"><button class="ccbtn btn-decline" id="cookieDecline">Decline</button><button class="ccbtn btn-accept" id="cookieAccept">Accept</button></div></div></div>
+<script>
+(function(){var K='usdm_cookie_consent';function get(){try{var d=JSON.parse(localStorage.getItem(K));return d&&d.version==='1'?d.accepted:null}catch(e){return null}}
+function set(a){try{localStorage.setItem(K,JSON.stringify({accepted:a,version:'1',timestamp:new Date().toISOString()}))}catch(e){}if(a&&window.gtag)gtag('consent','update',{analytics_storage:'granted'});document.getElementById('cookieConsent').classList.remove('show')}
+var c=get();if(c===null)document.getElementById('cookieConsent').classList.add('show');else if(c&&window.gtag)gtag('consent','update',{analytics_storage:'granted'});
+document.getElementById('cookieAccept').onclick=function(){set(true)};document.getElementById('cookieDecline').onclick=function(){set(false)};
+var t=document.getElementById('navToggle'),m=document.getElementById('navMobile');t.onclick=function(){var o=m.classList.toggle('open');t.setAttribute('aria-expanded',o)};})();
+</script>
+</body>
+</html>

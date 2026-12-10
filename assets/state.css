@@ -70,3 +70,7 @@ footer{background:#fff;border-top:1px solid #e5e5e5;padding:20px 24px}.footer-in
 .mtable tr:last-child td{border-bottom:0}
 .mtable a{color:#c2410c}
 @media (max-width:600px){.mtable{font-size:.82rem}.mtable td,.mtable th button{padding:8px}}
+.claim-line{display:block;margin-top:6px;font-size:.78rem;color:#888}
+.claim-link{color:#c2410c;font-weight:600;text-decoration:none}
+.claim-link:hover{text-decoration:underline}
+.mtable .claim-link{font-size:.75rem;font-weight:500;color:#9a3412;margin-left:4px}

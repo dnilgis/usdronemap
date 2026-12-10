@@ -44,7 +44,7 @@ jobs:
         run: |
           git config user.name dnilgis
           git config user.email dnilgis@users.noreply.github.com
-          git add -A data _store states models sitemap.xml about.html pilot.html
+          git add -A data _store states models sitemap.xml about.html pilot.html claim.html
           if git diff --cached --quiet; then echo "No changes"; exit 0; fi
           git commit -m "Refresh listings $(date -u +%Y-%m-%d)"
           git push

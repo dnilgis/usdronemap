@@ -35,13 +35,16 @@ const niceDate = iso => new Date(iso + 'T12:00:00Z').toLocaleDateString('en-US',
 const STATUS_LABEL = { verified: 'Verified partner', faa: 'FAA registered', listed: 'Listed', unverified: 'Unverified' };
 const STATUS_CODE = { verified: 'v', faa: 'f', listed: 'l', unverified: 'u' };
 
-function shell({ title, description, canonical, jsonld, body, depth = 1, head = '' }) {
+// claim: the page lists operators, so it loads assets/claim.js, which adds the "Claim it" link to each card or row.
+// bare: the page address carries a listing id (pilot.html?id=), so analytics gets the address without the query and
+// links out of the page send only the site as referrer. The id never reaches analytics.
+function shell({ title, description, canonical, jsonld, body, depth = 1, head = '', claim = false, bare = false }) {
   const up = '../'.repeat(depth);
   return `<!DOCTYPE html>
 <html lang="en">
 <head>
 <script async src="https://www.googletagmanager.com/gtag/js?id=${GA}"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('consent','default',{'analytics_storage':'denied'});gtag('js',new Date());gtag('config','${GA}');</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('consent','default',{'analytics_storage':'denied'});gtag('js',new Date());gtag('config','${GA}'${bare ? ",{page_location:location.origin+location.pathname}" : ''});</script>${bare ? '\n<meta name="referrer" content="strict-origin">' : ''}
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(title)}</title>
@@ -72,7 +75,7 @@ var c=get();if(c===null)document.getElementById('cookieConsent').classList.add('
 document.getElementById('cookieAccept').onclick=function(){set(true)};document.getElementById('cookieDecline').onclick=function(){set(false)};
 var t=document.getElementById('navToggle'),m=document.getElementById('navMobile');t.onclick=function(){var o=m.classList.toggle('open');t.setAttribute('aria-expanded',o)};})();
 </script>
-</body>
+${claim ? `<script src="${up}assets/claim.js" defer></script>\n` : ''}</body>
 </html>
 `;
 }
@@ -128,7 +131,7 @@ function statePage(st, rows, today, svcCounts, ctx) {
 <section><div class="section-inner"><h2>All operators in ${name}</h2>${svcLinks ? `<div class="svc-links">${svcLinks}</div>` : ''}<p class="note">Listed partners and businesses with a public contact come first. "FAA registered" means the name owns a spray drone on the FAA aircraft registry; it does not by itself mean they take outside work.</p><div class="listings">${sorted.map(r => card(r, today, '../', ctx)).join('')}</div></div></section>
 <section><div class="section-inner"><div class="cta-section"><h2>Fly in ${name}?</h2><p>Add your phone, website and services to your listing.</p><a href="../verify.html" class="btn btn-primary">Update your listing</a></div></div></section>
 </main>`;
-  return shell({ title: `${name} Drone Operators: Spraying, Deer Recovery, Pet Search | US Drone Map`, description: `${rows.length} drone operators in ${name}: crop spraying, thermal deer recovery and lost pet search. From the FAA aircraft registry and public directories, updated ${niceDate(today)}.`, canonical: url, jsonld, body });
+  return shell({ title: `${name} Drone Operators: Spraying, Deer Recovery, Pet Search | US Drone Map`, description: `${rows.length} drone operators in ${name}: crop spraying, thermal deer recovery and lost pet search. From the FAA aircraft registry and public directories, updated ${niceDate(today)}.`, canonical: url, jsonld, body, claim: true });
 }
 
 function servicePage(st, svc, rows, today, ctx) {
@@ -143,7 +146,7 @@ function servicePage(st, svc, rows, today, ctx) {
 <section class="hero"><div class="hero-inner"><h1>${svc.title} in ${name}</h1><p>${rows.length.toLocaleString()} ${svc.noun} in ${name}, ${withContact.toLocaleString()} with a public phone, email or website. Data updated ${niceDate(today)}.</p><div class="hero-buttons"><a href="../directory.html?state=${st}&amp;service=${svc.key === 'ag' ? 'a' : svc.key === 'deer' ? 'd' : 'p'}" class="btn btn-primary">Search and sort by distance</a><a href="${svc.guide}" class="btn btn-secondary">${svc.guideText}</a></div></div></section>
 <section><div class="section-inner"><div class="listings">${sorted.map(r => card(r, today, '../', ctx)).join('')}</div><p class="note"><a href="${slug}.html">All ${name} operators</a></p></div></section>
 </main>`;
-  return shell({ title: `${svc.title} in ${name}: ${rows.length} Operators | US Drone Map`, description: `${rows.length} ${svc.noun} in ${name}, with contact details where the business lists them. Updated ${niceDate(today)}.`, canonical: url, jsonld, body });
+  return shell({ title: `${svc.title} in ${name}: ${rows.length} Operators | US Drone Map`, description: `${rows.length} ${svc.noun} in ${name}, with contact details where the business lists them. Updated ${niceDate(today)}.`, canonical: url, jsonld, body, claim: true });
 }
 
 function aircraftText(m) {
@@ -174,12 +177,12 @@ function modelPage(m, rows, today) {
 <section class="stats-section"><div class="section-inner"><div class="stats-grid three"><div class="stat-item"><div class="stat-num">${m.ops.toLocaleString()}</div><div class="stat-label">Operators</div></div><div class="stat-item"><div class="stat-num">${m.aircraft ? m.aircraft.toLocaleString() + (m.unknown ? '+' : '') : 'n/a'}</div><div class="stat-label">Aircraft on the FAA registry</div></div><div class="stat-item"><div class="stat-num">${withContact.toLocaleString()}</div><div class="stat-label">With public contact</div></div></div></div></section>
 <section><div class="section-inner"><h2>By state</h2><div class="chips">${states.map(st => `<a href="../directory.html?model=${encodeURIComponent(m.key)}&amp;state=${st}">${N.STATES[st] || st} <span>${byState[st]}</span></a>`).join('')}</div>
 <h2 style="margin-top:32px">Every ${esc(m.name)} operator</h2><p class="note">Sorted by state, then city. Tap a column to sort. Aircraft is the number of this model the operator has on the FAA registry; blank means the count is not on file. Registry owners are listed by the name on the registration, which shows equipment, not that they take outside work.</p>
-<div class="mtable-wrap"><table class="mtable" id="mtable"><thead><tr><th aria-sort="none"><button type="button" data-c="0">Operator</button></th><th aria-sort="none"><button type="button" data-c="1">City</button></th><th aria-sort="ascending"><button type="button" data-c="2">State</button></th><th aria-sort="none"><button type="button" data-c="3">Aircraft</button></th></tr></thead><tbody>
+<div class="mtable-wrap"><table class="mtable ops" id="mtable"><thead><tr><th aria-sort="none"><button type="button" data-c="0">Operator</button></th><th aria-sort="none"><button type="button" data-c="1">City</button></th><th aria-sort="ascending"><button type="button" data-c="2">State</button></th><th aria-sort="none"><button type="button" data-c="3">Aircraft</button></th></tr></thead><tbody>
 ${table(links)}
 </tbody></table></div></div></section>
 </main>
 ${SORT_JS}`;
-    return shell({ title: `${m.name} Operators: ${m.ops} in ${states.length} States | US Drone Map`, description: `${m.ops} drone operators fly the ${m.name}, listed by state and city. ${aircraftText(m)}. Updated ${niceDate(today)}.`, canonical: url, jsonld, body });
+    return shell({ title: `${m.name} Operators: ${m.ops} in ${states.length} States | US Drone Map`, description: `${m.ops} drone operators fly the ${m.name}, listed by state and city. ${aircraftText(m)}. Updated ${niceDate(today)}.`, canonical: url, jsonld, body, claim: true });
   };
   const withLinks = build(true);
   return Buffer.byteLength(withLinks) <= MODEL_PAGE_LINK_LIMIT ? withLinks : build(false);
@@ -271,11 +274,12 @@ function pilotPage() {
   const body = `<main id="main"><section class="hero"><div class="hero-inner"><h1 id="pName">Drone operator</h1><p id="pWhere"></p></div></section>
 <section><div class="section-inner" style="max-width:760px"><div class="lcard" id="pCard"><p>Loading...</p></div><p class="note"><a href="directory.html">Back to the directory</a></p></div></section></main>
 <script src="assets/udm.js"></script>
+<script src="assets/claim.js"></script>
 <script>
 (function(){var id=new URLSearchParams(location.search).get('id'),E=UDM.esc;
 UDM.load().then(function(d){var p=d.rows.find(function(r){return r.id===id});var card=document.getElementById('pCard');
 if(!p){card.innerHTML='<p>This listing was not found. It may have been merged or renamed.</p>';document.getElementById('pName').textContent='Listing not found';return}
-var st=UDM.STATUS[p.status]||UDM.STATUS.u;document.title=p.name+' | US Drone Map';
+var st=UDM.STATUS[p.status]||UDM.STATUS.u,fix='mailto:contact@usdronemap.com?subject='+encodeURIComponent('Listing: '+p.name);document.title=p.name+' | US Drone Map';
 document.getElementById('pName').textContent=p.name;document.getElementById('pWhere').textContent=(p.city?p.city+', ':'')+(UDM.STATE_NAMES[p.st]||p.st);
 var rows=[['Status',E(st.label)+'. '+E(st.note)],['Services',E(p.svc.map(function(s){return UDM.SVC[s]}).join(', '))]];
 var pages={};UDM.models(d.rows).forEach(function(m){pages[m.key]=m.page});
@@ -287,10 +291,103 @@ if(p.web)rows.push(['Website','<a href="'+E(UDM.webHref(p.web))+'" rel="noopener
 rows.push(['Source',E(p.sources.join(', '))+(p.seen?', seen '+E(UDM.niceDate(p.seen)):'')]);
 card.innerHTML='<table style="width:100%;border-collapse:collapse">'+rows.map(function(r){return '<tr><th style="text-align:left;padding:8px 12px 8px 0;vertical-align:top;color:#666;font-weight:600;white-space:nowrap">'+r[0]+'</th><td style="padding:8px 0">'+r[1]+'</td></tr>'}).join('')+'</table>'
 +(p.lat!=null?'<p style="margin-top:12px"><a href="index.html?state='+p.st+'">See '+E(UDM.STATE_NAMES[p.st]||p.st)+' on the map</a></p>':'')
-+'<p style="margin-top:12px;font-size:.85rem;color:#666">Is this your business? <a href="verify.html">Update your listing</a> or <a href="mailto:contact@usdronemap.com?subject='+encodeURIComponent('Listing: '+p.name)+'">ask us to fix or remove it</a>.</p>';
++'<p style="margin-top:12px;font-size:.85rem;color:#666">'+(p.status==='v'?'Is this your business? <a href="'+fix+'">Ask us to update or remove it</a>.':UDMClaim.line(UDMClaim.href(p.id,''),'profile')+' or <a href="'+fix+'">ask us to fix or remove it</a>.')+'</p>';
 }).catch(function(){document.getElementById('pCard').innerHTML='<p>Could not load listings. Please refresh.</p>'});})();
 </script>`;
-  return shell({ title: 'Drone Operator Profile | US Drone Map', description: 'Drone operator profile on US Drone Map.', canonical: `${BASE}/directory.html`, jsonld: [], body, depth: 0, head: '<meta name="robots" content="noindex, follow">\n' });
+  return shell({ title: 'Drone Operator Profile | US Drone Map', description: 'Drone operator profile on US Drone Map.', canonical: `${BASE}/directory.html`, jsonld: [], body, depth: 0, head: '<meta name="robots" content="noindex, follow">\n', bare: true });
+}
+
+// The Verified upgrade is the existing Stripe payment link on verify.html; claim.html reuses it and its price.
+const VERIFY_STRIPE = 'https://buy.stripe.com/cNi28r8FVc616kb2WO1wY05';
+const VERIFY_PRICE = '$149';
+// claim.html: a business claims its listing. Self-serve: nothing is sent until the claimant sends the email from their
+// own mail app, nothing is stored by the site, and analytics gets only that a claim was sent (no id, name or contact).
+// The payment link carries a random claim code (client_reference_id), never the listing id or the claimant's email.
+function claimPage() {
+  const body = `<main id="main"><section class="hero"><div class="hero-inner"><div class="hero-badge">&#10003; Claim your listing</div><h1>Is this your business?</h1><p>Claim your US Drone Map listing to show your own phone, website and services, with the Verified partner badge.</p></div></section>
+<section><div class="section-inner claim-wrap">
+<div class="lcard" id="cListing"><p>Loading the listing...</p></div>
+<div class="claim-grid">
+<div class="lcard claim-what"><h2>What Verified gets you</h2>
+<ul class="claim-list">
+<li><strong>The Verified partner badge</strong> on your listing in the directory, on the map, on your state page and on your profile.</li>
+<li><strong>Listed first.</strong> Verified partners sort to the top of your state page and the directory. When someone sorts by distance, partners within 150 miles come first.</li>
+<li><strong>A gold pin</strong> on the map instead of a grey one.</li>
+<li><strong>Your own details:</strong> the phone, website and services you give us, shown as you want them. Email us any change and we update it.</li>
+</ul>
+<p class="claim-price">${VERIFY_PRICE}<span>/year</span></p>
+<p class="note">The same Verified plan as <a href="verify.html">Get Verified</a>. No commissions or booking fees. Cancel anytime. Verified does not promise calls or a place in Google results.</p>
+</div>
+<div class="lcard claim-form-card">
+<h2><span class="claim-step">1</span> Tell us it is yours</h2>
+<form id="claimForm" novalidate>
+<input type="hidden" id="cId" name="listing">
+<label for="cName">Business name</label><input id="cName" name="name" autocomplete="organization" required maxlength="120">
+<div id="cWhereRow" hidden><label for="cWhere">City and state of your listing</label><input id="cWhere" name="where" maxlength="80"></div>
+<label for="cEmail">Contact email</label><input id="cEmail" name="email" type="email" autocomplete="email" required maxlength="160">
+<p class="hint">Only for us to reach you about this claim. It is never shown on the site unless you ask us to show it.</p>
+<label for="cPhone">Phone to show on your listing <span class="opt">(optional)</span></label><input id="cPhone" name="phone" type="tel" autocomplete="tel" maxlength="40">
+<label for="cProof">Proof: FAA registration (N-number) or Part 107 certificate number</label><input id="cProof" name="proof" required maxlength="80">
+<p class="hint">We check it before we turn on Verified.</p>
+<p class="claim-err" id="cErr" role="alert" hidden></p>
+<button type="submit" class="btn btn-primary claim-btn">Send my claim</button>
+<p class="hint">This opens your email app with the claim written out, addressed to contact@usdronemap.com. Nothing is sent until you press send there, and this site keeps no copy.</p>
+</form>
+<div id="cSent" hidden><p><strong>Your email app should be open with your claim.</strong> If it did not open, send this text to <a href="mailto:contact@usdronemap.com">contact@usdronemap.com</a>:</p><textarea id="cText" readonly rows="8"></textarea><button type="button" class="btn btn-secondary" id="cCopy">Copy the text</button></div>
+<h2 class="claim-h2b"><span class="claim-step">2</span> Pay for Verified</h2>
+<p>${VERIFY_PRICE} a year through Stripe, the same checkout as Get Verified. Use the same email at checkout so we can match your payment to your claim. Your claim code is <strong id="cCode">...</strong>.</p>
+<a class="btn btn-primary claim-btn" id="cPay" href="${VERIFY_STRIPE}" rel="noopener">Pay ${VERIFY_PRICE}/year</a>
+<p class="hint">We turn on Verified once your proof checks out and the payment has gone through.</p>
+</div>
+</div>
+</div></section></main>
+<style>
+[hidden]{display:none!important}.claim-wrap{max-width:980px}.claim-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:20px}
+.claim-wrap h2{font-size:1.15rem;font-weight:800;margin-bottom:12px;text-align:left}
+.claim-list{list-style:none;padding:0}.claim-list li{padding:8px 0 8px 28px;position:relative;font-size:.93rem;color:#374151}
+.claim-list li::before{content:'\\2713';position:absolute;left:0;top:9px;width:20px;height:20px;background:#dcfce7;color:#16a34a;border-radius:50%;font-size:.72rem;font-weight:800;display:flex;align-items:center;justify-content:center}
+.claim-price{font-size:2.6rem;font-weight:800;margin:12px 0 4px;line-height:1}.claim-price span{font-size:1rem;color:#666;font-weight:500}
+.claim-form-card label{display:block;font-size:.85rem;font-weight:600;margin:12px 0 4px}.claim-form-card .opt{font-weight:400;color:#888}
+.claim-form-card input,.claim-form-card textarea{width:100%;padding:10px 12px;border:1px solid #d1d5db;border-radius:8px;font:inherit;font-size:16px;background:#fff}
+.claim-form-card input:focus,.claim-form-card textarea:focus{outline:2px solid #f97316;border-color:#f97316}
+.claim-form-card .hint{font-size:.78rem;color:#777;margin-top:6px}.claim-err{color:#b91c1c;font-size:.85rem;margin-top:10px}
+.claim-btn{width:100%;margin-top:14px;justify-content:center;border:0;font:inherit;font-weight:700;cursor:pointer}
+.claim-wrap .note{text-align:left;margin:12px 0 0}.claim-wrap .note a,.claim-form-card p a{color:#c2410c}
+#cCopy{background:#f3f4f6;color:#1a1a1a;border:1px solid #e5e5e5;margin-top:10px;font:inherit;font-weight:600;cursor:pointer}.claim-h2b{margin-top:28px;padding-top:20px;border-top:1px solid #f0f0f0}
+.claim-step{display:inline-flex;width:26px;height:26px;border-radius:50%;background:#f97316;color:#fff;font-size:.85rem;align-items:center;justify-content:center;margin-right:6px;vertical-align:2px}
+#cSent{margin-top:12px;font-size:.9rem}#cSent textarea{margin:10px 0 0;font-size:.8rem}
+@media(max-width:760px){.claim-grid{grid-template-columns:1fr}}
+</style>
+<script src="assets/udm.js"></script>
+<script>
+(function(){
+var E=UDM.esc,$=function(i){return document.getElementById(i)},P=new URLSearchParams(location.hash.replace(/^#/,'')),row=null;
+function count(n,o){if(typeof window.gtag==='function')window.gtag('event',n,o||{})}
+// A random code joins the claim email to the Stripe payment. It is not tied to the listing in analytics.
+var A='ABCDEFGHJKMNPQRSTVWXYZ23456789',code='C';try{var b=new Uint8Array(7);crypto.getRandomValues(b);for(var i=0;i<7;i++)code+=A[b[i]%A.length]}catch(e){code+=Date.now().toString(36).toUpperCase().slice(-7)}
+$('cCode').textContent=code;$('cPay').href='${VERIFY_STRIPE}?client_reference_id='+code;
+$('cPay').addEventListener('click',function(){count('claim_pay_click')});
+function show(p){var box=$('cListing');row=p;
+if(!p){$('cWhereRow').hidden=false;$('cWhere').required=true;box.innerHTML='<p><strong>Which listing?</strong> Find your business in the <a href="directory.html">directory</a> and tap "Claim it", or fill in the form with the city and state your listing shows.</p>';return}
+var st=UDM.STATUS[p.status]||UDM.STATUS.u;$('cId').value=p.id;$('cName').value=p.name;
+box.innerHTML='<p class="note" style="margin:0 0 4px">You are claiming</p><h3>'+E(p.name)+'<span class="st s-'+E(p.status)+'">'+E(st.label)+'</span></h3><div class="where">'+E((p.city?p.city+', ':'')+(UDM.STATE_NAMES[p.st]||p.st))+'</div><a class="more" href="'+E(UDM.profileUrl(p))+'">See the listing</a>';
+if(p.status==='v'){box.innerHTML+='<p style="margin-top:10px">This listing is already a Verified partner. If it is your business and you did not set that up, email <a href="mailto:contact@usdronemap.com">contact@usdronemap.com</a>.</p>';document.querySelector('.claim-grid').hidden=true}}
+UDM.load().then(function(d){var p=null,id=P.get('id');
+if(id)p=d.rows.find(function(r){return r.id===id})||null;
+else if(P.get('n')){var n=P.get('n'),c=P.get('c')||'',s=P.get('s');p=d.rows.find(function(r){return r.name===n&&r.city===c&&r.st===s})||null}
+show(p)}).catch(function(){show(null)});
+$('claimForm').addEventListener('submit',function(e){e.preventDefault();
+var f={name:$('cName').value.trim(),email:$('cEmail').value.trim(),phone:$('cPhone').value.trim(),proof:$('cProof').value.trim(),where:$('cWhere').value.trim()},err=[];
+if(!f.name)err.push('your business name');if(!/^[^@\\s]+@[^@\\s]+\\.[^@\\s]+$/.test(f.email))err.push('a contact email');if(!f.proof)err.push('an FAA registration or Part 107 number');if(!row&&!f.where)err.push('the city and state');
+if(err.length){$('cErr').textContent='Please add '+err.join(', ')+'.';$('cErr').hidden=false;return}$('cErr').hidden=true;
+var lines=['Listing: '+(row?row.id+' (https://usdronemap.com/pilot.html?id='+encodeURIComponent(row.id)+')':'not picked; city and state: '+f.where),'Business name: '+f.name,'Contact email: '+f.email,'Phone to show: '+(f.phone||'(none)'),'Proof (FAA registration or Part 107 number): '+f.proof,'Claim code: '+code];
+var text=lines.join('\\n');$('cText').value=text;$('cSent').hidden=false;
+count('claim_form_submit',{has_listing:row?'yes':'no'});
+location.href='mailto:contact@usdronemap.com?subject='+encodeURIComponent('Claim listing '+code+': '+f.name)+'&body='+encodeURIComponent(text);});
+$('cCopy').addEventListener('click',function(){var t=$('cText');t.select();try{navigator.clipboard.writeText(t.value)}catch(e){try{document.execCommand('copy')}catch(x){}}this.textContent='Copied'});
+})();
+</script>`;
+  return shell({ title: 'Claim Your Listing | US Drone Map', description: 'Claim your drone business listing on US Drone Map: show your own phone, website and services with the Verified partner badge.', canonical: `${BASE}/claim.html`, jsonld: [], body, depth: 0, head: '<meta name="robots" content="noindex, follow">\n', bare: true });
 }
 
 function main() {
@@ -333,6 +430,7 @@ function main() {
   for (const f of fs.readdirSync(mdir)) if (!mbuilt.has(f)) fs.unlinkSync(path.join(mdir, f));
   fs.writeFileSync(path.join(ROOT, 'about.html'), aboutPage(listings, meta, today));
   fs.writeFileSync(path.join(ROOT, 'pilot.html'), pilotPage());
+  fs.writeFileSync(path.join(ROOT, 'claim.html'), claimPage());
   // Every other .html in states/ is a retired URL: point it at its state page (or the index) and keep it out of the index.
   let stubs = 0;
   const pages = Object.keys(byState).map(st => stateSlug(st)).sort((x, y) => y.length - x.length);
@@ -352,4 +450,4 @@ function main() {
   console.log(JSON.stringify({ modelPages: mbuilt.size - 1, biggestModelPage: mbig, statePages: Object.keys(byState).length, servicePages: urls.length - Object.keys(byState).length - (mbuilt.size - 1), stubs, sitemapUrls: rootUrls.length + urls.length, biggest }));
 }
 if (require.main === module) main();
-module.exports = { localBusiness, statePage, servicePage, redirectStub, wantsPage, MIN_SERVICE, MODEL_PAGE_MIN, modelStats, modelPage, modelsIndex };
+module.exports = { localBusiness, statePage, servicePage, redirectStub, wantsPage, MIN_SERVICE, MODEL_PAGE_MIN, modelStats, modelPage, modelsIndex, claimPage, pilotPage, VERIFY_STRIPE };

@@ -21,4 +21,16 @@ jobs:
       - name: Built files match the data
         run: |
           node tools/build-pages.js
-          git diff --stat --exit-code -- states models sitemap.xml about.html pilot.html
+          git diff --stat --exit-code -- states models sitemap.xml about.html pilot.html claim.html
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install Playwright and Chromium
+        run: npm install --no-save --no-package-lock playwright@1.49.1 && npx playwright install --with-deps chromium
+      - name: Claim links and claim page in a real browser
+        run: node --test tools/test-browser/*.test.js

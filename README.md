@@ -21,6 +21,7 @@ The FAA does not publish a downloadable list of Part 137 certificate holders, so
 - `states/`: generated state pages and state service pages. Do not edit by hand. Retired URLs become small redirect pages.
 - `models/`: generated drone model pages (one per model with 3 or more operators) and the model index. Do not edit by hand.
 - `index.html`, `directory.html`, `pilot.html` (profile, built by `build-pages.js`), `about.html` (built), and the hand-written guide pages.
+- `claim.html` (built): "Claim this listing". Every listing that is not a verified partner links to it (`assets/claim.js`, id in the URL fragment). The claimant's mail app sends the claim to contact@usdronemap.com and they pay on the same Stripe link as `verify.html`, with a random claim code as `client_reference_id`. Turning on Verified is still a hand edit: set `"verified": true` and the details in `_store/listings.json`. Browser checks: `node --test tools/test-browser/*.test.js` (needs Playwright).
 - `vendor/leaflet/`: Leaflet 1.9.4 and markercluster 1.4.1, self-hosted.
 - `tools/geo/`: Census 2023 state outlines and place centroids, used to check that every point falls in its stated state.
 
