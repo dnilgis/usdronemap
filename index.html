@@ -34,6 +34,7 @@
     <script src="vendor/maplibre/maplibre-gl.js" defer></script>
     <script src="vendor/maplibre/leaflet-maplibre-gl.js" defer></script>
     <script src="assets/udm.js" defer></script>
+    <script src="assets/claim.js" defer></script>
     <style>
         *{margin:0;padding:0;box-sizing:border-box}html,body{height:100%;overflow:hidden}body{font-family:'Inter',-apple-system,sans-serif;background:#f5f5f5;color:#1a1a1a;display:flex;flex-direction:column}
         .skip-link{position:absolute;top:-40px;left:0;background:#f97316;color:#fff;padding:8px 16px;z-index:10001;text-decoration:none}.skip-link:focus{top:0}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);border:0}
@@ -182,6 +183,8 @@
         .popup-claim-block{margin-top:10px;padding:12px;background:#fafafa;border-radius:6px;text-align:center;font-size:.78rem;color:#666;border:1px dashed #e5e5e5;line-height:1.4}.popup-claim-block strong{color:#333;display:block;margin-bottom:2px}
         .popup-claim-cta{display:inline-block;margin-top:6px;padding:6px 12px;background:#fff;border:1px solid #f97316;color:#f97316;border-radius:5px;text-decoration:none;font-weight:600;font-size:.75rem}
         .popup-claim-cta:hover{background:#fff7ed}
+        .popup-claim-block .claim-link{display:inline-block;margin-top:6px;padding:6px 12px;background:#fff;border:1px solid #f97316;color:#f97316;border-radius:5px;text-decoration:none;font-weight:600;font-size:.75rem}.popup-claim-block .claim-link:hover{background:#fff7ed}
+        .popup-claim .claim-link{color:#f97316;font-weight:600;text-decoration:none}
         .filter-selects{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
         .filter-selects select{width:100%;padding:8px 10px;border:1px solid #e5e5e5;border-radius:8px;font-family:inherit;font-size:.8rem;color:#333;background:#fff;min-height:36px}
         .chip[aria-pressed="true"]{background:#fff7ed;border-color:#f97316;color:#f97316}
@@ -391,9 +394,10 @@
             if(p.phone) b+=`<div class="popup-row"><span class="popup-lbl">Phone</span><span class="popup-val"><a href="${UDM.telHref(p.phone)}">${esc(p.phone)}</a></span></div>`;
             if(p.email) b+=`<div class="popup-row"><span class="popup-lbl">Email</span><span class="popup-val"><a href="mailto:${esc(p.email)}">${esc(p.email)}</a></span></div>`;
             if(p.web) b+=`<div class="popup-row"><span class="popup-lbl">Website</span><span class="popup-val"><a href="${esc(UDM.webHref(p.web))}" target="_blank" rel="noopener nofollow">${esc(p.web.replace(/^www\./,''))}</a></span></div>`;
-            if(!p.phone&&!p.email&&!p.web&&p.status!=='v') b+='<div class="popup-claim-block"><strong>No public contact on file.</strong> Run this business? <a href="verify.html" class="popup-claim-cta">Add your contact details</a></div>';
+            if(!p.phone&&!p.email&&!p.web&&p.status!=='v') b+=`<div class="popup-claim-block"><strong>No public contact on file.</strong> Run this business? ${UDMClaim.link(UDMClaim.href(p.id,''),'map','Claim it and add your details')}</div>`;
             b+=`<div class="popup-source">Source: ${esc(p.sources.join(', '))}${p.seen?`, seen ${esc(UDM.niceDate(p.seen))}`:''}</div>`;
             b+=`<a href="${UDM.profileUrl(p)}" class="popup-btn-profile">View profile</a>`;
+            if(p.status!=='v'&&(p.phone||p.email||p.web)) b+=`<div class="popup-claim">Is this your business? ${UDMClaim.link(UDMClaim.href(p.id,''),'map')}</div>`;
             return `<div class="popup-content">${b}</div>`;
         }
 

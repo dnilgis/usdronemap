@@ -21,4 +21,4 @@ jobs:
       - name: Built files match the data
         run: |
           node tools/build-pages.js
-          git diff --stat --exit-code -- states models sitemap.xml about.html pilot.html
+          git diff --stat --exit-code -- states models sitemap.xml about.html pilot.html claim.html
