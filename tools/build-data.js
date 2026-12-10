@@ -45,7 +45,7 @@ function indexOf(list) {
     if (!byName.has(nk)) byName.set(nk, []);
     byName.get(nk).push(i);
     const p = N.phoneDigits(r.phone);
-    if (p) byPhone.set(p, i);
+    if (p) byPhone.set(p + '|' + N.nameKey(r.name), i);
   });
   return { byKey, byName, byPhone };
 }
@@ -53,7 +53,8 @@ function findMatch(ix, list, r) {
   const k = ix.byKey.get(R.dedupeKey(r));
   if (k !== undefined) return k;
   const p = N.phoneDigits(r.phone);
-  if (p && ix.byPhone.has(p)) return ix.byPhone.get(p);
+  const pk = p + '|' + N.nameKey(r.name); // same phone and same name only: a shared phone alone is not a match
+  if (p && ix.byPhone.has(pk)) return ix.byPhone.get(pk);
   const same = ix.byName.get(N.nameKey(r.name) + '|' + r.st) || [];
   const loose = same.find(i => !list[i].city || !r.city);
   return loose;

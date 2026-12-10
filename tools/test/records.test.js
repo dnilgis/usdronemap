@@ -44,9 +44,33 @@ test('dedupe merges spelling variants and keeps every source and the widest cont
   assert.deepStrictEqual(out[0].svc, ['deer', 'pet']);
 });
 
-test('dedupe by phone within a state', () => {
-  const out = R.dedupe([rec({ name: 'Sky Eye', city: 'Ames', st: 'IA', phone: '515-555-0101' }), rec({ name: 'SkyEye Drone Recovery', city: 'Nevada', st: 'IA', phone: '(515) 555-0101' })]);
+test('same phone merges only when the names match after suffix, spacing and case', () => {
+  const out = R.dedupe([rec({ name: 'Sky Eye LLC', city: 'Ames', st: 'IA', phone: '515-555-0101' }), rec({ name: 'SKY EYE', city: 'Nevada', st: 'IA', phone: '(515) 555-0101' })]);
   assert.strictEqual(out.length, 1);
+  assert.strictEqual(out[0].name, 'Sky Eye LLC', 'the first stored name is kept as is');
+  const two = R.dedupe([rec({ name: 'Sky Eye', city: 'Ames', st: 'IA', phone: '515-555-0101' }), rec({ name: 'SkyEye Drone Recovery', city: 'Nevada', st: 'IA', phone: '(515) 555-0101' })]);
+  assert.strictEqual(two.length, 2, 'a shared phone alone is not a match');
+});
+
+// Real case from the May 2026 list: five Toledo deer recovery businesses list one phone (number replaced here).
+test("regression: Dolce's Deer Drone Service does not absorb the other Toledo businesses on its phone", () => {
+  const ph = '419-555-0102';
+  const names = ["Dolce's Deer Drone Service's", 'Drone Deer Recovery', 'Drone Deer Recovery', 'Game Track Drone Services LLC', 'NextGen Deer Recovery', 'The Local Deer recovery'];
+  const out = R.dedupe(names.map(name => rec({ name, city: 'Toledo', st: 'OH', svc: ['deer'], phone: ph })));
+  assert.deepStrictEqual(out.map(r => r.name).sort(), ["Dolce's Deer Drone Service's", 'Drone Deer Recovery', 'Game Track Drone Services LLC', 'NextGen Deer Recovery', 'The Local Deer recovery']);
+});
+
+test('regression: the live data keeps distinct businesses that share a phone', () => {
+  const L = require('../../_store/listings.json').listings;
+  for (const n of ["Dolce's Deer Drone Service's", 'Game Track Drone Services LLC', 'NextGen Deer Recovery', 'The Local Deer recovery', 'Stoneridge Deer Recovery', 'Wise Deer Recovery', 'Clark Deer Recovery', 'Mountain State Drones', 'Advanced Ag Solutions LLC']) {
+    assert.ok(L.some(r => r.name === n), n);
+  }
+});
+
+test('regression: registry owner names are stored as the registry gives them', () => {
+  const L = require('../../_store/listings.json').listings;
+  assert.ok(L.some(r => r.name === 'ADKINS DANIEL A' && r.st === 'OH'));
+  assert.ok(!L.some(r => r.name === 'Daniel A Adkins'));
 });
 
 test('status: FAA registry read within 13 months, else unverified', () => {

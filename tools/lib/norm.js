@@ -88,13 +88,6 @@ function looksLikePerson(name) {
   const w = u.split(' ');
   return w.length >= 2 && w.length <= 4;
 }
-// Registry names of people are "LAST FIRST M"; show them as "First M Last".
-function personDisplay(name) {
-  const w = String(name).replace(/[.,]/g, ' ').replace(/\s+/g, ' ').trim().split(' ');
-  const suffix = /^(JR|SR|II|III|IV)$/i.test(w[w.length - 1]) ? w.pop() : '';
-  const last = w.shift();
-  return titleCase([...w, last, suffix].filter(Boolean).join(' '));
-}
 
 // Not a for-hire service: schools, government, manufacturers and aircraft trusts.
 const NOT_FOR_HIRE = /\b(UNIVERSITY|UNIVERISTY|UNIV|COLLEGE|BOARD OF REGENTS|NASA|RESEARCH CENTER|DEPARTMENT OF|DEPT OF|HOMELAND SECURITY|CITY OF|COUNTY OF|STATE OF|US ARMY|U S ARMY|NAVY|AIR FORCE|NATIONAL GUARD|POLICE|SHERIFF|FIRE DEPT|TRUSTEE|BUSINESS TRUST|OWNER TRUST|YAMAHA MOTOR|BELL TEXTRON|TEXTRON|AAI CORP|GENERAL ATOMICS|AMAZON|WISK|SHIELD AI|NAVMAR|AURORA FLIGHT|DJI TECHNOLOGY|XAG AMERICA|XAG CO|HYLIO INC|TALOS DRONES|LEADING EDGE AERIAL TECH|EAVISION (CORP|INC|AMERICA|USA)|EA VISION (CORP|INC|AMERICA|USA)|BANK OF UTAH|WELLS FARGO TRUST|WILMINGTON TRUST|ALAKAI|PTERODYNAMICS|SCALED COMPOSITES)\b/;
@@ -125,11 +118,10 @@ function titleCase(s) {
       .replace(/^Mc([a-z])/, (_, c) => 'Mc' + c.toUpperCase());
   }).join(' ').replace(/\bInc\b/g, 'Inc');
 }
-// Keep a mixed-case name as the business wrote it; title-case ALL CAPS names.
+// Names are shown exactly as the source gives them (FAA registry names stay "ADKINS DANIEL A", in capitals, as the
+// site has always shown them; Sig, Dec 10 2026). Only runs of spaces are collapsed.
 function displayName(name) {
-  const n = String(name || '').replace(/\s+/g, ' ').trim();
-  if (!n) return '';
-  return n === n.toUpperCase() ? titleCase(n) : n;
+  return String(name || '').replace(/\s+/g, ' ').trim();
 }
 
 function normCity(c) {
@@ -180,7 +172,7 @@ function slugify(t) {
 }
 
 module.exports = {
-  STATES, stateAbbr, SERVICES, SERVICE_SLUG, serviceKeys, makerClass, cleanMaker, looksLikePerson, personDisplay,
+  STATES, stateAbbr, SERVICES, SERVICE_SLUG, serviceKeys, makerClass, cleanMaker, looksLikePerson,
   notForHireReason, titleCase, displayName, normCity, displayCity, nameKey, phoneDigits, formatPhone,
   cleanWebsite, cleanEmail, slugify, AG_DRONE_MAKERS, MANNED_MAKERS
 };

@@ -45,7 +45,7 @@ function merge(a, b) {
   const out = { ...a };
   for (const k of ['city', 'phone', 'email', 'web']) if (!out[k] && b[k]) out[k] = b[k];
   if (out.loc !== 'city' && b.loc === 'city') { out.lat = b.lat; out.lon = b.lon; out.loc = 'city'; out.city = out.city || b.city; }
-  if (a.name === a.name.toUpperCase() && b.name !== b.name.toUpperCase()) out.name = b.name; // prefer the business's own casing
+  // The stored name stays exactly as it is shown today (registry names in capitals included).
   out.svc = Object.keys(N.SERVICES).filter(k => a.svc.includes(k) || b.svc.includes(k));
   out.makers = [...new Set([...a.makers, ...b.makers])].sort();
   out.models = [...new Set([...a.models, ...b.models])].sort();
@@ -65,7 +65,10 @@ function merge(a, b) {
 const min = (x, y) => (!x ? y : !y ? x : x < y ? x : y);
 const max = (x, y) => (!x ? y : !y ? x : x > y ? x : y);
 
-// Dedupe by name+city+state, then by phone within a state, then by name within a state when one side has no city.
+// Dedupe by name+city+state, then by phone within a state when the names also match (a shared phone alone is not
+// enough: one Toledo number is listed for five different deer recovery businesses), then by name within a state
+// when one side has no city. Names match when they are equal after dropping case, spacing, punctuation and
+// legal suffixes (N.nameKey).
 function dedupe(rows) {
   const byKey = new Map();
   for (const r of rows) {
@@ -76,8 +79,9 @@ function dedupe(rows) {
   const byPhone = new Map(), out = [];
   for (const r of list) {
     const p = N.phoneDigits(r.phone);
-    if (p && byPhone.has(p + r.st)) { const i = byPhone.get(p + r.st); out[i] = merge(out[i], r); continue; }
-    if (p) byPhone.set(p + r.st, out.length);
+    const pk = p + r.st + '|' + N.nameKey(r.name);
+    if (p && byPhone.has(pk)) { const i = byPhone.get(pk); out[i] = merge(out[i], r); continue; }
+    if (p) byPhone.set(pk, out.length);
     out.push(r);
   }
   list = out;

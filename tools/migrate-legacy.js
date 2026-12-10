@@ -35,7 +35,7 @@ function convert(row) {
 
   const person = fromRegistry && N.looksLikePerson(rawName);
   r.kind = person || (!fromRegistry && N.looksLikePerson(rawName) && !row.w) ? 'person' : 'business';
-  r.name = person ? N.personDisplay(rawName) : N.displayName(rawName);
+  r.name = N.displayName(rawName); // as stored, never reordered or re-cased
   let city = String(row.ct || '').trim();
   const lat = Number(row.la), lon = Number(row.lo);
   if (R.isPlaceholderPoint(lat, lon) && st !== 'GA') city = ''; // placeholder city and point from an old geocoder

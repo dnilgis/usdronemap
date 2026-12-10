@@ -40,11 +40,12 @@ test('spray drone registrants only, grouped, no street address', () => {
   const { rows, agAircraft } = build(fixture());
   assert.strictEqual(agAircraft, 4);
   const names = rows.map(r => r.name);
-  assert.deepStrictEqual(names.sort(), ['Craig D Gillis', 'Loke Drone LC', 'Prairie, Sky Ag LLC'].sort());
-  const loke = rows.find(r => r.name === 'Loke Drone LC');
+  assert.deepStrictEqual(names.sort(), ['GILLIS CRAIG D', 'LOKE DRONE LC', 'PRAIRIE, SKY AG LLC'].sort());
+  const loke = rows.find(r => r.name === 'LOKE DRONE LC');
   assert.strictEqual(loke.fleet, 2);
   assert.deepStrictEqual(loke.models, ['Agras T40', 'Agras T50']);
-  assert.strictEqual(rows.find(r => r.name === 'Craig D Gillis').kind, 'person');
+  assert.deepStrictEqual(loke.modelCounts, { 'Agras T40': 1, 'Agras T50': 1 });
+  assert.strictEqual(rows.find(r => r.name === 'GILLIS CRAIG D').kind, 'person');
   const text = JSON.stringify(rows);
   assert.ok(!/FARM RD|HOME LN|STREET/i.test(text), 'street addresses must never be kept');
   assert.ok(!/Crop Doctor|Iowa State|Expired/i.test(text), 'manned aircraft, schools and lapsed registrations are skipped');

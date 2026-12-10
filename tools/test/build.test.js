@@ -21,6 +21,17 @@ test('a source row matching an existing listing merges into it; a new one is add
   assert.strictEqual(R.status(list[0], '2026-12-10'), 'faa');
 });
 
+test('a source row with the same phone but another name is a new listing, and stored names are kept', () => {
+  const list = [rec({ id: 'd', name: "Dolce's Deer Drone Service's", city: 'Toledo', st: 'OH', svc: ['deer'], phone: '419-555-0102', src: { legacy: { first: '2026-05-01', last: '2026-05-01' } } })];
+  const got = mergeSource(list, [
+    { name: 'Game Track Drone Services LLC', city: 'Toledo', st: 'OH', svc: ['deer'], phone: '(419) 555-0102' },
+    { name: "DOLCE'S DEER DRONE SERVICE'S", city: 'Maumee', st: 'OH', svc: ['deer'], phone: '419-555-0102' }
+  ], 'mddrnetwork', () => '2026-12-01');
+  assert.deepStrictEqual(got, { matched: 1, added: 1 });
+  assert.strictEqual(list[0].name, "Dolce's Deer Drone Service's");
+  assert.strictEqual(list[1].name, 'Game Track Drone Services LLC');
+});
+
 test('compact rows carry status and source codes, no street fields', () => {
   const c = compact([rec({ id: 'x', name: 'X', city: 'Ames', st: 'IA', svc: ['ag', 'deer'], src: { legacy: { last: '2026-05-01' } } })], '2026-12-10');
   const row = c.rows[0];

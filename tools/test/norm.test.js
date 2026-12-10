@@ -8,7 +8,6 @@ test('title case keeps legal suffixes and fixes registry caps', () => {
   assert.strictEqual(N.titleCase("A WILBERT'S SONS LLC"), "A Wilbert's Sons LLC");
   assert.strictEqual(N.titleCase('19TH UAS PRECISION LLC'), '19th UAS Precision LLC');
   assert.strictEqual(N.titleCase('MCKEE-SMITH FARMS INC'), 'McKee-Smith Farms Inc');
-  assert.strictEqual(N.displayName('Drop Tine Deer Recovery'), 'Drop Tine Deer Recovery');
 });
 
 test('dedupe key ignores suffix spelling (old list had YAMAHA x4)', () => {
@@ -29,8 +28,15 @@ test('registry people vs businesses', () => {
   assert.ok(N.looksLikePerson('GILLIS CRAIG D'));
   assert.ok(!N.looksLikePerson('BIOSYSTEMS ENGINEERING'));
   assert.ok(!N.looksLikePerson('1M LLC'));
-  assert.strictEqual(N.personDisplay('GILLIS CRAIG D'), 'Craig D Gillis');
-  assert.strictEqual(N.personDisplay('MILLER DANIEL A SR'), 'Daniel A Miller SR');
+});
+
+test('names are shown as stored: never reordered or re-cased (Sig, Dec 10 2026)', () => {
+  assert.strictEqual(N.personDisplay, undefined, 'no name reordering helper');
+  assert.strictEqual(N.displayName('ADKINS DANIEL A'), 'ADKINS DANIEL A');
+  assert.strictEqual(N.displayName('MILLER DANIEL A SR'), 'MILLER DANIEL A SR');
+  assert.strictEqual(N.displayName('LOKE DRONE LC'), 'LOKE DRONE LC');
+  assert.strictEqual(N.displayName('Drop Tine Deer Recovery'), 'Drop Tine Deer Recovery');
+  assert.strictEqual(N.displayName('  The Local Deer   recovery '), 'The Local Deer recovery', 'only extra spaces go');
 });
 
 test('not for hire: schools, government, makers, trusts', () => {

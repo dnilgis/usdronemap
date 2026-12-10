@@ -71,7 +71,7 @@ function build(dir) {
     groups.set(key, g);
   }
   const rows = [...groups.values()].map(g => ({
-    name: g.kind === 'person' ? N.personDisplay(g.name) : N.displayName(g.name),
+    name: N.displayName(g.name), // as the registry gives it, never reordered or re-cased
     city: N.displayCity(g.city), st: g.st, kind: g.kind,
     makers: [...g.makers].sort(), models: [...g.models].sort(), modelCounts: g.counts, fleet: g.fleet
   })).sort((a, b) => a.st.localeCompare(b.st) || a.name.localeCompare(b.name));
