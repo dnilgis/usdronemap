@@ -32,6 +32,9 @@
     <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.4.1/dist/MarkerCluster.Default.css">
     <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
     <script src="https://unpkg.com/leaflet.markercluster@1.4.1/dist/leaflet.markercluster.js"></script>
+    <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css">
+    <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+    <script src="https://unpkg.com/@maplibre/maplibre-gl-leaflet@0.1.4/dist/leaflet-maplibre-gl.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/fuse.js@7.0.0"></script>
     <style>
         *{margin:0;padding:0;box-sizing:border-box}html,body{height:100%;overflow:hidden}body{font-family:'Inter',-apple-system,sans-serif;background:#f5f5f5;color:#1a1a1a;display:flex;flex-direction:column}
@@ -338,9 +341,27 @@
         function slugify(t){return(t||'').toLowerCase().replace(/[^\w\s-]/g,'').replace(/\s+/g,'-').trim()}
         function getDistance(lat1,lon1,lat2,lon2){const R=3959,dLat=(lat2-lat1)*Math.PI/180,dLon=(lon2-lon1)*Math.PI/180,a=Math.sin(dLat/2)**2+Math.cos(lat1*Math.PI/180)*Math.cos(lat2*Math.PI/180)*Math.sin(dLon/2)**2;return R*2*Math.atan2(Math.sqrt(a),Math.sqrt(1-a))}
         
+        // Basemap: OpenFreeMap positron (no key, no sign-up, commercial use allowed, attribution required).
+        // Falls back to OpenStreetMap raster tiles when the browser has no WebGL.
+        const BASEMAP_STYLE='https://tiles.openfreemap.org/styles/positron';
+        const BASEMAP_ATTR='<a href="https://openfreemap.org" target="_blank" rel="noopener">OpenFreeMap</a> &copy; <a href="https://www.openmaptiles.org/" target="_blank" rel="noopener">OpenMapTiles</a> Data from <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>';
+        function hasWebGL(){try{const c=document.createElement('canvas');return!!(window.WebGLRenderingContext&&(c.getContext('webgl')||c.getContext('experimental-webgl')))}catch(e){return false}}
+        function addBasemap(){
+            if(window.maplibregl&&L.maplibreGL&&hasWebGL()){
+                const gl=L.maplibreGL({style:BASEMAP_STYLE,attributionControl:{customAttribution:BASEMAP_ATTR}}).addTo(map);
+                // The map box can change size after the GL map starts (fonts, banners, phone toolbars);
+                // resize the GL canvas with it so no strip is left unpainted.
+                const fit=()=>{const g=gl.getMaplibreMap();if(g){g.resize();gl._update()}};
+                gl.getMaplibreMap().once('load',fit);
+                map.on('resize',fit);
+            }else{
+                L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{attribution:'&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors',maxZoom:19}).addTo(map);
+            }
+        }
+
         function initMap(){
             map=L.map('map',{center:[39.8283,-98.5795],zoom:4,minZoom:3,maxZoom:18,tap:true,tapTolerance:30});
-            L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png',{attribution:'© OSM © CARTO',subdomains:'abcd',maxZoom:19}).addTo(map);
+            addBasemap();
             markerClusterGroup=L.markerClusterGroup({chunkedLoading:true,maxClusterRadius:50,spiderfyOnMaxZoom:true,disableClusteringAtZoom:14});
             map.addLayer(markerClusterGroup);
             verifiedLayer=L.layerGroup().addTo(map);
