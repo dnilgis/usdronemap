@@ -35,7 +35,8 @@ const niceDate = iso => new Date(iso + 'T12:00:00Z').toLocaleDateString('en-US',
 const STATUS_LABEL = { verified: 'Verified partner', faa: 'FAA registered', listed: 'Listed', unverified: 'Unverified' };
 const STATUS_CODE = { verified: 'v', faa: 'f', listed: 'l', unverified: 'u' };
 
-function shell({ title, description, canonical, jsonld, body, depth = 1, head = '' }) {
+// claim: the page lists operators, so it loads assets/claim.js, which adds the "Claim it" link to each card or row.
+function shell({ title, description, canonical, jsonld, body, depth = 1, head = '', claim = false }) {
   const up = '../'.repeat(depth);
   return `<!DOCTYPE html>
 <html lang="en">
@@ -72,7 +73,7 @@ var c=get();if(c===null)document.getElementById('cookieConsent').classList.add('
 document.getElementById('cookieAccept').onclick=function(){set(true)};document.getElementById('cookieDecline').onclick=function(){set(false)};
 var t=document.getElementById('navToggle'),m=document.getElementById('navMobile');t.onclick=function(){var o=m.classList.toggle('open');t.setAttribute('aria-expanded',o)};})();
 </script>
-</body>
+${claim ? `<script src="${up}assets/claim.js" defer></script>\n` : ''}</body>
 </html>
 `;
 }
@@ -128,7 +129,7 @@ function statePage(st, rows, today, svcCounts, ctx) {
 <section><div class="section-inner"><h2>All operators in ${name}</h2>${svcLinks ? `<div class="svc-links">${svcLinks}</div>` : ''}<p class="note">Listed partners and businesses with a public contact come first. "FAA registered" means the name owns a spray drone on the FAA aircraft registry; it does not by itself mean they take outside work.</p><div class="listings">${sorted.map(r => card(r, today, '../', ctx)).join('')}</div></div></section>
 <section><div class="section-inner"><div class="cta-section"><h2>Fly in ${name}?</h2><p>Add your phone, website and services to your listing.</p><a href="../verify.html" class="btn btn-primary">Update your listing</a></div></div></section>
 </main>`;
-  return shell({ title: `${name} Drone Operators: Spraying, Deer Recovery, Pet Search | US Drone Map`, description: `${rows.length} drone operators in ${name}: crop spraying, thermal deer recovery and lost pet search. From the FAA aircraft registry and public directories, updated ${niceDate(today)}.`, canonical: url, jsonld, body });
+  return shell({ title: `${name} Drone Operators: Spraying, Deer Recovery, Pet Search | US Drone Map`, description: `${rows.length} drone operators in ${name}: crop spraying, thermal deer recovery and lost pet search. From the FAA aircraft registry and public directories, updated ${niceDate(today)}.`, canonical: url, jsonld, body, claim: true });
 }
 
 function servicePage(st, svc, rows, today, ctx) {
@@ -143,7 +144,7 @@ function servicePage(st, svc, rows, today, ctx) {
 <section class="hero"><div class="hero-inner"><h1>${svc.title} in ${name}</h1><p>${rows.length.toLocaleString()} ${svc.noun} in ${name}, ${withContact.toLocaleString()} with a public phone, email or website. Data updated ${niceDate(today)}.</p><div class="hero-buttons"><a href="../directory.html?state=${st}&amp;service=${svc.key === 'ag' ? 'a' : svc.key === 'deer' ? 'd' : 'p'}" class="btn btn-primary">Search and sort by distance</a><a href="${svc.guide}" class="btn btn-secondary">${svc.guideText}</a></div></div></section>
 <section><div class="section-inner"><div class="listings">${sorted.map(r => card(r, today, '../', ctx)).join('')}</div><p class="note"><a href="${slug}.html">All ${name} operators</a></p></div></section>
 </main>`;
-  return shell({ title: `${svc.title} in ${name}: ${rows.length} Operators | US Drone Map`, description: `${rows.length} ${svc.noun} in ${name}, with contact details where the business lists them. Updated ${niceDate(today)}.`, canonical: url, jsonld, body });
+  return shell({ title: `${svc.title} in ${name}: ${rows.length} Operators | US Drone Map`, description: `${rows.length} ${svc.noun} in ${name}, with contact details where the business lists them. Updated ${niceDate(today)}.`, canonical: url, jsonld, body, claim: true });
 }
 
 function aircraftText(m) {
@@ -174,12 +175,12 @@ function modelPage(m, rows, today) {
 <section class="stats-section"><div class="section-inner"><div class="stats-grid three"><div class="stat-item"><div class="stat-num">${m.ops.toLocaleString()}</div><div class="stat-label">Operators</div></div><div class="stat-item"><div class="stat-num">${m.aircraft ? m.aircraft.toLocaleString() + (m.unknown ? '+' : '') : 'n/a'}</div><div class="stat-label">Aircraft on the FAA registry</div></div><div class="stat-item"><div class="stat-num">${withContact.toLocaleString()}</div><div class="stat-label">With public contact</div></div></div></div></section>
 <section><div class="section-inner"><h2>By state</h2><div class="chips">${states.map(st => `<a href="../directory.html?model=${encodeURIComponent(m.key)}&amp;state=${st}">${N.STATES[st] || st} <span>${byState[st]}</span></a>`).join('')}</div>
 <h2 style="margin-top:32px">Every ${esc(m.name)} operator</h2><p class="note">Sorted by state, then city. Tap a column to sort. Aircraft is the number of this model the operator has on the FAA registry; blank means the count is not on file. Registry owners are listed by the name on the registration, which shows equipment, not that they take outside work.</p>
-<div class="mtable-wrap"><table class="mtable" id="mtable"><thead><tr><th aria-sort="none"><button type="button" data-c="0">Operator</button></th><th aria-sort="none"><button type="button" data-c="1">City</button></th><th aria-sort="ascending"><button type="button" data-c="2">State</button></th><th aria-sort="none"><button type="button" data-c="3">Aircraft</button></th></tr></thead><tbody>
+<div class="mtable-wrap"><table class="mtable ops" id="mtable"><thead><tr><th aria-sort="none"><button type="button" data-c="0">Operator</button></th><th aria-sort="none"><button type="button" data-c="1">City</button></th><th aria-sort="ascending"><button type="button" data-c="2">State</button></th><th aria-sort="none"><button type="button" data-c="3">Aircraft</button></th></tr></thead><tbody>
 ${table(links)}
 </tbody></table></div></div></section>
 </main>
 ${SORT_JS}`;
-    return shell({ title: `${m.name} Operators: ${m.ops} in ${states.length} States | US Drone Map`, description: `${m.ops} drone operators fly the ${m.name}, listed by state and city. ${aircraftText(m)}. Updated ${niceDate(today)}.`, canonical: url, jsonld, body });
+    return shell({ title: `${m.name} Operators: ${m.ops} in ${states.length} States | US Drone Map`, description: `${m.ops} drone operators fly the ${m.name}, listed by state and city. ${aircraftText(m)}. Updated ${niceDate(today)}.`, canonical: url, jsonld, body, claim: true });
   };
   const withLinks = build(true);
   return Buffer.byteLength(withLinks) <= MODEL_PAGE_LINK_LIMIT ? withLinks : build(false);
@@ -271,11 +272,12 @@ function pilotPage() {
   const body = `<main id="main"><section class="hero"><div class="hero-inner"><h1 id="pName">Drone operator</h1><p id="pWhere"></p></div></section>
 <section><div class="section-inner" style="max-width:760px"><div class="lcard" id="pCard"><p>Loading...</p></div><p class="note"><a href="directory.html">Back to the directory</a></p></div></section></main>
 <script src="assets/udm.js"></script>
+<script src="assets/claim.js"></script>
 <script>
 (function(){var id=new URLSearchParams(location.search).get('id'),E=UDM.esc;
 UDM.load().then(function(d){var p=d.rows.find(function(r){return r.id===id});var card=document.getElementById('pCard');
 if(!p){card.innerHTML='<p>This listing was not found. It may have been merged or renamed.</p>';document.getElementById('pName').textContent='Listing not found';return}
-var st=UDM.STATUS[p.status]||UDM.STATUS.u;document.title=p.name+' | US Drone Map';
+var st=UDM.STATUS[p.status]||UDM.STATUS.u,fix='mailto:contact@usdronemap.com?subject='+encodeURIComponent('Listing: '+p.name);document.title=p.name+' | US Drone Map';
 document.getElementById('pName').textContent=p.name;document.getElementById('pWhere').textContent=(p.city?p.city+', ':'')+(UDM.STATE_NAMES[p.st]||p.st);
 var rows=[['Status',E(st.label)+'. '+E(st.note)],['Services',E(p.svc.map(function(s){return UDM.SVC[s]}).join(', '))]];
 var pages={};UDM.models(d.rows).forEach(function(m){pages[m.key]=m.page});
@@ -287,7 +289,7 @@ if(p.web)rows.push(['Website','<a href="'+E(UDM.webHref(p.web))+'" rel="noopener
 rows.push(['Source',E(p.sources.join(', '))+(p.seen?', seen '+E(UDM.niceDate(p.seen)):'')]);
 card.innerHTML='<table style="width:100%;border-collapse:collapse">'+rows.map(function(r){return '<tr><th style="text-align:left;padding:8px 12px 8px 0;vertical-align:top;color:#666;font-weight:600;white-space:nowrap">'+r[0]+'</th><td style="padding:8px 0">'+r[1]+'</td></tr>'}).join('')+'</table>'
 +(p.lat!=null?'<p style="margin-top:12px"><a href="index.html?state='+p.st+'">See '+E(UDM.STATE_NAMES[p.st]||p.st)+' on the map</a></p>':'')
-+'<p style="margin-top:12px;font-size:.85rem;color:#666">Is this your business? <a href="verify.html">Update your listing</a> or <a href="mailto:contact@usdronemap.com?subject='+encodeURIComponent('Listing: '+p.name)+'">ask us to fix or remove it</a>.</p>';
++'<p style="margin-top:12px;font-size:.85rem;color:#666">'+(p.status==='v'?'Is this your business? <a href="'+fix+'">Ask us to update or remove it</a>.':UDMClaim.line(UDMClaim.href(p.id,''),'profile')+' or <a href="'+fix+'">ask us to fix or remove it</a>.')+'</p>';
 }).catch(function(){document.getElementById('pCard').innerHTML='<p>Could not load listings. Please refresh.</p>'});})();
 </script>`;
   return shell({ title: 'Drone Operator Profile | US Drone Map', description: 'Drone operator profile on US Drone Map.', canonical: `${BASE}/directory.html`, jsonld: [], body, depth: 0, head: '<meta name="robots" content="noindex, follow">\n' });

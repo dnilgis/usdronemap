@@ -26,11 +26,12 @@
 <main id="main"><section class="hero"><div class="hero-inner"><h1 id="pName">Drone operator</h1><p id="pWhere"></p></div></section>
 <section><div class="section-inner" style="max-width:760px"><div class="lcard" id="pCard"><p>Loading...</p></div><p class="note"><a href="directory.html">Back to the directory</a></p></div></section></main>
 <script src="assets/udm.js"></script>
+<script src="assets/claim.js"></script>
 <script>
 (function(){var id=new URLSearchParams(location.search).get('id'),E=UDM.esc;
 UDM.load().then(function(d){var p=d.rows.find(function(r){return r.id===id});var card=document.getElementById('pCard');
 if(!p){card.innerHTML='<p>This listing was not found. It may have been merged or renamed.</p>';document.getElementById('pName').textContent='Listing not found';return}
-var st=UDM.STATUS[p.status]||UDM.STATUS.u;document.title=p.name+' | US Drone Map';
+var st=UDM.STATUS[p.status]||UDM.STATUS.u,fix='mailto:contact@usdronemap.com?subject='+encodeURIComponent('Listing: '+p.name);document.title=p.name+' | US Drone Map';
 document.getElementById('pName').textContent=p.name;document.getElementById('pWhere').textContent=(p.city?p.city+', ':'')+(UDM.STATE_NAMES[p.st]||p.st);
 var rows=[['Status',E(st.label)+'. '+E(st.note)],['Services',E(p.svc.map(function(s){return UDM.SVC[s]}).join(', '))]];
 var pages={};UDM.models(d.rows).forEach(function(m){pages[m.key]=m.page});
@@ -42,7 +43,7 @@ if(p.web)rows.push(['Website','<a href="'+E(UDM.webHref(p.web))+'" rel="noopener
 rows.push(['Source',E(p.sources.join(', '))+(p.seen?', seen '+E(UDM.niceDate(p.seen)):'')]);
 card.innerHTML='<table style="width:100%;border-collapse:collapse">'+rows.map(function(r){return '<tr><th style="text-align:left;padding:8px 12px 8px 0;vertical-align:top;color:#666;font-weight:600;white-space:nowrap">'+r[0]+'</th><td style="padding:8px 0">'+r[1]+'</td></tr>'}).join('')+'</table>'
 +(p.lat!=null?'<p style="margin-top:12px"><a href="index.html?state='+p.st+'">See '+E(UDM.STATE_NAMES[p.st]||p.st)+' on the map</a></p>':'')
-+'<p style="margin-top:12px;font-size:.85rem;color:#666">Is this your business? <a href="verify.html">Update your listing</a> or <a href="mailto:contact@usdronemap.com?subject='+encodeURIComponent('Listing: '+p.name)+'">ask us to fix or remove it</a>.</p>';
++'<p style="margin-top:12px;font-size:.85rem;color:#666">'+(p.status==='v'?'Is this your business? <a href="'+fix+'">Ask us to update or remove it</a>.':UDMClaim.line(UDMClaim.href(p.id,''),'profile')+' or <a href="'+fix+'">ask us to fix or remove it</a>.')+'</p>';
 }).catch(function(){document.getElementById('pCard').innerHTML='<p>Could not load listings. Please refresh.</p>'});})();
 </script>
 <div class="faa-disclaimer">Listings come from the FAA aircraft registry and public drone directories. Check Part 107 and Part 137 certificates before you hire. <a href="about.html">About the data</a></div>
