@@ -2,7 +2,7 @@
 'use strict';
 // Read the FAA releasable aircraft registry and list every registrant of a spray-capable drone.
 // Spray drones over 55 lb are N-registered, so the registry is the public, official list of who owns one.
-// Output: _store/sources/faa-registry.json  { fetched, count, rows: [{ name, city, st, kind, makers, models, fleet }] }
+// Output: _store/sources/faa-registry.json  { fetched, count, rows: [{ name, city, st, kind, makers, models, modelCounts, fleet }] }
 // Only the registrant's name, city and state are kept. Street addresses are never read into the output.
 //
 // Usage: node tools/faa-registry.js            (downloads ReleasableAircraft.zip, about 60 MB)
@@ -64,16 +64,16 @@ function build(dir) {
     if (m['TYPE REGISTRANT'] === '5' || N.notForHireReason(name)) continue; // government, schools, makers, trusts
     agAircraft++;
     const key = `${N.nameKey(name)}|${N.normCity(m['CITY'])}|${st}`;
-    const g = groups.get(key) || { name, city: m['CITY'], st, kind: registrantKind(m['TYPE REGISTRANT'], name), makers: new Set(), models: new Set(), fleet: 0 };
+    const g = groups.get(key) || { name, city: m['CITY'], st, kind: registrantKind(m['TYPE REGISTRANT'], name), makers: new Set(), models: new Set(), counts: {}, fleet: 0 };
     g.makers.add(N.cleanMaker(mfr));
-    if (r && r.model) g.models.add(N.titleCase(r.model));
+    if (r && r.model) { const mdl = N.titleCase(r.model); g.models.add(mdl); g.counts[mdl] = (g.counts[mdl] || 0) + 1; }
     g.fleet++;
     groups.set(key, g);
   }
   const rows = [...groups.values()].map(g => ({
     name: g.kind === 'person' ? N.personDisplay(g.name) : N.displayName(g.name),
     city: N.displayCity(g.city), st: g.st, kind: g.kind,
-    makers: [...g.makers].sort(), models: [...g.models].sort(), fleet: g.fleet
+    makers: [...g.makers].sort(), models: [...g.models].sort(), modelCounts: g.counts, fleet: g.fleet
   })).sort((a, b) => a.st.localeCompare(b.st) || a.name.localeCompare(b.name));
   return { scanned, agAircraft, rows };
 }

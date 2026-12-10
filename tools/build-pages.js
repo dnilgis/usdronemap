@@ -8,12 +8,18 @@ const fs = require('fs');
 const path = require('path');
 const N = require('./lib/norm');
 const R = require('./lib/records');
+const M = require('./lib/models');
+const { modelTable } = require('./build-data');
 
 const ROOT = path.join(__dirname, '..');
 const BASE = 'https://usdronemap.com';
 const GA = 'G-WX7S46H7W1';
 const MIN_SERVICE = 3;
 const wantsPage = (n, total) => n >= MIN_SERVICE && n < total * 0.9;
+// A drone model gets its own page at models/<key>.html once this many operators fly it (assets/udm.js MODEL_PAGE_MIN).
+const MODEL_PAGE_MIN = 3;
+// Model pages stay under the page budget: past this size the operator names are listed without profile links.
+const MODEL_PAGE_LINK_LIMIT = 140000;
 const STATIC_LASTMOD = '2026-12-10'; // last edit of the hand-written pages; bump when they change
 // Service pages per state. Game recovery merged into deer recovery: one page, one set of pilots.
 const PAGE_SERVICES = [
@@ -21,7 +27,7 @@ const PAGE_SERVICES = [
   { key: 'deer', slug: 'deer-recovery', title: 'Drone Deer Recovery', noun: 'thermal drone deer and game recovery pilots', guide: '../is-drone-deer-recovery-legal.html', guideText: 'Is drone deer recovery legal in your state?' },
   { key: 'pet', slug: 'pet-recovery', title: 'Lost Pet Drone Search', noun: 'thermal drone lost pet search pilots', guide: '../pet-recovery.html', guideText: 'How a drone pet search works' }
 ];
-const ROOT_PAGES = ['', 'directory.html', 'ag-spraying.html', 'deer-recovery.html', 'game-recovery.html', 'pet-recovery.html', 'drone-deer-recovery-cost.html', 'is-drone-deer-recovery-legal.html', 'verified-partners.html', 'verify.html', 'about.html', 'states/'];
+const ROOT_PAGES = ['', 'directory.html', 'models/', 'ag-spraying.html', 'deer-recovery.html', 'game-recovery.html', 'pet-recovery.html', 'drone-deer-recovery-cost.html', 'is-drone-deer-recovery-legal.html', 'verified-partners.html', 'verify.html', 'about.html', 'states/'];
 
 const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const stateSlug = st => N.slugify(N.STATES[st]);
@@ -54,10 +60,10 @@ ${head}</head>
 <body>
 <a href="#main" class="skip-link">Skip to main content</a>
 <header><div class="header-inner"><a href="${up}index.html" class="logo">US<span>Drone</span>Map</a><nav><a href="${up}index.html">Map</a><a href="${up}directory.html">Directory</a><a href="${up}ag-spraying.html">Ag Spraying</a><a href="${up}deer-recovery.html">Deer Recovery</a><a href="${up}verify.html" class="nav-cta">Get Verified</a></nav><button class="nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false" aria-controls="navMobile"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg></button></div></header>
-<nav class="nav-mobile" id="navMobile" aria-label="Menu"><a href="${up}index.html">Map</a><a href="${up}directory.html">Directory</a><a href="${up}ag-spraying.html">Ag Spraying</a><a href="${up}deer-recovery.html">Deer Recovery</a><a href="${up}pet-recovery.html">Pet Recovery</a><a href="${up}about.html">About the data</a><a href="${up}verify.html" class="nav-cta">Get Verified</a></nav>
+<nav class="nav-mobile" id="navMobile" aria-label="Menu"><a href="${up}index.html">Map</a><a href="${up}directory.html">Directory</a><a href="${up}ag-spraying.html">Ag Spraying</a><a href="${up}deer-recovery.html">Deer Recovery</a><a href="${up}pet-recovery.html">Pet Recovery</a><a href="${up}models/">Drone models</a><a href="${up}about.html">About the data</a><a href="${up}verify.html" class="nav-cta">Get Verified</a></nav>
 ${body}
 <div class="faa-disclaimer">Listings come from the FAA aircraft registry and public drone directories. Check Part 107 and Part 137 certificates before you hire. <a href="${up}about.html">About the data</a></div>
-<footer><div class="footer-inner"><div>&copy; 2026 US Drone Map. Sister site of <a href="https://agsist.com">AGSIST</a>.</div><div class="footer-links"><a href="${up}privacy.html">Privacy</a><a href="${up}terms.html">Terms</a><a href="${up}cookie-policy.html">Cookies</a><a href="mailto:contact@usdronemap.com">Contact</a></div></div></footer>
+<footer><div class="footer-inner"><div>&copy; 2026 US Drone Map. Sister site of <a href="https://agsist.com">AGSIST</a>.</div><div class="footer-links"><a href="${up}models/">Drone models</a><a href="${up}privacy.html">Privacy</a><a href="${up}terms.html">Terms</a><a href="${up}cookie-policy.html">Cookies</a><a href="mailto:contact@usdronemap.com">Contact</a></div></div></footer>
 <div class="cookie-consent" id="cookieConsent"><div class="cookie-consent-inner"><p>We use cookies to improve your experience. <a href="${up}cookie-policy.html">Learn more</a></p><div class="cookie-consent-buttons"><button class="ccbtn btn-decline" id="cookieDecline">Decline</button><button class="ccbtn btn-accept" id="cookieAccept">Accept</button></div></div></div>
 <script>
 (function(){var K='usdm_cookie_consent';function get(){try{var d=JSON.parse(localStorage.getItem(K));return d&&d.version==='1'?d.accepted:null}catch(e){return null}}
@@ -71,7 +77,11 @@ var t=document.getElementById('navToggle'),m=document.getElementById('navMobile'
 `;
 }
 
-function card(r, today, up) {
+// Model links for a card: the model page when there is one, else the directory filtered to the model.
+function modelHref(m, up, pages) {
+  return pages.has(m.key) ? `${up}models/${m.key}.html` : `${up}directory.html?model=${encodeURIComponent(m.key)}`;
+}
+function card(r, today, up, ctx) {
   const s = R.status(r, today);
   const contact = [
     r.phone ? `<a href="tel:${r.phone.replace(/[^0-9]/g, '')}">${esc(r.phone)}</a>` : '',
@@ -80,9 +90,14 @@ function card(r, today, up) {
   ].filter(Boolean).join('');
   return `<div class="lcard${s === 'verified' ? ' v' : ''}"><h3>${esc(r.name)}<span class="st s-${STATUS_CODE[s]}">${s === 'verified' ? '&#11088; ' : ''}${STATUS_LABEL[s]}</span></h3>`
     + `<div class="where">${esc(r.city || 'City not listed')}, ${r.st}</div>`
-    + `<div class="tags">${r.svc.map(k => `<span class="tag">${esc(N.SERVICES[k])}</span>`).join('')}${r.makers.length ? `<span class="tag">${esc(r.makers.join(', '))}${r.fleet ? ` (${r.fleet})` : ''}</span>` : ''}</div>`
+    + `<div class="tags">${r.svc.map(k => `<span>${esc(N.SERVICES[k])}</span>`).join('')}${drones(r, up, ctx)}</div>`
     + (contact ? `<div class="contact">${contact}</div>` : '')
     + `<a class="more" href="${up}pilot.html?id=${encodeURIComponent(r.id)}">Profile</a></div>`;
+}
+function drones(r, up, ctx) {
+  const ms = ctx && ctx.models.get(r) || [];
+  if (ms.length) return ms.map(m => `<a href="${modelHref(m, up, ctx.pages)}">${esc(m.name)}${m.n ? ` (${m.n})` : ''}</a>`).join('');
+  return r.makers.length ? `<span>${esc(r.makers.join(', '))}${r.fleet ? ` (${r.fleet})` : ''}</span>` : '';
 }
 // LocalBusiness only for a business that listed itself with a public contact; never for a registry-only row or a person.
 function localBusiness(r) {
@@ -98,7 +113,7 @@ function sortForPage(rows, today) {
   return rows.slice().sort((a, b) => (rank[R.status(a, today)] - rank[R.status(b, today)]) || (!!(b.phone || b.web) - !!(a.phone || a.web)) || R.compareNames(a.name, b.name));
 }
 
-function statePage(st, rows, today, svcCounts) {
+function statePage(st, rows, today, svcCounts, ctx) {
   const name = N.STATES[st], slug = stateSlug(st), url = `${BASE}/states/${slug}.html`;
   const withContact = rows.filter(r => r.phone || r.email || r.web).length;
   const sorted = sortForPage(rows, today);
@@ -110,13 +125,13 @@ function statePage(st, rows, today, svcCounts) {
 <main id="main">
 <section class="hero"><div class="hero-inner"><h1>Drone Operators in ${name}</h1><p>${rows.length.toLocaleString()} drone spray, deer recovery and pet search operators in ${name}. Data updated ${niceDate(today)}.</p><div class="hero-buttons"><a href="../directory.html?state=${st}" class="btn btn-primary">Search ${name}</a><a href="../index.html?state=${st}" class="btn btn-secondary">View on map</a></div></div></section>
 <section class="stats-section"><div class="section-inner"><div class="stats-grid three"><div class="stat-item"><div class="stat-num">${rows.length.toLocaleString()}</div><div class="stat-label">Operators</div></div><div class="stat-item"><div class="stat-num">${(svcCounts.ag || 0).toLocaleString()}</div><div class="stat-label">Ag spraying</div></div><div class="stat-item"><div class="stat-num">${withContact.toLocaleString()}</div><div class="stat-label">With public contact</div></div></div></div></section>
-<section><div class="section-inner"><h2>All operators in ${name}</h2>${svcLinks ? `<div class="svc-links">${svcLinks}</div>` : ''}<p class="note">Listed partners and businesses with a public contact come first. "FAA registered" means the name owns a spray drone on the FAA aircraft registry; it does not by itself mean they take outside work.</p><div class="listings">${sorted.map(r => card(r, today, '../')).join('')}</div></div></section>
+<section><div class="section-inner"><h2>All operators in ${name}</h2>${svcLinks ? `<div class="svc-links">${svcLinks}</div>` : ''}<p class="note">Listed partners and businesses with a public contact come first. "FAA registered" means the name owns a spray drone on the FAA aircraft registry; it does not by itself mean they take outside work.</p><div class="listings">${sorted.map(r => card(r, today, '../', ctx)).join('')}</div></div></section>
 <section><div class="section-inner"><div class="cta-section"><h2>Fly in ${name}?</h2><p>Add your phone, website and services to your listing.</p><a href="../verify.html" class="btn btn-primary">Update your listing</a></div></div></section>
 </main>`;
   return shell({ title: `${name} Drone Operators: Spraying, Deer Recovery, Pet Search | US Drone Map`, description: `${rows.length} drone operators in ${name}: crop spraying, thermal deer recovery and lost pet search. From the FAA aircraft registry and public directories, updated ${niceDate(today)}.`, canonical: url, jsonld, body });
 }
 
-function servicePage(st, svc, rows, today) {
+function servicePage(st, svc, rows, today, ctx) {
   const name = N.STATES[st], slug = stateSlug(st), url = `${BASE}/states/${slug}-${svc.slug}.html`;
   const sorted = sortForPage(rows, today);
   const withContact = rows.filter(r => r.phone || r.email || r.web).length;
@@ -126,9 +141,84 @@ function servicePage(st, svc, rows, today) {
   const body = `<nav class="breadcrumb" aria-label="Breadcrumb"><a href="../index.html">Home</a><span>&rsaquo;</span><a href="${slug}.html">${name}</a><span>&rsaquo;</span><strong>${svc.title}</strong></nav>
 <main id="main">
 <section class="hero"><div class="hero-inner"><h1>${svc.title} in ${name}</h1><p>${rows.length.toLocaleString()} ${svc.noun} in ${name}, ${withContact.toLocaleString()} with a public phone, email or website. Data updated ${niceDate(today)}.</p><div class="hero-buttons"><a href="../directory.html?state=${st}&amp;service=${svc.key === 'ag' ? 'a' : svc.key === 'deer' ? 'd' : 'p'}" class="btn btn-primary">Search and sort by distance</a><a href="${svc.guide}" class="btn btn-secondary">${svc.guideText}</a></div></div></section>
-<section><div class="section-inner"><div class="listings">${sorted.map(r => card(r, today, '../')).join('')}</div><p class="note"><a href="${slug}.html">All ${name} operators</a></p></div></section>
+<section><div class="section-inner"><div class="listings">${sorted.map(r => card(r, today, '../', ctx)).join('')}</div><p class="note"><a href="${slug}.html">All ${name} operators</a></p></div></section>
 </main>`;
   return shell({ title: `${svc.title} in ${name}: ${rows.length} Operators | US Drone Map`, description: `${rows.length} ${svc.noun} in ${name}, with contact details where the business lists them. Updated ${niceDate(today)}.`, canonical: url, jsonld, body });
+}
+
+function aircraftText(m) {
+  if (!m.aircraft) return 'The FAA registry count for this model is not on file';
+  return `${m.unknown ? 'At least ' : ''}${m.aircraft.toLocaleString()} aircraft on the FAA registry`;
+}
+const SORT_JS = `<script>
+(function(){var t=document.getElementById('mtable');if(!t)return;var b=t.tBodies[0],dir={};
+function key(r,c){var v=r.cells[c].textContent.trim();return c===3?(+v||0):v.toLowerCase()}
+t.tHead.addEventListener('click',function(e){var h=e.target.closest('button');if(!h)return;var c=+h.dataset.c,d=dir[c]=-(dir[c]||(c===3?1:-1));
+var rows=[].slice.call(b.rows);rows.sort(function(x,y){var a=key(x,c),z=key(y,c);if(a===z){a=key(x,2)+key(x,1)+key(x,0);z=key(y,2)+key(y,1)+key(y,0)}if(a==='')return 1;if(z==='')return -1;return a<z?-d:a>z?d:0});
+rows.forEach(function(r){b.appendChild(r)});[].forEach.call(t.tHead.querySelectorAll('th'),function(th,i){th.setAttribute('aria-sort',i===c?(d>0?'ascending':'descending'):'none')})});})();
+</script>`;
+
+function modelPage(m, rows, today) {
+  const url = `${BASE}/models/${m.key}.html`;
+  rows = rows.slice().sort((a, b) => a.r.st.localeCompare(b.r.st) || (!a.r.city - !b.r.city) || a.r.city.localeCompare(b.r.city) || R.compareNames(a.r.name, b.r.name));
+  const byState = {};
+  for (const x of rows) byState[x.r.st] = (byState[x.r.st] || 0) + 1;
+  const states = Object.keys(byState).sort((a, b) => byState[b] - byState[a] || a.localeCompare(b));
+  const withContact = rows.filter(x => x.r.phone || x.r.email || x.r.web).length;
+  const table = links => rows.map(x => `<tr><td>${links ? `<a href="../pilot.html?id=${encodeURIComponent(x.r.id)}">${esc(x.r.name)}</a>` : esc(x.r.name)}<td>${esc(x.r.city)}<td>${x.r.st}<td>${x.n || ''}`).join('\n');
+  const jsonld = [{ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Home', item: `${BASE}/` }, { '@type': 'ListItem', position: 2, name: 'Drone models', item: `${BASE}/models/` }, { '@type': 'ListItem', position: 3, name: m.name, item: url }] }];
+  const build = links => {
+    const body = `<nav class="breadcrumb" aria-label="Breadcrumb"><a href="../index.html">Home</a><span>&rsaquo;</span><a href="index.html">Drone models</a><span>&rsaquo;</span><strong>${esc(m.name)}</strong></nav>
+<main id="main">
+<section class="hero"><div class="hero-inner"><h1>${esc(m.name)} Operators</h1><p>${m.ops.toLocaleString()} operators in ${states.length} state${states.length === 1 ? '' : 's'} fly the ${esc(m.name)}. ${aircraftText(m)}. Data updated ${niceDate(today)}.</p><div class="hero-buttons"><a href="../directory.html?model=${encodeURIComponent(m.key)}" class="btn btn-primary">Search and sort by distance</a><a href="index.html" class="btn btn-secondary">All drone models</a></div></div></section>
+<section class="stats-section"><div class="section-inner"><div class="stats-grid three"><div class="stat-item"><div class="stat-num">${m.ops.toLocaleString()}</div><div class="stat-label">Operators</div></div><div class="stat-item"><div class="stat-num">${m.aircraft ? m.aircraft.toLocaleString() + (m.unknown ? '+' : '') : 'n/a'}</div><div class="stat-label">Aircraft on the FAA registry</div></div><div class="stat-item"><div class="stat-num">${withContact.toLocaleString()}</div><div class="stat-label">With public contact</div></div></div></div></section>
+<section><div class="section-inner"><h2>By state</h2><div class="chips">${states.map(st => `<a href="../directory.html?model=${encodeURIComponent(m.key)}&amp;state=${st}">${N.STATES[st] || st} <span>${byState[st]}</span></a>`).join('')}</div>
+<h2 style="margin-top:32px">Every ${esc(m.name)} operator</h2><p class="note">Sorted by state, then city. Tap a column to sort. Aircraft is the number of this model the operator has on the FAA registry; blank means the count is not on file. Registry owners are listed by the name on the registration, which shows equipment, not that they take outside work.</p>
+<div class="mtable-wrap"><table class="mtable" id="mtable"><thead><tr><th aria-sort="none"><button type="button" data-c="0">Operator</button></th><th aria-sort="none"><button type="button" data-c="1">City</button></th><th aria-sort="ascending"><button type="button" data-c="2">State</button></th><th aria-sort="none"><button type="button" data-c="3">Aircraft</button></th></tr></thead><tbody>
+${table(links)}
+</tbody></table></div></div></section>
+</main>
+${SORT_JS}`;
+    return shell({ title: `${m.name} Operators: ${m.ops} in ${states.length} States | US Drone Map`, description: `${m.ops} drone operators fly the ${m.name}, listed by state and city. ${aircraftText(m)}. Updated ${niceDate(today)}.`, canonical: url, jsonld, body });
+  };
+  const withLinks = build(true);
+  return Buffer.byteLength(withLinks) <= MODEL_PAGE_LINK_LIMIT ? withLinks : build(false);
+}
+
+function modelsIndex(all, today) {
+  const total = all.reduce((n, m) => n + m.ops, 0);
+  const row = m => `<tr><td><a href="${m.page ? `${m.key}.html` : `../directory.html?model=${encodeURIComponent(m.key)}`}">${esc(m.name)}</a><td>${m.ops}<td>${m.aircraft ? m.aircraft.toLocaleString() + (m.unknown ? '+' : '') : ''}`;
+  const body = `<nav class="breadcrumb" aria-label="Breadcrumb"><a href="../index.html">Home</a><span>&rsaquo;</span><strong>Drone models</strong></nav>
+<main id="main"><section class="hero"><div class="hero-inner"><h1>Spray Drone Models</h1><p>${all.length} drone models flown by US operators, from the FAA aircraft registry and public directories. Pick a model to see every operator who flies it, by state and city. Data updated ${niceDate(today)}.</p></div></section>
+<section><div class="section-inner"><p class="note">Operators counts each business or registrant once per model. Aircraft is the total on the FAA registry; a + means some operators' counts are not on file. One name per model: T100, Agras T100 and DJI T100 are all DJI Agras T100.</p>
+<div class="mtable-wrap"><table class="mtable" id="mtable"><thead><tr><th aria-sort="none"><button type="button" data-c="0">Model</button></th><th aria-sort="descending"><button type="button" data-c="1">Operators</button></th><th aria-sort="none"><button type="button" data-c="2">Aircraft</button></th></tr></thead><tbody>
+${all.map(row).join('\n')}
+</tbody></table></div></div></section></main>
+<script>
+(function(){var t=document.getElementById('mtable'),b=t.tBodies[0],dir={};
+function key(r,c){var v=r.cells[c].textContent.trim();return c>0?(parseInt(v.replace(/,/g,''),10)||0):v.toLowerCase()}
+t.tHead.addEventListener('click',function(e){var h=e.target.closest('button');if(!h)return;var c=+h.dataset.c,d=dir[c]=-(dir[c]||(c>0?1:-1));
+var rows=[].slice.call(b.rows);rows.sort(function(x,y){var a=key(x,c),z=key(y,c);return a<z?-d:a>z?d:0});rows.forEach(function(r){b.appendChild(r)});
+[].forEach.call(t.tHead.querySelectorAll('th'),function(th,i){th.setAttribute('aria-sort',i===c?(d>0?'ascending':'descending'):'none')})});})();
+</script>`;
+  return shell({ title: 'Spray Drone Models: Who Flies Each One | US Drone Map', description: `${all.length} drone models flown by ${total.toLocaleString()} US operator listings. See every DJI Agras, XAG, Hylio, EAVision and Talos operator by state and city.`, canonical: `${BASE}/models/`, jsonld: [], body });
+}
+
+// Every model with operator and aircraft counts, the same numbers as UDM.models in the browser.
+function modelStats(listings) {
+  const t = modelTable(listings), stats = new Map(), byRow = new Map(), members = new Map();
+  listings.forEach((r, i) => {
+    byRow.set(r, t.perRow[i]);
+    for (const m of t.perRow[i]) {
+      const e = stats.get(m.key) || { key: m.key, name: m.name, maker: m.maker, ops: 0, aircraft: 0, unknown: 0 };
+      e.ops++; if (m.n) e.aircraft += m.n; else e.unknown++;
+      stats.set(m.key, e);
+      (members.get(m.key) || members.set(m.key, []).get(m.key)).push({ r, n: m.n });
+    }
+  });
+  const all = [...stats.values()].sort((a, b) => b.ops - a.ops || a.name.localeCompare(b.name));
+  all.forEach(m => { m.page = m.ops >= MODEL_PAGE_MIN; });
+  return { all, byRow, members, pages: new Set(all.filter(m => m.page).map(m => m.key)) };
 }
 
 function redirectStub(target) {
@@ -188,7 +278,9 @@ if(!p){card.innerHTML='<p>This listing was not found. It may have been merged or
 var st=UDM.STATUS[p.status]||UDM.STATUS.u;document.title=p.name+' | US Drone Map';
 document.getElementById('pName').textContent=p.name;document.getElementById('pWhere').textContent=(p.city?p.city+', ':'')+(UDM.STATE_NAMES[p.st]||p.st);
 var rows=[['Status',E(st.label)+'. '+E(st.note)],['Services',E(p.svc.map(function(s){return UDM.SVC[s]}).join(', '))]];
-if(p.makers.length)rows.push(['Drones',E(p.makers.join(', '))+(p.models.length?' ('+E(p.models.join(', '))+')':'')+(p.fleet?', '+p.fleet+' registered':'')]);
+var pages={};UDM.models(d.rows).forEach(function(m){pages[m.key]=m.page});
+if(p.makers.length)rows.push(['Drones',E(p.makers.join(', '))+(p.fleet?', '+p.fleet+' registered':'')]);
+if(p.models.length)rows.push(['Models',p.models.map(function(m){return '<a href="'+E(UDM.modelUrl(m,'',pages[m.key]))+'">'+E(m.name)+'</a>'+(m.n?' ('+m.n+')':'')}).join(', ')]);
 if(p.phone)rows.push(['Phone','<a href="'+UDM.telHref(p.phone)+'">'+E(p.phone)+'</a>']);
 if(p.email)rows.push(['Email','<a href="mailto:'+E(p.email)+'">'+E(p.email)+'</a>']);
 if(p.web)rows.push(['Website','<a href="'+E(UDM.webHref(p.web))+'" rel="noopener nofollow">'+E(p.web)+'</a>']);
@@ -211,21 +303,34 @@ function main() {
   const byState = {};
   for (const r of listings) if (N.STATES[r.st]) (byState[r.st] = byState[r.st] || []).push(r);
   const built = new Set(), urls = [];
+  const ms = modelStats(listings);
+  const ctx = { models: ms.byRow, pages: ms.pages };
   const write = (f, html) => { fs.writeFileSync(path.join(dir, f), html); built.add(f); };
   for (const st of Object.keys(byState)) {
     const rows = byState[st], slug = stateSlug(st);
     const svcCounts = {};
     for (const s of PAGE_SERVICES) svcCounts[s.key] = rows.filter(r => r.svc.includes(s.key)).length;
-    write(`${slug}.html`, statePage(st, rows, today, svcCounts));
+    write(`${slug}.html`, statePage(st, rows, today, svcCounts, ctx));
     urls.push({ loc: `${BASE}/states/${slug}.html`, lastmod: today });
     for (const s of PAGE_SERVICES) {
       if (wantsPage(svcCounts[s.key], rows.length)) {
-        write(`${slug}-${s.slug}.html`, servicePage(st, s, rows.filter(r => r.svc.includes(s.key)), today));
+        write(`${slug}-${s.slug}.html`, servicePage(st, s, rows.filter(r => r.svc.includes(s.key)), today, ctx));
         urls.push({ loc: `${BASE}/states/${slug}-${s.slug}.html`, lastmod: today });
       }
     }
   }
   write('index.html', indexPage(byState, today));
+  // Model pages: one per model with MODEL_PAGE_MIN or more operators; anything else in models/ is removed.
+  const mdir = path.join(ROOT, 'models');
+  fs.mkdirSync(mdir, { recursive: true });
+  const mbuilt = new Set(['index.html']);
+  fs.writeFileSync(path.join(mdir, 'index.html'), modelsIndex(ms.all, today));
+  for (const m of ms.all.filter(x => x.page)) {
+    fs.writeFileSync(path.join(mdir, `${m.key}.html`), modelPage(m, ms.members.get(m.key), today));
+    mbuilt.add(`${m.key}.html`);
+    urls.push({ loc: `${BASE}/models/${m.key}.html`, lastmod: today });
+  }
+  for (const f of fs.readdirSync(mdir)) if (!mbuilt.has(f)) fs.unlinkSync(path.join(mdir, f));
   fs.writeFileSync(path.join(ROOT, 'about.html'), aboutPage(listings, meta, today));
   fs.writeFileSync(path.join(ROOT, 'pilot.html'), pilotPage());
   // Every other .html in states/ is a retired URL: point it at its state page (or the index) and keep it out of the index.
@@ -239,11 +344,12 @@ function main() {
     fs.writeFileSync(full, redirectStub(owner ? `${owner}.html` : 'index.html'));
     stubs++;
   }
-  const rootUrls = ROOT_PAGES.map(p => ({ loc: `${BASE}/${p}`, lastmod: p === '' || p === 'directory.html' || p === 'states/' ? today : STATIC_LASTMOD }));
+  const rootUrls = ROOT_PAGES.map(p => ({ loc: `${BASE}/${p}`, lastmod: p === '' || p === 'directory.html' || p === 'states/' || p === 'models/' ? today : STATIC_LASTMOD }));
   const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${[...rootUrls, ...urls].map(u => `  <url><loc>${u.loc}</loc><lastmod>${u.lastmod}</lastmod></url>`).join('\n')}\n</urlset>\n`;
   fs.writeFileSync(path.join(ROOT, 'sitemap.xml'), xml);
   const biggest = [...built].map(f => [f, fs.statSync(path.join(dir, f)).size]).sort((a, b) => b[1] - a[1])[0];
-  console.log(JSON.stringify({ statePages: Object.keys(byState).length, servicePages: urls.length - Object.keys(byState).length, stubs, sitemapUrls: rootUrls.length + urls.length, biggest }));
+  const mbig = [...mbuilt].map(f => [f, fs.statSync(path.join(mdir, f)).size]).sort((a, b) => b[1] - a[1])[0];
+  console.log(JSON.stringify({ modelPages: mbuilt.size - 1, biggestModelPage: mbig, statePages: Object.keys(byState).length, servicePages: urls.length - Object.keys(byState).length - (mbuilt.size - 1), stubs, sitemapUrls: rootUrls.length + urls.length, biggest }));
 }
 if (require.main === module) main();
-module.exports = { localBusiness, statePage, servicePage, redirectStub, wantsPage, MIN_SERVICE };
+module.exports = { localBusiness, statePage, servicePage, redirectStub, wantsPage, MIN_SERVICE, MODEL_PAGE_MIN, modelStats, modelPage, modelsIndex };

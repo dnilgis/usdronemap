@@ -19,25 +19,28 @@ The FAA does not publish a downloadable list of Part 137 certificate holders, so
 - `data/map.json`: compact copy the map, directory and profile page load (about 170 KB gzipped).
 - `data/meta.json`: data date, counts and last good sizes for the guard.
 - `states/`: generated state pages and state service pages. Do not edit by hand. Retired URLs become small redirect pages.
+- `models/`: generated drone model pages (one per model with 3 or more operators) and the model index. Do not edit by hand.
 - `index.html`, `directory.html`, `pilot.html` (profile, built by `build-pages.js`), `about.html` (built), and the hand-written guide pages.
 - `vendor/leaflet/`: Leaflet 1.9.4 and markercluster 1.4.1, self-hosted.
 - `tools/geo/`: Census 2023 state outlines and place centroids, used to check that every point falls in its stated state.
 
 ## Refresh
 
-Actions, "Refresh data" (manual for now; a monthly schedule is proposed in the workflow file):
+Actions, "Refresh data": runs on the 3rd of each month at 09:17 UTC, or by hand.
 
 ```
 node tools/faa-registry.js          # about 60 MB download
 node tools/collect-directories.js   # polite crawl of tools/sources.json
 node tools/build-data.js            # merge, dedupe, guard, write data/
-node tools/build-pages.js           # states/, about.html, pilot.html, sitemap.xml
+node tools/build-pages.js           # states/, models/, about.html, pilot.html, sitemap.xml
 node --test tools/test/*.test.js
 ```
 
 `build-data.js` refuses to write when the merged list falls under 90% of the last good list or the FAA read falls under 90% of the last good FAA read. A directory source that comes back short keeps its last good rows.
 
 Statuses: Verified partner; FAA registered (seen on the registry in the last 13 months); Listed (seen on a public directory in the last 13 months); Unverified (from the May 2026 list, not yet confirmed).
+
+Drone models: `tools/lib/models.js` gives every model one name (T100, AGRAS T100 and DJI T100 are all DJI Agras T100). `data/map.json` carries a model table; each row lists its models with the aircraft count the FAA registry gives, where known. The directory filters by model with `directory.html?model=<key>`.
 
 The May 2026 list was moved in with `tools/migrate-legacy.js` (input: `git show 5a55e5c:pilots.json`).
 

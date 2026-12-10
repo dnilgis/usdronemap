@@ -9,7 +9,7 @@ const read = f => fs.readFileSync(path.join(ROOT, f), 'utf8');
 const htmlFiles = dir => fs.readdirSync(path.join(ROOT, dir)).filter(f => f.endsWith('.html')).map(f => path.join(dir, f));
 
 test('no em dashes in page copy', () => {
-  for (const f of [...htmlFiles('.'), ...htmlFiles('states')]) assert.ok(!/—|&mdash;|\\u2014/.test(read(f)), f);
+  for (const f of [...htmlFiles('.'), ...htmlFiles('states'), ...htmlFiles('models')]) assert.ok(!/—|&mdash;|\\u2014/.test(read(f)), f);
 });
 
 test('no claims the data cannot back', () => {
@@ -21,7 +21,7 @@ test('no claims the data cannot back', () => {
 
 test('every internal link and asset resolves to a file', () => {
   const missing = [];
-  for (const f of [...htmlFiles('.'), ...htmlFiles('states')]) {
+  for (const f of [...htmlFiles('.'), ...htmlFiles('states'), ...htmlFiles('models')]) {
     const s = read(f).replace(/<script(?![^>]*src)[\s\S]*?<\/script>/gi, '');
     for (const m of s.matchAll(/(?:href|src)="([^"#?]+)(?:[?#][^"]*)?"/g)) {
       const u = m[1];
@@ -57,4 +57,8 @@ test('state pages state their counts in the HTML', () => {
   const s = read('states/iowa.html');
   assert.match(s, /<div class="stat-num">\d[\d,]*<\/div><div class="stat-label">Operators<\/div>/);
   assert.ok(s.length < 150 * 1024, 'state page under 150 KB');
+});
+
+test('every generated page is under 150 KB', () => {
+  for (const f of [...htmlFiles('states'), ...htmlFiles('models')]) assert.ok(fs.statSync(path.join(ROOT, f)).size < 150 * 1024, f);
 });

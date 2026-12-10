@@ -9,6 +9,7 @@ const fs = require('fs');
 const path = require('path');
 const N = require('./lib/norm');
 const R = require('./lib/records');
+const M = require('./lib/models');
 
 const ROOT = path.join(__dirname, '..');
 const P = f => path.join(ROOT, 'data', f);
@@ -29,6 +30,7 @@ function toRecord(row, srcId, day) {
     svc: Object.keys(N.SERVICES).filter(k => (row.svc || ['ag']).includes(k)),
     phone: N.formatPhone(row.phone), email: N.cleanEmail(row.email), web: N.cleanWebsite(row.web),
     makers: row.makers || [], models: row.models || [], fleet: row.fleet || null,
+    ...(row.modelCounts ? { modelCounts: row.modelCounts } : {}),
     lat: row.lat ?? null, lon: row.lon ?? null, src: { [srcId]: { first: day, last: day } }
   });
   const fix = R.fixLocation(r);
@@ -87,16 +89,29 @@ function clientIds(list) {
 function compact(list, today) {
   const srcTable = [], srcIdx = new Map();
   const code = s => { if (!srcIdx.has(s)) { srcIdx.set(s, srcTable.length); srcTable.push(SOURCE_NAMES[s] || s); } return srcIdx.get(s); };
+  // Models ship once in a table ([key, name, maker]); a row lists "index" or "index:aircraft".
+  const models = modelTable(list);
   const fields = ['name', 'city', 'st', 'lat', 'lon', 'svc', 'status', 'kind', 'phone', 'email', 'web', 'makers', 'models', 'fleet', 'src', 'seen'];
-  const rows = list.map(r => {
+  const rows = list.map((r, i) => {
     const seen = Object.values(r.src).map(s => s.last).filter(Boolean).sort().pop() || '';
+    const mcol = models.perRow[i].map(m => models.index.get(m.key) + (m.n ? ':' + m.n : '')).join('|');
     return [r.name, r.city, r.st, r.lat, r.lon, r.svc.map(s => SVC_CODE[s]).join(''), STATUS_CODE[R.status(r, today)], r.kind === 'person' ? 'p' : 'b',
-      r.phone, r.email, r.web, r.makers.join('|'), r.models.join('|'), r.fleet || 0, Object.keys(r.src).map(code).join('|'), seen];
+      r.phone, r.email, r.web, r.makers.join('|'), mcol, r.fleet || 0, Object.keys(r.src).map(code).join('|'), seen];
   });
   // Profile ids are rebuilt in the browser from name, city and state (see clientIds); only the ones that differ ship.
   const client = clientIds(list), ids = {};
   list.forEach((r, i) => { if (r.id !== client[i]) ids[i] = r.id; });
-  return { updated: today, fields, sources: srcTable, ids, rows };
+  return { updated: today, fields, sources: srcTable, models: models.table, ids, rows };
+}
+
+// Canonical models for every row, and one table of them sorted by how many operators fly each.
+function modelTable(list) {
+  const hints = M.makerHints(list);
+  const perRow = list.map(r => M.rowModels(r, hints));
+  const ops = new Map(), info = new Map();
+  perRow.forEach(ms => ms.forEach(m => { ops.set(m.key, (ops.get(m.key) || 0) + 1); info.set(m.key, m); }));
+  const keys = [...ops.keys()].sort((a, b) => ops.get(b) - ops.get(a) || info.get(a).name.localeCompare(info.get(b).name));
+  return { perRow, table: keys.map(k => [k, info.get(k).name, info.get(k).maker]), index: new Map(keys.map((k, i) => [k, i])) };
 }
 
 function counts(list, today) {
@@ -152,4 +167,4 @@ function main() {
   console.log(JSON.stringify({ before, after: list.length, merged: report.sources, status: c.byStatus, plotted: c.plotted }, null, 1));
 }
 if (require.main === module) { try { main(); } catch (e) { console.error(e.message); process.exit(1); } }
-module.exports = { mergeSource, toRecord, compact, counts, findMatch, clientIds };
+module.exports = { mergeSource, toRecord, compact, counts, findMatch, clientIds, modelTable };

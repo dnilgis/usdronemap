@@ -50,6 +50,8 @@ function merge(a, b) {
   out.makers = [...new Set([...a.makers, ...b.makers])].sort();
   out.models = [...new Set([...a.models, ...b.models])].sort();
   out.fleet = Math.max(a.fleet || 0, b.fleet || 0) || null;
+  // Aircraft per model: the newer registry read wins (it replaces the older count, it does not add to it).
+  if (b.modelCounts && Object.keys(b.modelCounts).length) out.modelCounts = { ...b.modelCounts };
   out.verified = a.verified || b.verified;
   if (a.removed || b.removed) out.removed = true;
   out.kind = a.kind === 'business' || b.kind === 'business' ? 'business' : 'person';

@@ -223,6 +223,7 @@
         <a href="game-recovery.html">Game Recovery</a>
         <a href="pet-recovery.html">Pet Recovery</a>
         <a href="verified-partners.html">⭐ Verified Partners</a>
+        <a href="models/">Drone models</a>
         <a href="about.html">About the data</a>
         <a href="verify.html" class="nav-cta" style="text-align:center;margin-top:8px">Get Verified</a>
     </nav>
@@ -346,7 +347,7 @@
             }
         };
         
-        let all=[],shown=[],map,cluster,partnerLayer,userLoc=null,userMarker=null;
+        let all=[],shown=[],map,cluster,partnerLayer,userLoc=null,userMarker=null,modelPages={};
         const Q={text:'',service:'',state:'',maker:'',contact:false};
         const esc=s=>UDM.esc(s);
 
@@ -386,6 +387,7 @@
             b+=`<div class="popup-location">${esc(p.city?p.city+', ':'')}${esc(p.st)}${p.dist!=null?` · ${Math.round(p.dist)} mi`:''}</div>`;
             if(p.svc.length) b+=`<div class="popup-services">${p.svc.map(s=>`<span class="popup-service-tag">${esc(UDM.SVC[s])}</span>`).join('')}</div>`;
             if(p.makers.length) b+=`<div class="popup-row"><span class="popup-lbl">Drones</span><span class="popup-val">${esc(p.makers.join(', '))}${p.fleet?` (${p.fleet} registered)`:''}</span></div>`;
+            if(p.models.length) b+=`<div class="popup-row"><span class="popup-lbl">Models</span><span class="popup-val">${p.models.map(m=>`<a href="${esc(UDM.modelUrl(m,'',modelPages[m.key]))}">${esc(m.name)}</a>`).join(', ')}</span></div>`;
             if(p.phone) b+=`<div class="popup-row"><span class="popup-lbl">Phone</span><span class="popup-val"><a href="${UDM.telHref(p.phone)}">${esc(p.phone)}</a></span></div>`;
             if(p.email) b+=`<div class="popup-row"><span class="popup-lbl">Email</span><span class="popup-val"><a href="mailto:${esc(p.email)}">${esc(p.email)}</a></span></div>`;
             if(p.web) b+=`<div class="popup-row"><span class="popup-lbl">Website</span><span class="popup-val"><a href="${esc(UDM.webHref(p.web))}" target="_blank" rel="noopener nofollow">${esc(p.web.replace(/^www\./,''))}</a></span></div>`;
@@ -477,6 +479,7 @@
             try{
                 const d=await UDM.load();
                 all=d.rows;
+                UDM.models(all).forEach(m=>{modelPages[m.key]=m.page});
                 fillSelects();
                 document.getElementById('statPilots').textContent=all.length.toLocaleString();
                 document.getElementById('statStates').textContent=new Set(all.map(p=>p.st)).size;
