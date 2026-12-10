@@ -1,0 +1,11 @@
+{
+ "note": "Public drone service directories. Each source lists businesses that asked to be shown. The collector keeps facts only. Set enabled to false to pause a source. follow is a regex of detail-page links to visit, up to maxPages pages.",
+ "sources": [
+  { "id": "dronedeerrecovery", "site": "dronedeerrecovery.com", "start": ["https://www.dronedeerrecovery.com/pages/pilot-map"], "services": ["deer"], "maxPages": 3, "follow": "^https://(www\\.dronedeerrecovery\\.com/pages/pilot|[a-z0-9.-]*(storemapper|stockist|storelocator|mapme)[a-z0-9.-]*)/" },
+  { "id": "mddrnetwork", "site": "mddrnetwork.com", "start": ["https://mddrnetwork.com/"], "services": ["deer"], "state": "MO", "maxPages": 3, "follow": "^https://mddrnetwork\\.com/(pilots?|map|members?)" },
+  { "id": "p1drones-indiana", "site": "p1drones.com", "start": ["https://p1drones.com/indiana-deer-recovery-map/"], "services": ["deer"], "state": "IN", "maxPages": 1 },
+  { "id": "agrispraydrones", "site": "agrispraydrones.com", "start": ["https://agrispraydrones.com/custom-applicator-locator", "https://shop.agrispraydrones.com/pages/customapplicatormap"], "services": ["ag"], "maxPages": 4, "follow": "^https://[a-z0-9.-]*(storemapper|stockist|storelocator|storepoint)[a-z0-9.-]*/" },
+  { "id": "flyservice", "site": "flyservice.ai", "start": ["https://www.flyservice.ai/services/deer-recovery"], "services": ["deer"], "maxPages": 1 },
+  { "id": "skyytask", "site": "skyytask.com", "start": ["https://skyytask.com/services/drone-deer-recovery-thermal/"], "services": ["deer"], "maxPages": 1 }
+ ]
+}
