@@ -340,7 +340,7 @@ function claimPage() {
 </div>
 </div></section></main>
 <style>
-.claim-wrap{max-width:980px}.claim-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:20px}
+[hidden]{display:none!important}.claim-wrap{max-width:980px}.claim-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:20px}
 .claim-wrap h2{font-size:1.15rem;font-weight:800;margin-bottom:12px;text-align:left}
 .claim-list{list-style:none;padding:0}.claim-list li{padding:8px 0 8px 28px;position:relative;font-size:.93rem;color:#374151}
 .claim-list li::before{content:'\\2713';position:absolute;left:0;top:9px;width:20px;height:20px;background:#dcfce7;color:#16a34a;border-radius:50%;font-size:.72rem;font-weight:800;display:flex;align-items:center;justify-content:center}
@@ -349,7 +349,9 @@ function claimPage() {
 .claim-form-card input,.claim-form-card textarea{width:100%;padding:10px 12px;border:1px solid #d1d5db;border-radius:8px;font:inherit;font-size:16px;background:#fff}
 .claim-form-card input:focus,.claim-form-card textarea:focus{outline:2px solid #f97316;border-color:#f97316}
 .claim-form-card .hint{font-size:.78rem;color:#777;margin-top:6px}.claim-err{color:#b91c1c;font-size:.85rem;margin-top:10px}
-.claim-btn{width:100%;margin-top:14px}.claim-h2b{margin-top:28px;padding-top:20px;border-top:1px solid #f0f0f0}
+.claim-btn{width:100%;margin-top:14px;justify-content:center;border:0;font:inherit;font-weight:700;cursor:pointer}
+.claim-wrap .note{text-align:left;margin:12px 0 0}.claim-wrap .note a,.claim-form-card p a{color:#c2410c}
+#cCopy{background:#f3f4f6;color:#1a1a1a;border:1px solid #e5e5e5;margin-top:10px;font:inherit;font-weight:600;cursor:pointer}.claim-h2b{margin-top:28px;padding-top:20px;border-top:1px solid #f0f0f0}
 .claim-step{display:inline-flex;width:26px;height:26px;border-radius:50%;background:#f97316;color:#fff;font-size:.85rem;align-items:center;justify-content:center;margin-right:6px;vertical-align:2px}
 #cSent{margin-top:12px;font-size:.9rem}#cSent textarea{margin:10px 0 0;font-size:.8rem}
 @media(max-width:760px){.claim-grid{grid-template-columns:1fr}}
