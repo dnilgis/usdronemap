@@ -22,6 +22,7 @@
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='14' fill='%23f97316'/></svg>">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://tiles.openfreemap.org" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="preload" href="data/map.json" as="fetch" crossorigin>
     <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
@@ -29,6 +30,9 @@
     <link rel="stylesheet" href="vendor/leaflet/MarkerCluster.Default.css">
     <script src="vendor/leaflet/leaflet.js" defer></script>
     <script src="vendor/leaflet/leaflet.markercluster.js" defer></script>
+    <link rel="stylesheet" href="vendor/maplibre/maplibre-gl.css">
+    <script src="vendor/maplibre/maplibre-gl.js" defer></script>
+    <script src="vendor/maplibre/leaflet-maplibre-gl.js" defer></script>
     <script src="assets/udm.js" defer></script>
     <style>
         *{margin:0;padding:0;box-sizing:border-box}html,body{height:100%;overflow:hidden}body{font-family:'Inter',-apple-system,sans-serif;background:#f5f5f5;color:#1a1a1a;display:flex;flex-direction:column}
@@ -346,9 +350,27 @@
         const Q={text:'',service:'',state:'',maker:'',contact:false};
         const esc=s=>UDM.esc(s);
 
+        // Basemap: OpenFreeMap positron (no key, no sign-up, commercial use allowed, attribution required).
+        // Falls back to OpenStreetMap raster tiles when the browser has no WebGL.
+        const BASEMAP_STYLE='https://tiles.openfreemap.org/styles/positron';
+        const BASEMAP_ATTR='<a href="https://openfreemap.org" target="_blank" rel="noopener">OpenFreeMap</a> &copy; <a href="https://www.openmaptiles.org/" target="_blank" rel="noopener">OpenMapTiles</a> Data from <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>';
+        function hasWebGL(){try{const c=document.createElement('canvas');return!!(window.WebGLRenderingContext&&(c.getContext('webgl')||c.getContext('experimental-webgl')))}catch(e){return false}}
+        function addBasemap(){
+            if(window.maplibregl&&L.maplibreGL&&hasWebGL()){
+                const gl=L.maplibreGL({style:BASEMAP_STYLE,attributionControl:{customAttribution:BASEMAP_ATTR}}).addTo(map);
+                // The map box can change size after the GL map starts (fonts, banners, phone toolbars);
+                // resize the GL canvas with it so no strip is left unpainted.
+                const fit=()=>{const g=gl.getMaplibreMap();if(g){g.resize();gl._update()}};
+                gl.getMaplibreMap().once('load',fit);
+                map.on('resize',fit);
+            }else{
+                L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{attribution:'&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors',maxZoom:19}).addTo(map);
+            }
+        }
+
         function initMap(){
             map=L.map('map',{center:[39.8283,-98.5795],zoom:4,minZoom:3,maxZoom:18,tapTolerance:30});
-            L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png',{attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> &copy; <a href="https://carto.com/attributions">CARTO</a>',subdomains:'abcd',maxZoom:19}).addTo(map);
+            addBasemap();
             cluster=L.markerClusterGroup({chunkedLoading:true,maxClusterRadius:50,spiderfyOnMaxZoom:true});
             map.addLayer(cluster);
             partnerLayer=L.layerGroup().addTo(map);

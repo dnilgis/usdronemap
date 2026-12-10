@@ -1,0 +1,22 @@
+name: Map tiles
+
+on:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  tiles:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Basemap needs no key and serves real tiles
+        env:
+          USDM_LIVE_TILES: '1'
+        run: node --test tools/test/tiles.test.js
