@@ -1,0 +1,7261 @@
+{
+ "note": "Rows taken off the map, with the reason. Kept so nothing is dropped silently.",
+ "rows": [
+  {
+   "name": "Turrell Kimberly Trustee",
+   "city": "Sierra Madre",
+   "st": "CA",
+   "reason": "aircraft ownership trust, not an operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Barrett Neville P E Trustee",
+   "city": "Miami",
+   "st": "FL",
+   "reason": "aircraft ownership trust, not an operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Sturtz Lee JR Trustee",
+   "city": "Brandon",
+   "st": "IA",
+   "reason": "aircraft ownership trust, not an operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Sky West Aviation Inc Trustee",
+   "city": "Albuquerque",
+   "st": "NM",
+   "reason": "aircraft ownership trust, not an operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Runia Allan D Trustee",
+   "city": "Gold Hill",
+   "st": "OR",
+   "reason": "aircraft ownership trust, not an operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Tvpx Aircraft Solutions Inc Trustee",
+   "city": "North Salt Lake",
+   "st": "UT",
+   "reason": "aircraft ownership trust, not an operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Tweed Robert B Trustee",
+   "city": "Fitchburg",
+   "st": "WI",
+   "reason": "aircraft ownership trust, not an operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Alabama Department of Transportation",
+   "city": "Montgomery",
+   "st": "AL",
+   "reason": "government agency, not for hire",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Alabama Dept of Conversvation & Natural Resources",
+   "city": "Montgomery",
+   "st": "AL",
+   "reason": "government agency, not for hire",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "United States Department of Agriculture",
+   "city": "Auburn",
+   "st": "AL",
+   "reason": "government agency, not for hire",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Nasa",
+   "city": "Edwards",
+   "st": "CA",
+   "reason": "government agency, not for hire",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Nasa Ames Research Center",
+   "city": "Moffett Field",
+   "st": "CA",
+   "reason": "government agency, not for hire",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Nasa Neil A Armstrong Flight Research Center",
+   "city": "Edwards",
+   "st": "CA",
+   "reason": "government agency, not for hire",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Department of Homeland Security",
+   "city": "Washington",
+   "st": "DC",
+   "reason": "government agency, not for hire",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Dept of Homeland Security",
+   "city": "Washington",
+   "st": "DC",
+   "reason": "government agency, not for hire",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Delaware Department of Transportation",
+   "city": "Smyrna",
+   "st": "DE",
+   "reason": "government agency, not for hire",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Idaho Department of Fish and Game",
+   "city": "Nampa",
+   "st": "ID",
+   "reason": "government agency, not for hire",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Illinois Department of Natural Resources",
+   "city": "Makanda",
+   "st": "IL",
+   "reason": "government agency, not for hire",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Village of Lake Villa Police Department",
+   "city": "Lake Villa",
+   "st": "IL",
+   "reason": "government agency, not for hire",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "State of Michigan",
+   "city": "Roscommon",
+   "st": "MI",
+   "reason": "government agency, not for hire",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "State of Michigan Department of Natural Resources",
+   "city": "Roscommon",
+   "st": "MI",
+   "reason": "government agency, not for hire",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "United States Dept of Agric Agric Research SVC",
+   "city": "Stoneville",
+   "st": "MS",
+   "reason": "government agency, not for hire",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Unl Dept of Biological Systems Engineering",
+   "city": "Lincoln",
+   "st": "NE",
+   "reason": "government agency, not for hire",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "City of Moriarty New Mexico",
+   "city": "Moriarty",
+   "st": "NM",
+   "reason": "government agency, not for hire",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Clark County Department of Public Works",
+   "city": "Las Vegas",
+   "st": "NV",
+   "reason": "government agency, not for hire",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Town of West Seneca Police Dept",
+   "city": "West Seneca",
+   "st": "NY",
+   "reason": "government agency, not for hire",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "City of Blue Ash",
+   "city": "Blue Ash",
+   "st": "OH",
+   "reason": "government agency, not for hire",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Nasa Langley Research Center",
+   "city": "Hampton",
+   "st": "VA",
+   "reason": "government agency, not for hire",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Nasa Langley Reserarch Center",
+   "city": "Hampton",
+   "st": "VA",
+   "reason": "government agency, not for hire",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "US Army Geospatial Center",
+   "city": "Alexandria",
+   "st": "VA",
+   "reason": "government agency, not for hire",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "State of Washington Dept of Fish and Wildlife",
+   "city": "Olympia",
+   "st": "WA",
+   "reason": "government agency, not for hire",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "US Department of Energy",
+   "city": "Richland",
+   "st": "WA",
+   "reason": "government agency, not for hire",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "City of Cheyenne",
+   "city": "Cheyenne",
+   "st": "WY",
+   "reason": "government agency, not for hire",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Easton Michael A",
+   "city": "North Pole",
+   "st": "AK",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Thebes Joe",
+   "city": "Delta Jet",
+   "st": "AK",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Bonner Aerial Applicators Inc",
+   "city": "Summerdale",
+   "st": "AL",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Bonner Irma L",
+   "city": "Robertsdale",
+   "st": "AL",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Guilbault Paul A",
+   "city": "Huntsville",
+   "st": "AL",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Voltige Aviation Assets LLC",
+   "city": "Eufaula",
+   "st": "AL",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Harris Jeff M",
+   "city": "Ashdown",
+   "st": "AR",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Fasel Hermann F",
+   "city": "Tucson",
+   "st": "AZ",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Hoffmann Frank",
+   "city": "Phoenix",
+   "st": "AZ",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Jacobson Jon Etrustee",
+   "city": "Lake Havasu City",
+   "st": "AZ",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Johnson Mark D",
+   "city": "Phoenix",
+   "st": "AZ",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Layton Darwin T",
+   "city": "Chandler",
+   "st": "AZ",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Morgan Robert E",
+   "city": "Bullhead City",
+   "st": "AZ",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Sidlinger Computer Corp",
+   "city": "Flagstaff",
+   "st": "AZ",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Carmel Paul",
+   "city": "Santa Clara",
+   "st": "CA",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Crooks James R",
+   "city": "Carpinteria",
+   "st": "CA",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Graham David A",
+   "city": "Apple Valley",
+   "st": "CA",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Mayes Brett R",
+   "city": "Williams",
+   "st": "CA",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Michael L Shear Enterprises LLC",
+   "city": "Indio",
+   "st": "CA",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Planes of Fame Air Museum",
+   "city": "Chino",
+   "st": "CA",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "R & D Leasing Inc",
+   "city": "Lemoore",
+   "st": "CA",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Thiel Air Care Inc",
+   "city": "Chowchilla",
+   "st": "CA",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Vida David",
+   "city": "Pinole",
+   "st": "CA",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Wolf Chuck E",
+   "city": "Redding",
+   "st": "CA",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Air Strike Spraying LLC",
+   "city": "Las Animas",
+   "st": "CO",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Associated Aerial Applicators",
+   "city": "Lasalle",
+   "st": "CO",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Bas Part Sales LLC",
+   "city": "Greeley",
+   "st": "CO",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Cross Country Aviation Inc",
+   "city": "Steamboat Springs",
+   "st": "CO",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Grandmothers Inc",
+   "city": "Steamboat Springs",
+   "st": "CO",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Hughes Todd R",
+   "city": "Rocky Ford",
+   "st": "CO",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Pier Martin S",
+   "city": "Deer Trail",
+   "st": "CO",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Reiter Fred R",
+   "city": "Brighton",
+   "st": "CO",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Smith Wade Kendall",
+   "city": "Timnath",
+   "st": "CO",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Stahle Lyle J",
+   "city": "Westminster",
+   "st": "CO",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Airborne Engineering Dynamics LLC",
+   "city": "Wilmington",
+   "st": "DE",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Downs Aircraft Co",
+   "city": "Wilmington",
+   "st": "DE",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Bryan Paul S",
+   "city": "Lake City",
+   "st": "FL",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Izzard William",
+   "city": "Crescent City",
+   "st": "FL",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Simpson Stephen L",
+   "city": "Ponte Vedra",
+   "st": "FL",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Thorstad Ronald P",
+   "city": "Titusville",
+   "st": "FL",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Winston Evertt A",
+   "city": "Sebring",
+   "st": "FL",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Wright Anthony",
+   "city": "Tallahassee",
+   "st": "FL",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Ximango of North Florida LLC",
+   "city": "Port Orange",
+   "st": "FL",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Adams Jonathan Glenn",
+   "city": "Conyers",
+   "st": "GA",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Closson Luke E JR",
+   "city": "Valdosta",
+   "st": "GA",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Dekle John B",
+   "city": "Thomasville",
+   "st": "GA",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Peach State Soaring LLC",
+   "city": "Williamson",
+   "st": "GA",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Souther Field Aviation Inc",
+   "city": "Americus",
+   "st": "GA",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Zoltak Aviation LLC",
+   "city": "Perry",
+   "st": "GA",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Call One Inc",
+   "city": "Clarinda",
+   "st": "IA",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Marlow Aviation LLC",
+   "city": "Lamoni",
+   "st": "IA",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Omstead Jordan J",
+   "city": "Lamoni",
+   "st": "IA",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Ultra Ag Cropdusters LLC",
+   "city": "Le Mars",
+   "st": "IA",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Eldridge Kevin",
+   "city": "Donnelly",
+   "st": "ID",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Fountain Flying Service LLC",
+   "city": "Moscow",
+   "st": "ID",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Isaac Andrew L",
+   "city": "Hammett",
+   "st": "ID",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Kevin Eldridge",
+   "city": "Tamarack",
+   "st": "ID",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Sabala Martin N",
+   "city": "Gooding",
+   "st": "ID",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Thompson Frank L",
+   "city": "Weiser",
+   "st": "ID",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Aero Charter Express Inc",
+   "city": "Bismarck",
+   "st": "IL",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Curless Harley J",
+   "city": "Havana",
+   "st": "IL",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Defenbaugh Matthew J",
+   "city": "Biggsville",
+   "st": "IL",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Farm Air Inc",
+   "city": "Astoria",
+   "st": "IL",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Knesper Rodney J",
+   "city": "Deer Park",
+   "st": "IL",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Leffelman Joseph L",
+   "city": "Lindenhurst",
+   "st": "IL",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Mahoney Steven M",
+   "city": "Wheaton",
+   "st": "IL",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Marchwicki Ludwik S",
+   "city": "Palatine",
+   "st": "IL",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Mundt Andrew J",
+   "city": "Byron",
+   "st": "IL",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Nielsen Jeffrey E",
+   "city": "Warrenville",
+   "st": "IL",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Tenpas Mark H",
+   "city": "Chicago",
+   "st": "IL",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Woodley Aerial Leasing LLC",
+   "city": "Walnut",
+   "st": "IL",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Cozzolino Aerosports LLC",
+   "city": "Indianapolis",
+   "st": "IN",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Dubois County Airport Authority",
+   "city": "Huntingburg",
+   "st": "IN",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Walker Mackenzie C",
+   "city": "Indianapolis",
+   "st": "IN",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Aeschliman Arlie W",
+   "city": "Tribune",
+   "st": "KS",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Crop Doctor Aviation Inc",
+   "city": "Hill City",
+   "st": "KS",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Crop-Serv Inc",
+   "city": "Meade",
+   "st": "KS",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Phoenix Equipment LC",
+   "city": "Nickerson",
+   "st": "KS",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Phoenix Equpiment LC",
+   "city": "Nickerson",
+   "st": "KS",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Weaver Aero International Inc",
+   "city": "Halstead",
+   "st": "KS",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Cantrell Timothy A",
+   "city": "Murray",
+   "st": "KY",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Nagle Michael R",
+   "city": "Edgartown",
+   "st": "MA",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Schnoor Ag & Air LLC",
+   "city": "Cambridge",
+   "st": "MD",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Anderson Eric G",
+   "city": "Lebanon",
+   "st": "ME",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Aura LLC",
+   "city": "Elsie",
+   "st": "MI",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Closs Daniel A",
+   "city": "Armada",
+   "st": "MI",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Desrosiers Randy G",
+   "city": "Waterford",
+   "st": "MI",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Gulf & Caribbean Cargo Inc",
+   "city": "Waterford",
+   "st": "MI",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Ifl Group Inc",
+   "city": "Waterford",
+   "st": "MI",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Klein Jerry L",
+   "city": "Athens",
+   "st": "MI",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Kreling Jack R",
+   "city": "Mattawan",
+   "st": "MI",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Mehki Dennis R",
+   "city": "Erie",
+   "st": "MI",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Reames Terry R",
+   "city": "Livonia",
+   "st": "MI",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Sell Charles F",
+   "city": "Chelsea",
+   "st": "MI",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Stetson Jeffry W",
+   "city": "East Lansing",
+   "st": "MI",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Tuskegee Airmen National Historical Museum Inc",
+   "city": "Detroit",
+   "st": "MI",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Wilkins Peter E",
+   "city": "Kalamazoo",
+   "st": "MI",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Ag Spray Inc",
+   "city": "Moorhead",
+   "st": "MN",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Aske Karl R",
+   "city": "Brainerd",
+   "st": "MN",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Blixt Scott",
+   "city": "Montgomery",
+   "st": "MN",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Carlson Production Services LLC",
+   "city": "Norcross",
+   "st": "MN",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Carlson Tatum D",
+   "city": "Lake Bronson",
+   "st": "MN",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Carr Timothy M",
+   "city": "Cannon Falls",
+   "st": "MN",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Classic Arrow Inc",
+   "city": "Hutchinson",
+   "st": "MN",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Garrison Joshua N",
+   "city": "Stewartville",
+   "st": "MN",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Golden Pick LLC",
+   "city": "Maple Plain",
+   "st": "MN",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Lofton Aviation Inc",
+   "city": "Georgetown",
+   "st": "MN",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Newberg Sky Spray LLC",
+   "city": "Hector",
+   "st": "MN",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Radium Inc",
+   "city": "Warren",
+   "st": "MN",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Roseau Ag Inc",
+   "city": "Georgetown",
+   "st": "MN",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Mid Continent Aircraft Corp",
+   "city": "Hayti",
+   "st": "MO",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Narron Warren L",
+   "city": "Excelsior Springs",
+   "st": "MO",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Ohara James D III",
+   "city": "Ballwin",
+   "st": "MO",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Xim LLC",
+   "city": "Columbia",
+   "st": "MO",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Harris Spraying Inc",
+   "city": "Circle",
+   "st": "MT",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Headwaters Flying Service LLC",
+   "city": "Three Forks",
+   "st": "MT",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Johnson Kendall M",
+   "city": "Wolf Point",
+   "st": "MT",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Mehling Robert C",
+   "city": "Hardin",
+   "st": "MT",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Minuteman Aviation Inc",
+   "city": "Missoula",
+   "st": "MT",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Bowen Frederick M",
+   "city": "Bladenboro",
+   "st": "NC",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Holtaway Robert F",
+   "city": "Bullock",
+   "st": "NC",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Mayes Landscaping and Concrete Inc",
+   "city": "Winston Salem",
+   "st": "NC",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Pearson William C",
+   "city": "Lenoir",
+   "st": "NC",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Slaughter Don Wayne",
+   "city": "Farmville",
+   "st": "NC",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Stanbery Bryan T",
+   "city": "Mocksville",
+   "st": "NC",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Jarrett Airspray Inc",
+   "city": "Jamestown",
+   "st": "ND",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Lesmeister Dean J",
+   "city": "Kindred",
+   "st": "ND",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Petersen Dakota D",
+   "city": "Kenmare",
+   "st": "ND",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Pietsch Warren",
+   "city": "Minot",
+   "st": "ND",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Pietsch Warren A",
+   "city": "Minot",
+   "st": "ND",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Wakefield William F",
+   "city": "Devils Lake",
+   "st": "ND",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Werth Lance C",
+   "city": "Johnson Lake",
+   "st": "NE",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Goethel Eric D",
+   "city": "Hampton",
+   "st": "NH",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "HPX Soar LLC",
+   "city": "Auburn",
+   "st": "NH",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Iconic Motor Gliders of New England LLC",
+   "city": "Walpole",
+   "st": "NH",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Rauseo David S",
+   "city": "Canterbury",
+   "st": "NH",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Bender Larry",
+   "city": "Beachwood",
+   "st": "NJ",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Brot Richard",
+   "city": "Parsippany",
+   "st": "NJ",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Deleeuw Douglas J",
+   "city": "Toms River",
+   "st": "NJ",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Hawkins Justin",
+   "city": "Los Lunas",
+   "st": "NM",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Virgin Galactic Vehicle Holdings Inc",
+   "city": "Las Cruces",
+   "st": "NM",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Burrows William G",
+   "city": "Reno",
+   "st": "NV",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Dukes Rodney C",
+   "city": "Las Vegas",
+   "st": "NV",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Hyatt Philip F",
+   "city": "Carson City",
+   "st": "NV",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Jones Norman D",
+   "city": "Boulder City",
+   "st": "NV",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Belcher Gerald C",
+   "city": "Lyons",
+   "st": "NY",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Bellamy Mark A",
+   "city": "Freeville",
+   "st": "NY",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Dolezel Dwight Macarthur",
+   "city": "Delhi",
+   "st": "NY",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Kaiser Lawrence E",
+   "city": "Broadalbin",
+   "st": "NY",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Lopez Sergio R",
+   "city": "Port Washington",
+   "st": "NY",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Marsh Michael E",
+   "city": "New London",
+   "st": "OH",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Morozowsky Anthony M",
+   "city": "Zanesville",
+   "st": "OH",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Withrow James P",
+   "city": "Hinckley",
+   "st": "OH",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Gilbreath Tony C DBA",
+   "city": "Olustee",
+   "st": "OK",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Thomas Ag Aerial Inc",
+   "city": "Thomas",
+   "st": "OK",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Brandt Terry R",
+   "city": "Hood River",
+   "st": "OR",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Harmsworth Colin C",
+   "city": "Jefferson",
+   "st": "OR",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Huber Christoph B",
+   "city": "Medford",
+   "st": "OR",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Red RDD LLC",
+   "city": "Powell Butte",
+   "st": "OR",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Wessinger Everett C",
+   "city": "Sunriver",
+   "st": "OR",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Jenkins George Merritt",
+   "city": "Wayne",
+   "st": "PA",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Martin Roland O",
+   "city": "Chadds Ford",
+   "st": "PA",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Mortensen Willard A",
+   "city": "Dover",
+   "st": "PA",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Chapman Kirk S",
+   "city": "Columbia",
+   "st": "SC",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Johnson David W",
+   "city": "Myrtle Beach",
+   "st": "SC",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Nalley Charles E",
+   "city": "Pickens",
+   "st": "SC",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Smith David W",
+   "city": "Elgin",
+   "st": "SC",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Wrona James B",
+   "city": "Simpsonville",
+   "st": "SC",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Country Air Service Inc",
+   "city": "Hecla",
+   "st": "SD",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Eldringhoff Jim",
+   "city": "Wecota",
+   "st": "SD",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Kroeplin Air LLC",
+   "city": "Highmore",
+   "st": "SD",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Lake Area Technical Institute",
+   "city": "Watertown",
+   "st": "SD",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Wenzel Richard E",
+   "city": "Garretson",
+   "st": "SD",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Anderson Rickey H",
+   "city": "Memphis",
+   "st": "TN",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Campbell Paul M",
+   "city": "Parsons",
+   "st": "TN",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Lawton John M",
+   "city": "Whitwell",
+   "st": "TN",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Lightsey Mark A",
+   "city": "Pleasant View",
+   "st": "TN",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "McGuires Flying Service LLC",
+   "city": "Obion",
+   "st": "TN",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Aerial Ag Services LLC",
+   "city": "Hillsboro",
+   "st": "TX",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Anf Air Service Inc",
+   "city": "Garwood",
+   "st": "TX",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Bastiani Adam",
+   "city": "Spring",
+   "st": "TX",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Calvert Jared C",
+   "city": "Ranger",
+   "st": "TX",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Donnelly Robert R",
+   "city": "Midland",
+   "st": "TX",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Edwards Kristin L",
+   "city": "Wichita Falls",
+   "st": "TX",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Fallon Mike",
+   "city": "Tom Bean",
+   "st": "TX",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Gilbert Kent G",
+   "city": "Brookshire",
+   "st": "TX",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Goat Rancho LLC",
+   "city": "Euless",
+   "st": "TX",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Haynes Barry B",
+   "city": "Chillicothe",
+   "st": "TX",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Henry David L",
+   "city": "Denton",
+   "st": "TX",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Kimball Von D",
+   "city": "Ransom Canyon",
+   "st": "TX",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Kubecka Donald P",
+   "city": "Seminole",
+   "st": "TX",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "McCormick Monty C",
+   "city": "Lubbock",
+   "st": "TX",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Miller Johnny D",
+   "city": "Rhome",
+   "st": "TX",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Morrison Lynn",
+   "city": "Vernon",
+   "st": "TX",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Neal Aircraft Inc",
+   "city": "Slaton",
+   "st": "TX",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Nish Robert M",
+   "city": "Spearman",
+   "st": "TX",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "North Texas Dusters & Sprayers Inc.",
+   "city": "Gainesville",
+   "st": "TX",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Putz Gary D",
+   "city": "Hearne",
+   "st": "TX",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Sales Joe H",
+   "city": "Seminole",
+   "st": "TX",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Simpson Don DBA",
+   "city": "Bryan",
+   "st": "TX",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Texas A&M Engineering Experiment Station",
+   "city": "Bryan",
+   "st": "TX",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Turner Michael E",
+   "city": "Spring",
+   "st": "TX",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Whitten Flying Service Equipment LLC",
+   "city": "Snook",
+   "st": "TX",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Kielar Richard W",
+   "city": "Riverton",
+   "st": "UT",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Bertrand Dominique",
+   "city": "Richmond",
+   "st": "VA",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Bracilano Robert A",
+   "city": "Virginia Beach",
+   "st": "VA",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "King John D",
+   "city": "Midland",
+   "st": "VA",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Snyder Christopher L",
+   "city": "Moseley",
+   "st": "VA",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Ag Air Services LLC",
+   "city": "Walla Walla",
+   "st": "WA",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Berson William J",
+   "city": "Port Townsend",
+   "st": "WA",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Bing Manawadu",
+   "city": "Richland",
+   "st": "WA",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Blades LLC",
+   "city": "Arlington",
+   "st": "WA",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Hart Jonathan A",
+   "city": "Washougal",
+   "st": "WA",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Hayton James B",
+   "city": "Sedro Woolley",
+   "st": "WA",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Lehner Christopher E",
+   "city": "Battle Ground",
+   "st": "WA",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Mojave Aerospace Ventures LLC",
+   "city": "Seattle",
+   "st": "WA",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Pitt & Pitt Inc",
+   "city": "Wapato",
+   "st": "WA",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Pitt and Pitt Aviation",
+   "city": "Wapato",
+   "st": "WA",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Platt Jerry R",
+   "city": "Marysville",
+   "st": "WA",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Ranson Andrew Wyatt",
+   "city": "Tacoma",
+   "st": "WA",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Silver Wings Flying Company LLC",
+   "city": "Olympia",
+   "st": "WA",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Tronstad Jorn",
+   "city": "Sunnyside",
+   "st": "WA",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Berens Eric A",
+   "city": "Stevens Point",
+   "st": "WI",
+   "reason": "manned aircraft only, not a drone operator",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "General Atomics - Aeronautical Systems Inc",
+   "city": "Poway",
+   "st": "CA",
+   "reason": "manufacturer or dealer, not a service provider",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "General Atomics Aeronautical Systems Inc",
+   "city": "Poway",
+   "st": "CA",
+   "reason": "manufacturer or dealer, not a service provider",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "General Atomics-Aeronautical Systems Inc",
+   "city": "Poway",
+   "st": "CA",
+   "reason": "manufacturer or dealer, not a service provider",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Scaled Composites LLC",
+   "city": "Mojave",
+   "st": "CA",
+   "reason": "manufacturer or dealer, not a service provider",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Yamaha Motor Corp U S A",
+   "city": "Cypress",
+   "st": "CA",
+   "reason": "manufacturer or dealer, not a service provider",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Yamaha Motor Corp USA",
+   "city": "Cypress",
+   "st": "CA",
+   "reason": "manufacturer or dealer, not a service provider",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Yamaha Motor Corporation U S A",
+   "city": "Cypress",
+   "st": "CA",
+   "reason": "manufacturer or dealer, not a service provider",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Yamaha Motor Corporation USA",
+   "city": "Cypress",
+   "st": "CA",
+   "reason": "manufacturer or dealer, not a service provider",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Pterodynamics Inc",
+   "city": "Colorado Springs",
+   "st": "CO",
+   "reason": "manufacturer or dealer, not a service provider",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Alakai Defense Systems Inc",
+   "city": "Largo",
+   "st": "FL",
+   "reason": "manufacturer or dealer, not a service provider",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Alakai Technologies Corp",
+   "city": "Stow",
+   "st": "MA",
+   "reason": "manufacturer or dealer, not a service provider",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Aai Corp DBA",
+   "city": "Hunt Valley",
+   "st": "MD",
+   "reason": "manufacturer or dealer, not a service provider",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Navmar Applied Sciences Corp",
+   "city": "Ivyland",
+   "st": "PA",
+   "reason": "manufacturer or dealer, not a service provider",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Navmar Applied Sciences Corporation",
+   "city": "Ivyland",
+   "st": "PA",
+   "reason": "manufacturer or dealer, not a service provider",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Bell Textron Inc",
+   "city": "Fort Worth",
+   "st": "TX",
+   "reason": "manufacturer or dealer, not a service provider",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Shield Ai LLC",
+   "city": "Frisco",
+   "st": "TX",
+   "reason": "manufacturer or dealer, not a service provider",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "2022 Wisk Aero Business Trust",
+   "city": "North Salt Lake",
+   "st": "UT",
+   "reason": "manufacturer or dealer, not a service provider",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Bank of Utah Trustee",
+   "city": "Salt Lake City",
+   "st": "UT",
+   "reason": "manufacturer or dealer, not a service provider",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Aurora Flight Sciences Corp",
+   "city": "Manassas",
+   "st": "VA",
+   "reason": "manufacturer or dealer, not a service provider",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Aurora Flight Sciences Corporation",
+   "city": "Manassas",
+   "st": "VA",
+   "reason": "manufacturer or dealer, not a service provider",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Textron Systems Unmanned Systems",
+   "city": "Blackstone",
+   "st": "VA",
+   "reason": "manufacturer or dealer, not a service provider",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Amazon.com Service LLC",
+   "city": "Seattle",
+   "st": "WA",
+   "reason": "manufacturer or dealer, not a service provider",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Amazon.com Servivces LLC",
+   "city": "Seattle",
+   "st": "WA",
+   "reason": "manufacturer or dealer, not a service provider",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Miller Gregory A",
+   "city": "Anchorage",
+   "st": "AK",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Thorall Patrick A",
+   "city": "Chugiak",
+   "st": "AK",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Barnes Gary Aaron",
+   "city": "Huntsville",
+   "st": "AL",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Burke Kevin E",
+   "city": "Birmingham",
+   "st": "AL",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Exaqt Consultant Group",
+   "city": "Madison",
+   "st": "AL",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Griffon Aerospace",
+   "city": "Madison",
+   "st": "AL",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Kimbrell Kenneth W",
+   "city": "Jasper",
+   "st": "AL",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Powerline Technology Inc",
+   "city": "Wilsonville",
+   "st": "AL",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Reid Keith D",
+   "city": "Vinemont",
+   "st": "AL",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Reynolds Kemberly Richardson",
+   "city": "Theodore",
+   "st": "AL",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Southern Company Services Inc",
+   "city": "Birmingham",
+   "st": "AL",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Torch Technologies Inc",
+   "city": "Huntsville",
+   "st": "AL",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Dippolito Thaddeus M",
+   "city": "Sherwood",
+   "st": "AR",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Gray Stephen L",
+   "city": "Paris",
+   "st": "AR",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Heinze Gregory L",
+   "city": "Little Rock",
+   "st": "AR",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Munson Bruce E",
+   "city": "Little Rock",
+   "st": "AR",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Vector Disease Control International",
+   "city": "Little Rock",
+   "st": "AR",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Wheeler Automated Aviation LLC",
+   "city": "Little Rock",
+   "st": "AR",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Areion Unmanned Aerial Systems LLC",
+   "city": "Gilbert",
+   "st": "AZ",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Bad Attitude Aviation LLC",
+   "city": "Peoria",
+   "st": "AZ",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Collins Dennis",
+   "city": "Overgaard",
+   "st": "AZ",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Cummings Mark R",
+   "city": "Laveen",
+   "st": "AZ",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Darcangelo Harold",
+   "city": "Mesa",
+   "st": "AZ",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Day Richard C",
+   "city": "Gilbert",
+   "st": "AZ",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Dunlap Charles R",
+   "city": "Pima",
+   "st": "AZ",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Forbes David M",
+   "city": "Overgaard",
+   "st": "AZ",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Grimes Brian T",
+   "city": "Kingman",
+   "st": "AZ",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Hoye Charlie",
+   "city": "Rimrock",
+   "st": "AZ",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Ident LLC",
+   "city": "Prescott",
+   "st": "AZ",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "L3harris Unmanned Systems Inc",
+   "city": "Tucson",
+   "st": "AZ",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Lawrence Bradley R",
+   "city": "Payson",
+   "st": "AZ",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Mulder Theodor Louis",
+   "city": "Overgaard",
+   "st": "AZ",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Mustang Aeronautics Inc",
+   "city": "Chandler",
+   "st": "AZ",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Northrop Grumman",
+   "city": "Sierra Vista",
+   "st": "AZ",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Northrup Grumman",
+   "city": "Sierra Vista",
+   "st": "AZ",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Original Microsystem Specialties LLC",
+   "city": "Mesa",
+   "st": "AZ",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Piccini Scott",
+   "city": "Payson",
+   "st": "AZ",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Rybczynski Douglas R",
+   "city": "Scottsdale",
+   "st": "AZ",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Williams Lawrence J II",
+   "city": "Tucson",
+   "st": "AZ",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Youkey John N",
+   "city": "Yuma",
+   "st": "AZ",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Adams Kirk",
+   "city": "Sanger",
+   "st": "CA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Aerovironment Inc",
+   "city": "Simi Valley",
+   "st": "CA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Agairobot Inc",
+   "city": "French Camp",
+   "st": "CA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Aibot US Inc",
+   "city": "Long Beach",
+   "st": "CA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Anduril Industires Inc",
+   "city": "Costa Mesa",
+   "st": "CA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Archer Aviation Inc",
+   "city": "San Jose",
+   "st": "CA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Arcturus UAV Inc",
+   "city": "Petaluma",
+   "st": "CA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Av Inc",
+   "city": "Petaluma",
+   "st": "CA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Beard Bradley A",
+   "city": "Hanford",
+   "st": "CA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Boylan Robert A",
+   "city": "Lucerne",
+   "st": "CA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Carpenter Jon Jay",
+   "city": "Granada Hills",
+   "st": "CA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Clarke Adam M",
+   "city": "Lompoc",
+   "st": "CA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Cleek Norris Eugene",
+   "city": "Orland",
+   "st": "CA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Cohan Aaron",
+   "city": "Los Angeles",
+   "st": "CA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Couch Wally L",
+   "city": "Hayfork",
+   "st": "CA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Cross Douglas J",
+   "city": "Yucaipa",
+   "st": "CA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Crowther Michael",
+   "city": "Petaluma",
+   "st": "CA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Edge Autonomy Slo LLC",
+   "city": "San Luis Obispo",
+   "st": "CA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Elroy Air Inc",
+   "city": "S San Fran",
+   "st": "CA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Empirical Systems Aerospace Inc",
+   "city": "San Luis Obispo",
+   "st": "CA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Exosonic Inc",
+   "city": "Torrance",
+   "st": "CA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Firestorm Labs Inc",
+   "city": "San Diego",
+   "st": "CA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Frederickson Mark T",
+   "city": "Cameron Park",
+   "st": "CA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Freedom Flight Works",
+   "city": "San Diego",
+   "st": "CA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Freedom Flight Works Inc",
+   "city": "San Diego",
+   "st": "CA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Good Drone Co Inc",
+   "city": "Grass Valley",
+   "st": "CA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Good Drone Company Inc",
+   "city": "Grass Valley",
+   "st": "CA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Grid Aero Inc",
+   "city": "San Leandro",
+   "st": "CA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Guida",
+   "city": "Irvine",
+   "st": "CA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Hallam Henry M",
+   "city": "Anaheim",
+   "st": "CA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Hatch Cyle R",
+   "city": "Torrance",
+   "st": "CA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Henney Samuel J",
+   "city": "South Pasadena",
+   "st": "CA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Hensley Roger A",
+   "city": "Rosamond",
+   "st": "CA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Honda Research Institute USA Inc",
+   "city": "San Jose",
+   "st": "CA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Isr Systems Inc",
+   "city": "San Diego",
+   "st": "CA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Jetpack Aviation Corp",
+   "city": "Ventura",
+   "st": "CA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Jetzero Inc",
+   "city": "Long Beach",
+   "st": "CA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Joby Aero Inc",
+   "city": "Santa Cruz",
+   "st": "CA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Jones Charles W",
+   "city": "Santa Cruz",
+   "st": "CA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Karem Aircraft Inc",
+   "city": "Lake Forest",
+   "st": "CA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Kemper Kevin K",
+   "city": "Granite Bay",
+   "st": "CA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Kitty Hawk Corp",
+   "city": "Palo Alto",
+   "st": "CA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Lafaille David A",
+   "city": "Simi Valley",
+   "st": "CA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Leigh Aerosystems Corp",
+   "city": "Vista",
+   "st": "CA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Lind David L",
+   "city": "Taylorsville",
+   "st": "CA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Low Thomas P",
+   "city": "Belmont",
+   "st": "CA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Macknight James G",
+   "city": "Morgan Hill",
+   "st": "CA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Mao Yuen",
+   "city": "San Diego",
+   "st": "CA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Marsh Victor W",
+   "city": "Tracy",
+   "st": "CA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Mavrik Inc",
+   "city": "Long Beach",
+   "st": "CA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Mayman Aerospace",
+   "city": "Long Beach",
+   "st": "CA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Mendonca Douglas R",
+   "city": "Oakhurst",
+   "st": "CA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Mightyfly Inc",
+   "city": "Richmond",
+   "st": "CA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Nafziger Paul A",
+   "city": "Tehachapi",
+   "st": "CA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "NFT Inc",
+   "city": "Firebaugh",
+   "st": "CA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Odys Aviation Inc",
+   "city": "Burbank",
+   "st": "CA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Oscar Whiskey Alpha LLC",
+   "city": "Solvang",
+   "st": "CA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Oscar Whiskey Alpha LP",
+   "city": "Solvang",
+   "st": "CA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Outpost Technologies Corp",
+   "city": "Santa Monica",
+   "st": "CA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Overair Inc",
+   "city": "Santa Ana",
+   "st": "CA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Parallel Flight Technologies",
+   "city": "La Selva Beach",
+   "st": "CA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Pennington-Kent James H",
+   "city": "El Cerrito",
+   "st": "CA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Potes Electrospace Corp",
+   "city": "Aliso Viejo",
+   "st": "CA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Racer Investments LLC",
+   "city": "Long Beach",
+   "st": "CA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Reinath Michael S",
+   "city": "Rio Vista",
+   "st": "CA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Rhoman Aerospace Corp",
+   "city": "Los Angeles",
+   "st": "CA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Richardson Scott",
+   "city": "Sunnyvale",
+   "st": "CA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Robinson Mark V",
+   "city": "Vacaville",
+   "st": "CA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Sabrewing Aircraft Company Inc",
+   "city": "Oxnard",
+   "st": "CA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Sasscer Michael Scott",
+   "city": "Temecula",
+   "st": "CA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Sathish Murugaiah",
+   "city": "Fremont",
+   "st": "CA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Sky High Aviation LLC",
+   "city": "Chino",
+   "st": "CA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Smith Alan D",
+   "city": "Pacoima",
+   "st": "CA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Southern California Gas Company",
+   "city": "Pico Rivera",
+   "st": "CA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Stratolaunch LLC",
+   "city": "Mojave",
+   "st": "CA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Talovich Kenneth",
+   "city": "Groveland",
+   "st": "CA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Talyn Air Inc",
+   "city": "Culver City",
+   "st": "CA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Tiller Touchers LLC",
+   "city": "Huntington Beach",
+   "st": "CA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Toofon Inc",
+   "city": "Pasadena",
+   "st": "CA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Tooton Inc",
+   "city": "Pasadena",
+   "st": "CA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Unmanned Aerospace",
+   "city": "San Diego",
+   "st": "CA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Volan-I Inc",
+   "city": "Concord",
+   "st": "CA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Volans 1 Inc",
+   "city": "Concord",
+   "st": "CA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Volans I Inc",
+   "city": "Concord",
+   "st": "CA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Volans-I Inc",
+   "city": "Concord",
+   "st": "CA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Volans-I LLC",
+   "city": "Concord",
+   "st": "CA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Wayfarer Aircraft Research and Development Inc",
+   "city": "La Mesa",
+   "st": "CA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Willat Boyd J",
+   "city": "Warner Springs",
+   "st": "CA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Winterberg Brian D",
+   "city": "Garberville",
+   "st": "CA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Wolf Robert S",
+   "city": "Oxnard",
+   "st": "CA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Xiru Wang",
+   "city": "Upland",
+   "st": "CA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Yates Electospace Corp",
+   "city": "Aliso Viejo",
+   "st": "CA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Yates Electrospace Corp",
+   "city": "Aliso Viejo",
+   "st": "CA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Zavatson Christopher J",
+   "city": "Woodland",
+   "st": "CA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Zenith Aerospace Inc",
+   "city": "Belmont",
+   "st": "CA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Astrium Inc",
+   "city": "Golden",
+   "st": "CO",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Clayburg Vinton J",
+   "city": "Byers",
+   "st": "CO",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Coen Brady DBA",
+   "city": "Wiley",
+   "st": "CO",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Free Man Airshows LTD",
+   "city": "Lyons",
+   "st": "CO",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Fulcrumair Corp",
+   "city": "Wellington",
+   "st": "CO",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Harris Bill J",
+   "city": "Evergreen",
+   "st": "CO",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Hitchcock Duane B",
+   "city": "Burlington",
+   "st": "CO",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Lca Co LLC",
+   "city": "Aurora",
+   "st": "CO",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Long Reef LLC",
+   "city": "Boulder",
+   "st": "CO",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Neeley Aero Consulting LLC",
+   "city": "Colorado Springs",
+   "st": "CO",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Olsen Daniel M",
+   "city": "Windsor",
+   "st": "CO",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Petrodynamics Inc",
+   "city": "Colorado Springs",
+   "st": "CO",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Pilot in Command LLC",
+   "city": "Parker",
+   "st": "CO",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Raleigh Rodney J",
+   "city": "Colorado Springs",
+   "st": "CO",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Rourke Brian D",
+   "city": "Evergreen",
+   "st": "CO",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Snapp Michael D",
+   "city": "Montrose",
+   "st": "CO",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Space Roy D",
+   "city": "Windsor",
+   "st": "CO",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Wise Michael A",
+   "city": "Westminster",
+   "st": "CO",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Kaman Aerospace Corp",
+   "city": "Bloomfield",
+   "st": "CT",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Liquidpiston Inc",
+   "city": "Bloomfield",
+   "st": "CT",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Naval Research Laboratory",
+   "city": "Washington",
+   "st": "DC",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Velary Inc",
+   "city": "Washington",
+   "st": "DC",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "B Burgess Co",
+   "city": "Wilmington",
+   "st": "DE",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Charley Golf LLC",
+   "city": "Wilmington",
+   "st": "DE",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Dutchflyer Inc",
+   "city": "Wilmington",
+   "st": "DE",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Lxa Aviation LLC",
+   "city": "Lewes",
+   "st": "DE",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "N360rt LLC",
+   "city": "Lewes",
+   "st": "DE",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Partners Aviation LLC",
+   "city": "Wilmington",
+   "st": "DE",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Phoenix Air Unmanned LLC",
+   "city": "Wilmington",
+   "st": "DE",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Shannon Aero Inc",
+   "city": "Wilmington",
+   "st": "DE",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Sterling Cyber LLC",
+   "city": "Rehoboth Beach",
+   "st": "DE",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Summit Concepts Inc",
+   "city": "Wilmington",
+   "st": "DE",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Taus Corp",
+   "city": "Lewes",
+   "st": "DE",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Aaa Multitrader Corp",
+   "city": "Southwest Ranches",
+   "st": "FL",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Adams Courtney E",
+   "city": "Tampa",
+   "st": "FL",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Adusea Inc",
+   "city": "Destin",
+   "st": "FL",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Alderman Steve",
+   "city": "Fort Pierce",
+   "st": "FL",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Anderson Gary",
+   "city": "Port Orange",
+   "st": "FL",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Avakyan Euguene",
+   "city": "Aventura",
+   "st": "FL",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Ball Glenn E",
+   "city": "Saint Petersburg",
+   "st": "FL",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Beato Ronil",
+   "city": "Plant City",
+   "st": "FL",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Belleville Marcel",
+   "city": "New Port Richey",
+   "st": "FL",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Berkovec Kenneth L",
+   "city": "Sarasota",
+   "st": "FL",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Boston Kelly J",
+   "city": "Eustis",
+   "st": "FL",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Bristol Peter W SR",
+   "city": "Punta Gorda",
+   "st": "FL",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Busenbark Kenneth A",
+   "city": "Niceville",
+   "st": "FL",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Delgado Elias R",
+   "city": "Orlando",
+   "st": "FL",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Dunn Tom M",
+   "city": "Lake Placid",
+   "st": "FL",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Florida Power and Light",
+   "city": "West Palm Beach",
+   "st": "FL",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Fults Steven P",
+   "city": "Panacea",
+   "st": "FL",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Gabriel Louis R",
+   "city": "Crestview",
+   "st": "FL",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Gordon Donald",
+   "city": "Ocala",
+   "st": "FL",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Green Seth M",
+   "city": "Kissimmee",
+   "st": "FL",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Hershorin Paul A",
+   "city": "Okeechobee",
+   "st": "FL",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Hevendrones Inc",
+   "city": "Miami",
+   "st": "FL",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Howard Timothy D",
+   "city": "Port Orange",
+   "st": "FL",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Hugonnard-Roche Vincent Paul Marie",
+   "city": "Miami Beach",
+   "st": "FL",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Lachney Walter J",
+   "city": "Debary",
+   "st": "FL",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Macnicol Robert D",
+   "city": "Bartow",
+   "st": "FL",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Manatee County",
+   "city": "Bradenton",
+   "st": "FL",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Manatee County FL Goverment",
+   "city": "Bradenton",
+   "st": "FL",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Martin Roy Keith",
+   "city": "Ocala",
+   "st": "FL",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "McKee Robert H",
+   "city": "Groveland",
+   "st": "FL",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "N360zr LLC",
+   "city": "Jacksonville",
+   "st": "FL",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "N510g LLC",
+   "city": "Venice",
+   "st": "FL",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Parrott James R",
+   "city": "Tampa",
+   "st": "FL",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Patterson JR Edwin D",
+   "city": "New Port Richey",
+   "st": "FL",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Roberts Jay A",
+   "city": "Fort Lauderdale",
+   "st": "FL",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Sarasota County Emergency Services",
+   "city": "Sarasota",
+   "st": "FL",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Sirius Insurance Services LLC",
+   "city": "Stuart",
+   "st": "FL",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Skycore Avionics Inc",
+   "city": "Gulfport",
+   "st": "FL",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Spacewalker 2 LLC",
+   "city": "Ocala",
+   "st": "FL",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Stegmann Scott A",
+   "city": "Port Orange",
+   "st": "FL",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Stryker Carl",
+   "city": "Boca Raton",
+   "st": "FL",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Sustainable Skylines Corp",
+   "city": "Miami",
+   "st": "FL",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Triple Nickel Aviation LLC",
+   "city": "Fort Lauderdale",
+   "st": "FL",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Yachts and Exotics Rentals Mia LLC",
+   "city": "Miami Beach",
+   "st": "FL",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Zdunkiewicz Michael A.",
+   "city": "Jacksonville Beach",
+   "st": "FL",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Zerbe Monte K",
+   "city": "Dayt BCH SH",
+   "st": "FL",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Burns Gregory A",
+   "city": "Newnan",
+   "st": "GA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Craig Joshua G",
+   "city": "Perry",
+   "st": "GA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Demaria Steven M",
+   "city": "Dacula",
+   "st": "GA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Georgia Institure of Technology",
+   "city": "Smyrna",
+   "st": "GA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Georgia Institute of Technology",
+   "city": "Atlanta",
+   "st": "GA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Gillam Benjamin H",
+   "city": "Acworth",
+   "st": "GA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Hermeus Corp",
+   "city": "Atlanta",
+   "st": "GA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Hermeus Corporation",
+   "city": "Atlanta",
+   "st": "GA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "MSN LLC",
+   "city": "Marietta",
+   "st": "GA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Raymond Charles P",
+   "city": "Woodstock",
+   "st": "GA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Williams Thomas A",
+   "city": "Honolulu",
+   "st": "HI",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "360 Skyhigh LLC",
+   "city": "Cedar Rapids",
+   "st": "IA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Davis Burton D",
+   "city": "Jefferson",
+   "st": "IA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Kowalke Todd",
+   "city": "Davenport",
+   "st": "IA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Slining Mark D",
+   "city": "Dows",
+   "st": "IA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Butler William E",
+   "city": "Idaho Falls",
+   "st": "ID",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Idaho National Laboratory",
+   "city": "Idaho Falls",
+   "st": "ID",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Idaho National Labortory",
+   "city": "Idaho Falls",
+   "st": "ID",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Kamiab Kambiz",
+   "city": "Bonners Ferry",
+   "st": "ID",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Whittier Lavoy A Bucky",
+   "city": "Twin Falls",
+   "st": "ID",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Crop Toppers Drone Service LLC",
+   "city": "Wilmington",
+   "st": "IL",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Futerra Aerospace LLC",
+   "city": "Saint Charles",
+   "st": "IL",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Horizon Ag Applications Inc",
+   "city": "Milford",
+   "st": "IL",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Kegin Kevin M",
+   "city": "Salem",
+   "st": "IL",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Monar Michael R",
+   "city": "Chicago",
+   "st": "IL",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Stranberg Jonathan E SR",
+   "city": "White Heath",
+   "st": "IL",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Timothy D Sperling LLC",
+   "city": "Highland Park",
+   "st": "IL",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Williams David R",
+   "city": "Chicago",
+   "st": "IL",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Zenadrone Inc",
+   "city": "Naperville",
+   "st": "IL",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "B & B Flying LLC",
+   "city": "Huntingburg",
+   "st": "IN",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Crop Doctor LLC",
+   "city": "Bruceville",
+   "st": "IN",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Frangos Legal LLC",
+   "city": "Indianapolis",
+   "st": "IN",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Johnson William L",
+   "city": "Union City",
+   "st": "IN",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Kleinfelter Myles S",
+   "city": "Lafayette",
+   "st": "IN",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Oller Dean H",
+   "city": "Indianapolis",
+   "st": "IN",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Schroeder Glenda P",
+   "city": "Evansville",
+   "st": "IN",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Acme Racing LLC",
+   "city": "Overland Park",
+   "st": "KS",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Angel Kyler A",
+   "city": "Plains",
+   "st": "KS",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Country Cabinet Shop Inc",
+   "city": "Benton",
+   "st": "KS",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Fairley Michael L",
+   "city": "Shawnee",
+   "st": "KS",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Huelskamp Thomas",
+   "city": "Fowler",
+   "st": "KS",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Oday Shane C",
+   "city": "Rose Hill",
+   "st": "KS",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Poore Curby W",
+   "city": "McDonald",
+   "st": "KS",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Weesner Jeffrey Allen",
+   "city": "Halstead",
+   "st": "KS",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Lionel Long",
+   "city": "Liberty",
+   "st": "KY",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Sprig Aerospace LLC",
+   "city": "Benton",
+   "st": "KY",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Turner Jack D",
+   "city": "Dexter",
+   "st": "KY",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Ultraflight Aviation LLC",
+   "city": "Prospect",
+   "st": "KY",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Verville Justin M",
+   "city": "Lexington",
+   "st": "KY",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Borne Eugene P II",
+   "city": "Reserve",
+   "st": "LA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Hebert Joshua F",
+   "city": "Lecompte",
+   "st": "LA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Npa Aviation LLC",
+   "city": "Lafayette",
+   "st": "LA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Surgeon Autonomous Vehicles and Equipment LLC",
+   "city": "Arcadia",
+   "st": "LA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Alaka'i Technologies Corp",
+   "city": "Stow",
+   "st": "MA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Charles Stark Draper Laboratory Inc",
+   "city": "Cambridge",
+   "st": "MA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Charles Stark Draper Technology Inc",
+   "city": "Cambridge",
+   "st": "MA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Colman John A",
+   "city": "Concord",
+   "st": "MA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Nachbar Daniel",
+   "city": "Amherst",
+   "st": "MA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Oday Thomas J",
+   "city": "Seekonk",
+   "st": "MA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Ravinski Mark J",
+   "city": "Assonet",
+   "st": "MA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Aai Corporation DBA",
+   "city": "Hunt Valley",
+   "st": "MD",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Compass Systems Inc",
+   "city": "Lexington Park",
+   "st": "MD",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Equinox Innovative Systems",
+   "city": "Columbia",
+   "st": "MD",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Fish Michael F X",
+   "city": "Severna Park",
+   "st": "MD",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Goldman Mark D",
+   "city": "Westminster",
+   "st": "MD",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Kelly Kristofor Derek",
+   "city": "Rockville",
+   "st": "MD",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Lewis Robert B II",
+   "city": "North East",
+   "st": "MD",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "McShane Richard C",
+   "city": "Baltimore",
+   "st": "MD",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "North American Wave Engine Corp",
+   "city": "Baltimore",
+   "st": "MD",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Platform Sys Inc DBA",
+   "city": "Hollywood",
+   "st": "MD",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Platform Systems Inc",
+   "city": "Hollywood",
+   "st": "MD",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Platform Systems Inc DBA",
+   "city": "Hollywood",
+   "st": "MD",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Vu Holdings LLC",
+   "city": "Hollywood",
+   "st": "MD",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Vu Holdings LLC DBA",
+   "city": "Hollywood",
+   "st": "MD",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Williams Francis B",
+   "city": "Edgewater",
+   "st": "MD",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Rosser Victor B",
+   "city": "Eastport",
+   "st": "ME",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Airspace Experience Technologies Inc",
+   "city": "Detroit",
+   "st": "MI",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Asher Charles S",
+   "city": "Grosse Ile",
+   "st": "MI",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Berg Alex",
+   "city": "Gladstone",
+   "st": "MI",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Bracy Rodney E",
+   "city": "Middleville",
+   "st": "MI",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Dunlap Lloyd A",
+   "city": "Brighton",
+   "st": "MI",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Frownfelter Grant M",
+   "city": "Fenton",
+   "st": "MI",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Hartman Michael A",
+   "city": "Standish",
+   "st": "MI",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Norton Michael R",
+   "city": "Bronson",
+   "st": "MI",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Overbey Shane",
+   "city": "Detroit",
+   "st": "MI",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Perry James R",
+   "city": "Stanton",
+   "st": "MI",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Zephyr Systems",
+   "city": "Jackson",
+   "st": "MI",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Cralley Lex W",
+   "city": "Isanti",
+   "st": "MN",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Glasswings LLP",
+   "city": "Chanhassen",
+   "st": "MN",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Hage Michael J",
+   "city": "White Bear Lake",
+   "st": "MN",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Mullin Jeffery D",
+   "city": "Elk River",
+   "st": "MN",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Nordlund Robert J",
+   "city": "Champlin",
+   "st": "MN",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Stieper David P",
+   "city": "Forest Lake",
+   "st": "MN",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Wagner Rickey J",
+   "city": "Stacy",
+   "st": "MN",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Boeing Co",
+   "city": "Berkeley; Saint Louis",
+   "st": "MO",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Burns Jerry D",
+   "city": "Butler",
+   "st": "MO",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Clearsound Hearing LLC",
+   "city": "Sedalia",
+   "st": "MO",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Crabtree Martin L",
+   "city": "Sedalia",
+   "st": "MO",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Laznicka Garry V",
+   "city": "Saint Charles",
+   "st": "MO",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Priewe Steve R",
+   "city": "Sardis",
+   "st": "MS",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Balkin John Sergei",
+   "city": "Bigfork",
+   "st": "MT",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Bilton Nicholas J",
+   "city": "Bozeman",
+   "st": "MT",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Carma LLC",
+   "city": "Kalispell",
+   "st": "MT",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Cloudstreet Aviation LLC",
+   "city": "Helena",
+   "st": "MT",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Dash Ten Aviation LLC",
+   "city": "Butte",
+   "st": "MT",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Integrated Ag Services Inc",
+   "city": "Lavina",
+   "st": "MT",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Irr Weston E",
+   "city": "Livingston",
+   "st": "MT",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Apeironuav LLC",
+   "city": "Mooresville",
+   "st": "NC",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Brannigan Vanessa D",
+   "city": "Morganton",
+   "st": "NC",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Cook Grant Stuart",
+   "city": "Concord",
+   "st": "NC",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Cox Allen W JR",
+   "city": "Clarkton",
+   "st": "NC",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "E & S Aviation LLC",
+   "city": "Summerfield",
+   "st": "NC",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "First Aerial Assault Inc",
+   "city": "Williamston",
+   "st": "NC",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Fornarotto Harry F JR",
+   "city": "Wilson",
+   "st": "NC",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Gardiner Tom",
+   "city": "Wilmington",
+   "st": "NC",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Lee Victor B",
+   "city": "Charlotte",
+   "st": "NC",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Miller Eric T",
+   "city": "Whitsett",
+   "st": "NC",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Rozier Ricky",
+   "city": "Lumberton",
+   "st": "NC",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Rumburg William J",
+   "city": "Gold Hill",
+   "st": "NC",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Speare Aviation LLC",
+   "city": "Summerfield",
+   "st": "NC",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Starr Larry D",
+   "city": "Gold Hill",
+   "st": "NC",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Fletcher Marvin L",
+   "city": "Fargo",
+   "st": "ND",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Ideal Aerosmith Inc",
+   "city": "Grand Forks",
+   "st": "ND",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Krein Chris",
+   "city": "Bismarck",
+   "st": "ND",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Casper Aviation LLC",
+   "city": "Alma",
+   "st": "NE",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Elbit Systems of America LLC",
+   "city": "Merrimack",
+   "st": "NH",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Elite Fleet LLC",
+   "city": "Spofford",
+   "st": "NH",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Jones Derick M",
+   "city": "Moultonborough",
+   "st": "NH",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Neely Paul M",
+   "city": "Dover",
+   "st": "NH",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "360JH LLC",
+   "city": "Pompton Plains",
+   "st": "NJ",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Aerial Filming Co",
+   "city": "Summit",
+   "st": "NJ",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Cengiz John",
+   "city": "Clifton",
+   "st": "NJ",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Mukherjee Sanjoy",
+   "city": "Flemington",
+   "st": "NJ",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Rossmann William L",
+   "city": "Hillsborough",
+   "st": "NJ",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Sunlight Aerospace Inc",
+   "city": "Matawan",
+   "st": "NJ",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Vallejo Lucas H",
+   "city": "Little Ferry",
+   "st": "NJ",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Bernauer Steve",
+   "city": "Mountainair",
+   "st": "NM",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Stanley Larry M",
+   "city": "Farmington",
+   "st": "NM",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Whitman Michael L LL",
+   "city": "Farmington",
+   "st": "NM",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Carson Business Systems Inc",
+   "city": "Carson City",
+   "st": "NV",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Cirrostrategies LLC",
+   "city": "Pahrump",
+   "st": "NV",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Davis Kerry N",
+   "city": "Las Vegas",
+   "st": "NV",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Garman Jonathan D",
+   "city": "Reno",
+   "st": "NV",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Hamilton Enterprises Inc",
+   "city": "Reno",
+   "st": "NV",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Lawrence Tom L",
+   "city": "MC Gill",
+   "st": "NV",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Manly James H",
+   "city": "Reno",
+   "st": "NV",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Martin Darwin G",
+   "city": "Carson City",
+   "st": "NV",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "N63e LLC",
+   "city": "Fallon",
+   "st": "NV",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Norman John",
+   "city": "Fallon",
+   "st": "NV",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Ogier Charles E JR",
+   "city": "Las Vegas",
+   "st": "NV",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Pecoraro Phil I",
+   "city": "Reno",
+   "st": "NV",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "S & B Aviation LLC",
+   "city": "Incline Village",
+   "st": "NV",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Shepphird John C",
+   "city": "Reno",
+   "st": "NV",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Sierra Nevada Co LLC",
+   "city": "Sparks",
+   "st": "NV",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Sierra Nevada Company LLC",
+   "city": "Sparks",
+   "st": "NV",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Tiptank Air LLC",
+   "city": "Henderson",
+   "st": "NV",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Unmanned Systems Alaska",
+   "city": "North Las Vegas",
+   "st": "NV",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Unmanned Systems Inc",
+   "city": "Henderson",
+   "st": "NV",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Agrowsoft LLC DBA",
+   "city": "Binghamton",
+   "st": "NY",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Anderson Thomas",
+   "city": "Brooklyn",
+   "st": "NY",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Brewster Thomas J",
+   "city": "East Syracuse",
+   "st": "NY",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Cones Gloria T",
+   "city": "Brooklyn",
+   "st": "NY",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Edge Autonomy Bend LLC",
+   "city": "Somers",
+   "st": "NY",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Ferris Ryan P",
+   "city": "Rochester",
+   "st": "NY",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Foote Jerry O",
+   "city": "Unadilla",
+   "st": "NY",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Guan Zhangyu",
+   "city": "Buffalo",
+   "st": "NY",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Guan Zhanyu",
+   "city": "Buffalo",
+   "st": "NY",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Meyer Vincent E JR",
+   "city": "Lake Luzerne",
+   "st": "NY",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Misch Keith",
+   "city": "Staten Island",
+   "st": "NY",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Reeves Jesse L",
+   "city": "Rochester",
+   "st": "NY",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Rutz Andrew J",
+   "city": "Cazenovia",
+   "st": "NY",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Aqua Ohio",
+   "city": "Poland",
+   "st": "OH",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Auer William E",
+   "city": "East Liverpool",
+   "st": "OH",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Busy Bee Helicopter LLC",
+   "city": "Paulding",
+   "st": "OH",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Cornerstone Research Group Inc",
+   "city": "Miamisburg",
+   "st": "OH",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Crosswind Farms LLC",
+   "city": "Warren",
+   "st": "OH",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Daedalus Wings Inc",
+   "city": "Malvern",
+   "st": "OH",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Dusel Jason J",
+   "city": "Blue Rock",
+   "st": "OH",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Evert 39 Unmanned Systems Inc",
+   "city": "Richfield",
+   "st": "OH",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Heidebrink Ronald E",
+   "city": "West Chester",
+   "st": "OH",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Henney Daniel L",
+   "city": "Columbus",
+   "st": "OH",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Hile Phillip J",
+   "city": "Harrison",
+   "st": "OH",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "King Diane M",
+   "city": "Grove City",
+   "st": "OH",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Kungl Fred DBA",
+   "city": "Amsterdam",
+   "st": "OH",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Lta Galactic Inc",
+   "city": "Akron",
+   "st": "OH",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "McCormick Christopher",
+   "city": "Columbus",
+   "st": "OH",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Michael Toomey S",
+   "city": "Newark",
+   "st": "OH",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Mintkenbaugh Russell R",
+   "city": "West Chester",
+   "st": "OH",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Rahz Caleb G",
+   "city": "Cuyahoga Falls",
+   "st": "OH",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Shannon James Thomas",
+   "city": "Sharon Center",
+   "st": "OH",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Thompson William E",
+   "city": "Columbus",
+   "st": "OH",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Yri William D",
+   "city": "Beavercreek",
+   "st": "OH",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Daveywilliam",
+   "city": "Goldsby",
+   "st": "OK",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Downing Paul R",
+   "city": "Guymon",
+   "st": "OK",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Edgemon Richard C",
+   "city": "Tuttle",
+   "st": "OK",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Frazier Jackie L",
+   "city": "Vinita",
+   "st": "OK",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Kratos Unmanned Aerial Systems",
+   "city": "Oklahoma City",
+   "st": "OK",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Kratos Unmanned Aerial Systems Inc",
+   "city": "Oklahoma City",
+   "st": "OK",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Open Range Aerial LLC",
+   "city": "Perkins",
+   "st": "OK",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Parker Rob",
+   "city": "Oklahoma City",
+   "st": "OK",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Rainbow Sports Inc",
+   "city": "Enid",
+   "st": "OK",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Baumer Martin",
+   "city": "Carlton",
+   "st": "OR",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Bowman Mark R",
+   "city": "Tillamook",
+   "st": "OR",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Cluff Dustin",
+   "city": "Saint Helens",
+   "st": "OR",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "CTC Elevated LLC",
+   "city": "Heppner",
+   "st": "OR",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Hood Tech Corp Mechanical Inc",
+   "city": "Hood River",
+   "st": "OR",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Jcb5 Inc",
+   "city": "Redmond",
+   "st": "OR",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Lamonica James J",
+   "city": "Independence",
+   "st": "OR",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Rucker Casey J",
+   "city": "West Linn",
+   "st": "OR",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Schulze Craig W",
+   "city": "Grants Pass",
+   "st": "OR",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Skrock David G",
+   "city": "Grants Pass",
+   "st": "OR",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Sol Aviation LLC",
+   "city": "Salem",
+   "st": "OR",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Tanner Greg",
+   "city": "Bend",
+   "st": "OR",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Urwin Keith",
+   "city": "Warren",
+   "st": "OR",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Dragonfly Pictures Inc",
+   "city": "Essington",
+   "st": "PA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Frank John F",
+   "city": "Baden",
+   "st": "PA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Getz Jeremy E",
+   "city": "Hellertown",
+   "st": "PA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Kapusniak Slawomir",
+   "city": "Easton",
+   "st": "PA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Mazzoni Aldon G",
+   "city": "Brockway",
+   "st": "PA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Near Earth Autonomy Inc",
+   "city": "Pittsburgh",
+   "st": "PA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Peterson Jeffrey B",
+   "city": "Pittsburgh",
+   "st": "PA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Piasecki Aircraft Corp",
+   "city": "Coatesville",
+   "st": "PA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Robbins James B",
+   "city": "Troy",
+   "st": "PA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Shannon Bruce Scott",
+   "city": "Bethlehem",
+   "st": "PA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Yost Farms Inc",
+   "city": "New Galilee",
+   "st": "PA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Perez Figueroa Jose Luis",
+   "city": "Bayamon",
+   "st": "PR",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Byler Jonathan P",
+   "city": "Inman",
+   "st": "SC",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Carrara Dean E",
+   "city": "Aiken",
+   "st": "SC",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Flying Penguins LLC",
+   "city": "Myrtle Beach",
+   "st": "SC",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Shoemaker Philip S",
+   "city": "Spartanburg",
+   "st": "SC",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Stone Alex M",
+   "city": "Marietta",
+   "st": "SC",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Zoellner Jackson T",
+   "city": "Sioux Falls",
+   "st": "SD",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Cantarutti Steven Louis",
+   "city": "Elizabethton",
+   "st": "TN",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Griffith Lewis A",
+   "city": "Arlington",
+   "st": "TN",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Hardin Rodney Paul",
+   "city": "Arlington",
+   "st": "TN",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Hudgin James P",
+   "city": "Lewisburg",
+   "st": "TN",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Hughes Lanny A",
+   "city": "Collierville",
+   "st": "TN",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Manceaux Mike T",
+   "city": "MC Donald",
+   "st": "TN",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Oak Ridge National Laboratory",
+   "city": "Oak Ridge",
+   "st": "TN",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Rhodes Howard",
+   "city": "Eads",
+   "st": "TN",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Ava Propulsion Inc",
+   "city": "San Antonio",
+   "st": "TX",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Banman David P",
+   "city": "Seminole",
+   "st": "TX",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Berry Aviation Inc",
+   "city": "San Marcos",
+   "st": "TX",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Birdsong Brad",
+   "city": "Lubbock",
+   "st": "TX",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Bnsf Railway",
+   "city": "Fort Worth",
+   "st": "TX",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Cathriner Richard J",
+   "city": "Plano",
+   "st": "TX",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Chilton Darren M",
+   "city": "Pottsboro",
+   "st": "TX",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Cleareddirect LLC DBA",
+   "city": "Austin",
+   "st": "TX",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Davidson Thad",
+   "city": "Tyler",
+   "st": "TX",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Delgado Ruben E",
+   "city": "San Antonio",
+   "st": "TX",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Doberenz Marvin E",
+   "city": "Granbury",
+   "st": "TX",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Doll Trevor I",
+   "city": "Del Rio",
+   "st": "TX",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Foltz Jeffrey W",
+   "city": "Richmond",
+   "st": "TX",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Galaxy Unmanned Systems",
+   "city": "Fort Worth",
+   "st": "TX",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Goebel William R",
+   "city": "Rhome",
+   "st": "TX",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Hawn William R",
+   "city": "Rockwall",
+   "st": "TX",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Henney Lawrence L",
+   "city": "Granbury",
+   "st": "TX",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Jackson David B",
+   "city": "Mansfield",
+   "st": "TX",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Kaip Douglas S",
+   "city": "El Paso",
+   "st": "TX",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Kernan John Michael",
+   "city": "Wylie",
+   "st": "TX",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Knapp Gerald A",
+   "city": "Purdon",
+   "st": "TX",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Knowles John H",
+   "city": "Iowa Park",
+   "st": "TX",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Langley Jacob",
+   "city": "Houston",
+   "st": "TX",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Lipscomb Richard L",
+   "city": "Bowie",
+   "st": "TX",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Martin UAV LLC",
+   "city": "Prosper",
+   "st": "TX",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "McBride Christen L",
+   "city": "Elgin",
+   "st": "TX",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "McHarg Scott A",
+   "city": "College Station",
+   "st": "TX",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "McMillan Dennis C",
+   "city": "Carthage",
+   "st": "TX",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Meggs Benjamin R III",
+   "city": "Fort Worth",
+   "st": "TX",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Mekolik Aaron S",
+   "city": "College Station",
+   "st": "TX",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Moldenhauer Curtis",
+   "city": "Iowa Park",
+   "st": "TX",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "N949md LLC",
+   "city": "Blossom",
+   "st": "TX",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Nostalgia Inc",
+   "city": "Denton",
+   "st": "TX",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Ok Av8r LLC",
+   "city": "Iowa Park",
+   "st": "TX",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Pooley Ranch LLC",
+   "city": "Staples",
+   "st": "TX",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Reynolds Darryl G",
+   "city": "Wills Point",
+   "st": "TX",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Sheild Ai Inc",
+   "city": "Frisco",
+   "st": "TX",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Sheild Al Inc",
+   "city": "Frisco",
+   "st": "TX",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Shield A1 Inc",
+   "city": "Frisco",
+   "st": "TX",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Shield Al Inc",
+   "city": "Frisco",
+   "st": "TX",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Simmons Mark Q",
+   "city": "McLean",
+   "st": "TX",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Sital Addiel",
+   "city": "Watauga",
+   "st": "TX",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Skyways Air Transportation Inc",
+   "city": "Austin",
+   "st": "TX",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Soutex Inc",
+   "city": "Port Arthur",
+   "st": "TX",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Sparkcognition Inc",
+   "city": "Austin",
+   "st": "TX",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Stallings Arthur J",
+   "city": "McKinney",
+   "st": "TX",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Taits Alexander",
+   "city": "Allen",
+   "st": "TX",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Texas A&M Engineering Experiment Station (Tees)",
+   "city": "College Station",
+   "st": "TX",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Thibault Thomas N",
+   "city": "Granbury",
+   "st": "TX",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "UAS Global Services Inc",
+   "city": "College Station",
+   "st": "TX",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Walker Steven E",
+   "city": "Keller",
+   "st": "TX",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Welby Solutions LLC",
+   "city": "Porter",
+   "st": "TX",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Whitaker Eric",
+   "city": "Detroit",
+   "st": "TX",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Avatar LLC",
+   "city": "Sandy",
+   "st": "UT",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Cox Steven C",
+   "city": "ST George",
+   "st": "UT",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Electrafly LLC",
+   "city": "North Salt Lake",
+   "st": "UT",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Gerlach Brett C",
+   "city": "American Fork",
+   "st": "UT",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Parr David A",
+   "city": "Murray",
+   "st": "UT",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Pro Check LLC",
+   "city": "Salt Lake City",
+   "st": "UT",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Snarr Randy L",
+   "city": "South Jordan",
+   "st": "UT",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Spengler Holdings LLC",
+   "city": "Salt Lake City",
+   "st": "UT",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Tri-State Precision Applicators LLC",
+   "city": "Laketown",
+   "st": "UT",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Utah Air LC",
+   "city": "Heber City",
+   "st": "UT",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Zins John C",
+   "city": "Salt Lake City",
+   "st": "UT",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Biondo Nicholas P",
+   "city": "Norfolk",
+   "st": "VA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Electra.aero Inc",
+   "city": "Falls Church",
+   "st": "VA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Foster Aviation and Mobile Maintenance LLC",
+   "city": "Dublin",
+   "st": "VA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Kennedy Robert W",
+   "city": "Roanoke",
+   "st": "VA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Keppel Merritt Ta",
+   "city": "Ford",
+   "st": "VA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "L3 Unmanned Systems Inc",
+   "city": "Ashburn",
+   "st": "VA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Leidos",
+   "city": "Manassas",
+   "st": "VA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Leidos Inc",
+   "city": "Manassas",
+   "st": "VA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Mark Schon LLC",
+   "city": "Milford",
+   "st": "VA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Miller Daniel A SR",
+   "city": "Manassas",
+   "st": "VA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Onemanconcrete LLC",
+   "city": "Thaxton",
+   "st": "VA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Periscope Aviation LLC",
+   "city": "Leesburg",
+   "st": "VA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Rapidflight Holdings LLC",
+   "city": "Manassas",
+   "st": "VA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Roll John K",
+   "city": "Newport News",
+   "st": "VA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Rotorx LLC",
+   "city": "Mechanicsville",
+   "st": "VA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Swingle Howard D",
+   "city": "Blacksburg",
+   "st": "VA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Whiteout Solutions LLC",
+   "city": "ST Johnsburry",
+   "st": "VT",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Amazom.com Services LLC",
+   "city": "Seattle",
+   "st": "WA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Insitu Inc",
+   "city": "Bingen",
+   "st": "WA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Instiu Inc",
+   "city": "Bingen",
+   "st": "WA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Johnson Robert K",
+   "city": "Leavenworth",
+   "st": "WA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Jones Eric A",
+   "city": "Colfax",
+   "st": "WA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Lemon Jeffrey D",
+   "city": "Port Orchard",
+   "st": "WA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Morgan Gary R",
+   "city": "Moses Lake",
+   "st": "WA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Ogston Kai D",
+   "city": "Colbert",
+   "st": "WA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Otto David L",
+   "city": "Lacey",
+   "st": "WA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Outbound Aerospace Corp",
+   "city": "Seattle",
+   "st": "WA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Port Townsend Aero Museum",
+   "city": "Port Townsend",
+   "st": "WA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Radical Inc",
+   "city": "Seattle",
+   "st": "WA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Sahagun Salvador",
+   "city": "Bothell",
+   "st": "WA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Tiedeman Craig L",
+   "city": "Seven Bays",
+   "st": "WA",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Binnebose Alan Earl",
+   "city": "Wisconsin Rapids",
+   "st": "WI",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Butterfield Tyler T",
+   "city": "Wisconsin Dells",
+   "st": "WI",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Clements Dylan A",
+   "city": "Burlington",
+   "st": "WI",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Eaa Aviation Foundation Inc",
+   "city": "Oshkosh",
+   "st": "WI",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Ingerson Marvin",
+   "city": "Menomonee Falls",
+   "st": "WI",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Kwasny David J",
+   "city": "Brookfield",
+   "st": "WI",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Malsack Joseph A",
+   "city": "Merrill",
+   "st": "WI",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Max Power Aircraft LLC",
+   "city": "Kenosha",
+   "st": "WI",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Northern Lite Aviation Inc",
+   "city": "Waupaca",
+   "st": "WI",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Ring George Robert",
+   "city": "Cottage Grove",
+   "st": "WI",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Schram Corey",
+   "city": "Ripon",
+   "st": "WI",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Taylor Rexford L",
+   "city": "Endeavor",
+   "st": "WI",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Zimmerman Robert E",
+   "city": "Juneau",
+   "st": "WI",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Montague John",
+   "city": "Martinsburg",
+   "st": "WV",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "GT Aeronautics LLC",
+   "city": "Cody",
+   "st": "WY",
+   "reason": "no spray drone and no listed service",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Univ of Alaska Fairbanks Geophysical Institute",
+   "city": "Fairbanks",
+   "st": "AK",
+   "reason": "school or research program, not for hire",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Univeristy of Alaska Fairbanks Acuasi",
+   "city": "Fairbanks",
+   "st": "AK",
+   "reason": "school or research program, not for hire",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "University of Alaska Fairbanks",
+   "city": "Fairbanks",
+   "st": "AK",
+   "reason": "school or research program, not for hire",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "University of Alaska Fairbanks Acuasi",
+   "city": "Fairbanks",
+   "st": "AK",
+   "reason": "school or research program, not for hire",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "University of Alaska Fairbanks Geophysical Instit",
+   "city": "Fairbanks",
+   "st": "AK",
+   "reason": "school or research program, not for hire",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "University of Alaska Geophysical Institute",
+   "city": "Fairbanks",
+   "st": "AK",
+   "reason": "school or research program, not for hire",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Auburn University",
+   "city": "Auburn",
+   "st": "AL",
+   "reason": "school or research program, not for hire",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Auburn University College of Agriculture",
+   "city": "Auburn University",
+   "st": "AL",
+   "reason": "school or research program, not for hire",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Auburn University College of Engineering",
+   "city": "Auburn",
+   "st": "AL",
+   "reason": "school or research program, not for hire",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Biosystems Engineering Auburn University",
+   "city": "Auburn",
+   "st": "AL",
+   "reason": "school or research program, not for hire",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "University of Arizona",
+   "city": "Tucson",
+   "st": "AZ",
+   "reason": "school or research program, not for hire",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "California Polytechnic State University",
+   "city": "San Luis Obispo",
+   "st": "CA",
+   "reason": "school or research program, not for hire",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "California State University Fresno",
+   "city": "Turlock",
+   "st": "CA",
+   "reason": "school or research program, not for hire",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "South Florida State College",
+   "city": "Avon Park",
+   "st": "FL",
+   "reason": "school or research program, not for hire",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Augusta Technical College",
+   "city": "Augusta",
+   "st": "GA",
+   "reason": "school or research program, not for hire",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "University of Hawaii",
+   "city": "Honolulu",
+   "st": "HI",
+   "reason": "school or research program, not for hire",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "University of Hawaii at Hilo",
+   "city": "Hilo",
+   "st": "HI",
+   "reason": "school or research program, not for hire",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Iowa State University",
+   "city": "Ames",
+   "st": "IA",
+   "reason": "school or research program, not for hire",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Northeast Iowa Community College",
+   "city": "Calmar",
+   "st": "IA",
+   "reason": "school or research program, not for hire",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "University of Iowa",
+   "city": "Iowa City",
+   "st": "IA",
+   "reason": "school or research program, not for hire",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "College of Southern Idaho",
+   "city": "Twin Falls",
+   "st": "ID",
+   "reason": "school or research program, not for hire",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "University of Idaho",
+   "city": "Moscow",
+   "st": "ID",
+   "reason": "school or research program, not for hire",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Lincoln Land Community College",
+   "city": "Springfield",
+   "st": "IL",
+   "reason": "school or research program, not for hire",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Ivy Tech Community College - Lafayette Campus",
+   "city": "Lafayette",
+   "st": "IN",
+   "reason": "school or research program, not for hire",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Kansas State University",
+   "city": "Salina",
+   "st": "KS",
+   "reason": "school or research program, not for hire",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Eastern Kentucky University",
+   "city": "Richmond",
+   "st": "KY",
+   "reason": "school or research program, not for hire",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "University of Kentucky",
+   "city": "Lexington",
+   "st": "KY",
+   "reason": "school or research program, not for hire",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "John Hopkins Univ Applied Physics Laboratory LLC",
+   "city": "Laurel",
+   "st": "MD",
+   "reason": "school or research program, not for hire",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Johns Hopkins Univ Applied Physics Laboratory LLC",
+   "city": "Laurel",
+   "st": "MD",
+   "reason": "school or research program, not for hire",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Montgomery College",
+   "city": "Rockville",
+   "st": "MD",
+   "reason": "school or research program, not for hire",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "University of Maryland",
+   "city": "California",
+   "st": "MD",
+   "reason": "school or research program, not for hire",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "University of Maryland Eastern Shore",
+   "city": "Princess Anne",
+   "st": "MD",
+   "reason": "school or research program, not for hire",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "University of Maryland UAS Research",
+   "city": "California",
+   "st": "MD",
+   "reason": "school or research program, not for hire",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "University of Maryland UAS Test Site",
+   "city": "California",
+   "st": "MD",
+   "reason": "school or research program, not for hire",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Lake Superior State University",
+   "city": "Sault Sainte Marie",
+   "st": "MI",
+   "reason": "school or research program, not for hire",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Northwestern Michigan College",
+   "city": "Traverse City",
+   "st": "MI",
+   "reason": "school or research program, not for hire",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Minnesota West Community and Technical College",
+   "city": "Worthington",
+   "st": "MN",
+   "reason": "school or research program, not for hire",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "University of Missouri",
+   "city": "Mount Vernon",
+   "st": "MO",
+   "reason": "school or research program, not for hire",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Mississippi ST Univ Raspet Flight Research Lab",
+   "city": "Starkville",
+   "st": "MS",
+   "reason": "school or research program, not for hire",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Mississippi State Univ Agricultural Autonomy Inst",
+   "city": "Mississippi State",
+   "st": "MS",
+   "reason": "school or research program, not for hire",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Mississippi State University",
+   "city": "Starkville",
+   "st": "MS",
+   "reason": "school or research program, not for hire",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Mississippi State University Rfrl",
+   "city": "Starkville",
+   "st": "MS",
+   "reason": "school or research program, not for hire",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Elizabeth City State University",
+   "city": "Elizabeth City",
+   "st": "NC",
+   "reason": "school or research program, not for hire",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Vance Granville Community College Foundation",
+   "city": "Henderson",
+   "st": "NC",
+   "reason": "school or research program, not for hire",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Southeast Community College",
+   "city": "Beatrice",
+   "st": "NE",
+   "reason": "school or research program, not for hire",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Warren County Community College",
+   "city": "Washington",
+   "st": "NJ",
+   "reason": "school or research program, not for hire",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Regents of Neew Mexico State University",
+   "city": "Las Cruces",
+   "st": "NM",
+   "reason": "school or research program, not for hire",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Regents of New Mexico State University",
+   "city": "Las Cruces",
+   "st": "NM",
+   "reason": "school or research program, not for hire",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Board of Regents of the Nevada System of Higher",
+   "city": "Reno",
+   "st": "NV",
+   "reason": "school or research program, not for hire",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Trustees of Columbia Univ in the City of New York",
+   "city": "Palisades",
+   "st": "NY",
+   "reason": "school or research program, not for hire",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Trustees of Columbia University in the City of New",
+   "city": "Palisades",
+   "st": "NY",
+   "reason": "school or research program, not for hire",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "University of Cincinnati",
+   "city": "Cincinnati",
+   "st": "OH",
+   "reason": "school or research program, not for hire",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Board of Regents for the University of Oklahoma",
+   "city": "Norman",
+   "st": "OK",
+   "reason": "school or research program, not for hire",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Board of Regents Univ of Ok",
+   "city": "Norman",
+   "st": "OK",
+   "reason": "school or research program, not for hire",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Oklahoma State University",
+   "city": "Stillwater",
+   "st": "OK",
+   "reason": "school or research program, not for hire",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "University of Oklahoma Board of Regents",
+   "city": "Norman",
+   "st": "OK",
+   "reason": "school or research program, not for hire",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Columbia Gorge Community College",
+   "city": "Tygh Valley",
+   "st": "OR",
+   "reason": "school or research program, not for hire",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Pennsylvania State University",
+   "city": "University Park",
+   "st": "PA",
+   "reason": "school or research program, not for hire",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Texas A&M University - Corpus Christi",
+   "city": "Corpus Christi",
+   "st": "TX",
+   "reason": "school or research program, not for hire",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Texas A&M University-Corpus Christi",
+   "city": "Corpus Christi",
+   "st": "TX",
+   "reason": "school or research program, not for hire",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Southern Utah University",
+   "city": "Cedar City",
+   "st": "UT",
+   "reason": "school or research program, not for hire",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "Northcentral Technical College",
+   "city": "Wausau",
+   "st": "WI",
+   "reason": "school or research program, not for hire",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "University of Wisconsin-Madison",
+   "city": "Arlington",
+   "st": "WI",
+   "reason": "school or research program, not for hire",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  },
+  {
+   "name": "West Virginia University",
+   "city": "Morgantown",
+   "st": "WV",
+   "reason": "school or research program, not for hire",
+   "source": "legacy",
+   "seen": "2026-05-01"
+  }
+ ]
+}

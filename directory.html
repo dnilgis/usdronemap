@@ -12,31 +12,16 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     
-    <title>Drone Pilot Directory - Find Local Drone Services | US Drone Map</title>
-    <meta name="description" content="Browse 4,500+ FAA Part 107 drone pilots across all 50 states. Find thermal deer recovery, lost pet search, ag spraying, inspection &amp; survey pilots. Free, no signup.">
+    <title>Drone Operator Directory: Spray, Deer Recovery and Pet Search | US Drone Map</title>
+    <meta name="description" content="Search drone spray operators, thermal deer and game recovery pilots and lost pet search pilots by state, service and drone maker. Sort by distance. Free, refreshed monthly.">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://usdronemap.com/directory.html">
-    
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://usdronemap.com/directory.html">
-    <meta property="og:title" content="Drone Pilot Directory - Find Local Drone Services">
-    <meta property="og:description" content="Browse 4,500+ professional drone pilots across all 50 states.">
-    <meta property="og:image" content="https://usdronemap.com/og-image.png">
-    
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "ItemList",
-        "name": "US Drone Pilot Directory",
-        "description": "Directory of professional drone service providers across the United States",
-        "url": "https://usdronemap.com/directory.html",
-        "numberOfItems": 4500
-    }
-    </script>
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Drone Pilot Directory","description":"Browse 4,500+ FAA Part 107 licensed commercial drone pilots across all 50 U.S. states. Filter by service type, location, and verification status.","url":"https://usdronemap.com/directory.html","isPartOf":{"@type":"WebSite","url":"https://usdronemap.com","name":"US Drone Map"},"about":{"@type":"Thing","name":"Commercial drone pilots"},"publisher":{"@type":"Organization","name":"US Drone Map","url":"https://usdronemap.com"}}</script>
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://usdronemap.com"},{"@type":"ListItem","position":2,"name":"Pilot Directory","item":"https://usdronemap.com/directory.html"}]}</script>
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"Drone Service Categories","itemListElement":[{"@type":"ListItem","position":1,"name":"Drone Deer Recovery","url":"https://usdronemap.com/deer-recovery.html"},{"@type":"ListItem","position":2,"name":"Drone Game Recovery","url":"https://usdronemap.com/game-recovery.html"},{"@type":"ListItem","position":3,"name":"Lost Pet Drone Search","url":"https://usdronemap.com/pet-recovery.html"},{"@type":"ListItem","position":4,"name":"Agricultural Drone Spraying","url":"https://usdronemap.com/ag-spraying.html"}]}</script>
-    
+    <meta property="og:title" content="Drone Operator Directory | US Drone Map">
+    <meta property="og:description" content="Drone spray operators, deer recovery and pet search pilots by state. Free to search.">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://usdronemap.com/"},{"@type":"ListItem","position":2,"name":"Directory","item":"https://usdronemap.com/directory.html"}]}</script>
+    <script src="assets/udm.js" defer></script>
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='14' fill='%23f97316'/></svg>">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -234,6 +219,11 @@
         .claim-cta:hover{background:#fff7ed}
         .profile-link{display:block;margin-top:14px;padding:10px 14px;text-align:center;background:#1a1a1a;color:#fff!important;border-radius:7px;font-weight:600;font-size:.85rem;text-decoration:none;transition:background .15s}
         .profile-link:hover{background:#f97316}
+        .status-badge { font-size: 0.65rem; font-weight: 600; padding: 3px 8px; border-radius: 10px; background: #f5f5f5; color: #666; white-space: nowrap; }
+        .status-badge.s-f { background: #ecfdf5; color: #065f46; } .status-badge.s-l { background: #eff6ff; color: #1e40af; }
+        .near-btn { padding: 8px 14px; border: 1px solid #f97316; color: #c2410c; background: #fff; border-radius: 8px; font-family: inherit; font-weight: 600; font-size: .85rem; cursor: pointer; min-height: 40px; }
+        .results-tools { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+        .data-updated { font-size: .8rem; color: #888; margin-top: 6px; }
 </style>
 </head>
 <body>
@@ -270,14 +260,14 @@
     <main id="main-content">
         <div class="page-header">
             <h1>Drone Pilot Directory</h1>
-            <p>Browse professional drone service providers across all 50 states</p>
+            <p>Drone spray operators, deer and game recovery pilots and lost pet search pilots, by state.</p><p class="data-updated" id="dataUpdated"></p>
         </div>
         
         <div class="filters-bar">
             <div class="filters-row">
                 <div class="filter-group">
                     <label for="searchFilter">Search</label>
-                    <input type="text" id="searchFilter" placeholder="Company, city, or state...">
+                    <input type="search" id="searchFilter" placeholder="Name, city, state or drone maker">
                 </div>
                 <div class="filter-group">
                     <label for="stateFilter">State</label>
@@ -288,37 +278,43 @@
                 <div class="filter-group">
                     <label for="serviceFilter">Service</label>
                     <select id="serviceFilter">
-                        <option value="">All Services</option>
-                        <option value="Agriculture">Agriculture</option>
-                        <option value="Survey/Engineering">Survey/Engineering</option>
-                        <option value="Inspection">Inspection</option>
-                        <option value="Photo/Video">Photo/Video</option>
-                        <option value="Game Recovery">Game Recovery</option>
-                        <option value="Pet Recovery">Pet Recovery</option>
-                        <option value="Other">Other</option>
+                        <option value="">All services</option>
+                        <option value="a">Ag spraying</option>
+                        <option value="d">Deer and game recovery</option>
+                        <option value="p">Lost pet search</option>
+                        <option value="i">Inspection</option>
+                        <option value="s">Survey and mapping</option>
+                        <option value="v">Photo and video</option>
                     </select>
                 </div>
+                <div class="filter-group">
+                    <label for="makerFilter">Drone maker</label>
+                    <select id="makerFilter"><option value="">All makers</option></select>
+                </div>
                 <div class="toggle-group">
-                    <span>Verified</span>
+                    <span id="contactLabel">With contact</span>
                     <label class="toggle-switch">
-                        <input type="checkbox" id="verifiedFilter">
+                        <input type="checkbox" id="contactFilter" aria-labelledby="contactLabel">
                         <span class="toggle-slider"></span>
                     </label>
                 </div>
                 <div class="filter-actions">
-                    <button type="button" class="btn btn-secondary" onclick="resetFilters()">Reset</button>
+                    <button type="button" class="btn btn-secondary" id="resetBtn">Reset</button>
                 </div>
             </div>
         </div>
         
         <div class="results-header">
             <div class="results-count" id="resultsCount">Loading pilots...</div>
-            <select class="sort-select" id="sortSelect" aria-label="Sort pilots">
-                <option value="verified" selected>Sort: Default</option>
-                <option value="name">Sort: Name A-Z</option>
-                <option value="name-desc">Sort: Name Z-A</option>
-                <option value="state">Sort: State A-Z</option>
-            </select>
+            <div class="results-tools">
+                <button type="button" class="near-btn" id="nearMeBtn">Near me</button>
+                <select class="sort-select" id="sortSelect" aria-label="Sort operators">
+                    <option value="name" selected>Sort: Name A to Z</option>
+                    <option value="name-desc">Sort: Name Z to A</option>
+                    <option value="state">Sort: State</option>
+                    <option value="distance">Sort: Nearest to me</option>
+                </select>
+            </div>
         </div>
         
         <div id="pilotsContainer" class="pilots-grid">
@@ -332,11 +328,11 @@
         <div class="pagination" id="pagination"></div>
     </main>
     
-    <div class="faa-disclaimer">All drone operations must comply with FAA regulations. Verify pilot credentials and Part 107 certification independently.</div>
+    <div class="faa-disclaimer">Listings come from the FAA aircraft registry and public drone directories. Check Part 107 and Part 137 certificates before you hire. <a href="about.html">About the data</a></div>
     
     <footer>
         <div class="footer-inner">
-            <div>© 2026 US Drone Map. All rights reserved.</div>
+            <div>© 2026 US Drone Map. Sister site of <a href="https://agsist.com" style="color:inherit">AGSIST</a>.</div>
             <div class="footer-links">
                 <a href="privacy.html">Privacy</a>
                 <a href="terms.html">Terms</a>
@@ -357,23 +353,9 @@
     </div>
 
     <script>
-        const CONFIG = { PILOTS_VERSION: '20260111', COOKIE_KEY: 'usdm_cookie_consent', COOKIE_VERSION: '1', PER_PAGE: 24 };
+        const CONFIG = { COOKIE_KEY: 'usdm_cookie_consent', COOKIE_VERSION: '1', PER_PAGE: 24 };
         
-        const STATES = [
-            { abbr: 'AL', name: 'Alabama' }, { abbr: 'AK', name: 'Alaska' }, { abbr: 'AZ', name: 'Arizona' }, { abbr: 'AR', name: 'Arkansas' },
-            { abbr: 'CA', name: 'California' }, { abbr: 'CO', name: 'Colorado' }, { abbr: 'CT', name: 'Connecticut' }, { abbr: 'DE', name: 'Delaware' },
-            { abbr: 'FL', name: 'Florida' }, { abbr: 'GA', name: 'Georgia' }, { abbr: 'HI', name: 'Hawaii' }, { abbr: 'ID', name: 'Idaho' },
-            { abbr: 'IL', name: 'Illinois' }, { abbr: 'IN', name: 'Indiana' }, { abbr: 'IA', name: 'Iowa' }, { abbr: 'KS', name: 'Kansas' },
-            { abbr: 'KY', name: 'Kentucky' }, { abbr: 'LA', name: 'Louisiana' }, { abbr: 'ME', name: 'Maine' }, { abbr: 'MD', name: 'Maryland' },
-            { abbr: 'MA', name: 'Massachusetts' }, { abbr: 'MI', name: 'Michigan' }, { abbr: 'MN', name: 'Minnesota' }, { abbr: 'MS', name: 'Mississippi' },
-            { abbr: 'MO', name: 'Missouri' }, { abbr: 'MT', name: 'Montana' }, { abbr: 'NE', name: 'Nebraska' }, { abbr: 'NV', name: 'Nevada' },
-            { abbr: 'NH', name: 'New Hampshire' }, { abbr: 'NJ', name: 'New Jersey' }, { abbr: 'NM', name: 'New Mexico' }, { abbr: 'NY', name: 'New York' },
-            { abbr: 'NC', name: 'North Carolina' }, { abbr: 'ND', name: 'North Dakota' }, { abbr: 'OH', name: 'Ohio' }, { abbr: 'OK', name: 'Oklahoma' },
-            { abbr: 'OR', name: 'Oregon' }, { abbr: 'PA', name: 'Pennsylvania' }, { abbr: 'RI', name: 'Rhode Island' }, { abbr: 'SC', name: 'South Carolina' },
-            { abbr: 'SD', name: 'South Dakota' }, { abbr: 'TN', name: 'Tennessee' }, { abbr: 'TX', name: 'Texas' }, { abbr: 'UT', name: 'Utah' },
-            { abbr: 'VT', name: 'Vermont' }, { abbr: 'VA', name: 'Virginia' }, { abbr: 'WA', name: 'Washington' }, { abbr: 'WV', name: 'West Virginia' },
-            { abbr: 'WI', name: 'Wisconsin' }, { abbr: 'WY', name: 'Wyoming' }
-        ];
+
         
         // Cookie Consent
         const CookieConsent = {
@@ -399,248 +381,144 @@
             }
         };
         
-        let allPilots = [], filteredPilots = [], currentPage = 1;
-        
-        function sanitize(str) { if (!str) return ''; const d = document.createElement('div'); d.textContent = str; return d.innerHTML; }
-        function decodeData(e) { if (!e) return ''; try { return atob(e); } catch { return e; } }
-        function transformPilot(p) { return { verified: p.v === true, industry: p.i || '', latitude: p.la, longitude: p.lo, company: p.c || 'Unknown', city: p.ct || '', state: p.st || '', phoneEncoded: p.pe || '', emailEncoded: p.ee || '', phone: p.p || '', email: p.e || '', website: p.w || '', manufacturer: p.mf || '', model: p.m || '', fleet: p.f || '' }; }
-        function slugify(t) { return (t || '').toLowerCase().replace(/[^\w\s-]/g, '').replace(/\s+/g, '-').trim(); }
-        
-        function populateStateFilter() {
-            const select = document.getElementById('stateFilter');
-            STATES.forEach(s => {
-                const opt = document.createElement('option');
-                opt.value = s.abbr;
-                opt.textContent = s.name;
-                select.appendChild(opt);
-            });
+        let all = [], shown = [], currentPage = 1, userLoc = null;
+        const esc = s => UDM.esc(s);
+        const $ = id => document.getElementById(id);
+
+        function query() {
+            return { text: $('searchFilter').value.trim(), state: $('stateFilter').value, service: $('serviceFilter').value, maker: $('makerFilter').value, contact: $('contactFilter').checked };
         }
-        
-        function applyFilters() {
-            const search = document.getElementById('searchFilter').value.trim().toLowerCase();
-            const state = document.getElementById('stateFilter').value;
-            const service = document.getElementById('serviceFilter').value;
-            const verified = document.getElementById('verifiedFilter').checked;
-            
-            filteredPilots = allPilots.filter(p => {
-                if (verified && !p.verified) return false;
-                if (state && p.state !== state) return false;
-                if (service && !p.industry.toLowerCase().includes(service.toLowerCase())) return false;
-                if (search) {
-                    const match = p.company.toLowerCase().includes(search) || p.city.toLowerCase().includes(search) || p.state.toLowerCase().includes(search);
-                    if (!match) return false;
-                }
-                return true;
-            });
-            
-            sortPilots();
-            currentPage = 1;
+        function applyFilters(keepPage) {
+            shown = UDM.sort(UDM.filter(all, query()), $('sortSelect').value, userLoc);
+            if (!keepPage) currentPage = 1;
             renderPilots();
+            syncUrl();
         }
-        
-        function sortPilots() {
-            const sort = document.getElementById('sortSelect').value;
-            filteredPilots.sort((a, b) => {
-                // Verified ALWAYS floats to top, regardless of sort choice
-                if (a.verified !== b.verified) return b.verified - a.verified;
-                switch (sort) {
-                    case 'name': return a.company.localeCompare(b.company);
-                    case 'name-desc': return b.company.localeCompare(a.company);
-                    case 'state': return a.state.localeCompare(b.state) || a.company.localeCompare(b.company);
-                    case 'verified': return a.company.localeCompare(b.company);
-                    default: return 0;
-                }
-            });
+        function syncUrl() {
+            const q = query(), u = new URLSearchParams();
+            if (q.text) u.set('q', q.text);
+            if (q.state) u.set('state', q.state);
+            if (q.service) u.set('service', q.service);
+            if (q.maker) u.set('maker', q.maker);
+            if (q.contact) u.set('contact', '1');
+            history.replaceState(null, '', 'directory.html' + (u.toString() ? '?' + u : ''));
         }
-        
         function resetFilters() {
-            document.getElementById('searchFilter').value = '';
-            document.getElementById('stateFilter').value = '';
-            document.getElementById('serviceFilter').value = '';
-            document.getElementById('verifiedFilter').checked = false;
+            ['searchFilter', 'stateFilter', 'serviceFilter', 'makerFilter'].forEach(id => { $(id).value = ''; });
+            $('contactFilter').checked = false;
             applyFilters();
-            history.replaceState(null, '', 'directory.html');
         }
-        
+        function card(p, idx) {
+            const st = UDM.STATUS[p.status] || UDM.STATUS.u;
+            const id = 'card-' + idx;
+            const place = (p.city ? p.city + ', ' : '') + p.st + (p.dist != null ? ` · ${Math.round(p.dist)} mi` : '');
+            const contact = [
+                p.phone ? `<div class="pilot-detail-row"><span class="detail-label">Phone</span><span class="detail-val"><a href="${UDM.telHref(p.phone)}">${esc(p.phone)}</a></span></div>` : '',
+                p.email ? `<div class="pilot-detail-row"><span class="detail-label">Email</span><span class="detail-val"><a href="mailto:${esc(p.email)}">${esc(p.email)}</a></span></div>` : '',
+                p.web ? `<div class="pilot-detail-row"><span class="detail-label">Website</span><span class="detail-val"><a href="${esc(UDM.webHref(p.web))}" target="_blank" rel="noopener nofollow">${esc(p.web.replace(/^www\./, ''))}</a></span></div>` : ''
+            ].join('');
+            return `
+                <div class="pilot-card ${p.status === 'v' ? 'verified' : ''}" id="${id}" data-expanded="false">
+                    <button type="button" class="pilot-card-header" data-card="${id}" aria-expanded="false" aria-controls="${id}-body">
+                        <div class="pilot-card-main">
+                            <div class="pilot-header">
+                                <div class="pilot-name">${esc(p.name)}</div>
+                                ${p.status === 'v' ? '<span class="verified-badge">⭐ VERIFIED</span>' : `<span class="status-badge s-${p.status}">${esc(st.label)}</span>`}
+                            </div>
+                            <div class="pilot-location">
+                                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                                ${esc(place)}
+                            </div>
+                            ${p.svc.length ? `<div class="pilot-services">${p.svc.map(s => `<span class="service-tag">${esc(UDM.SVC[s])}</span>`).join('')}</div>` : ''}
+                        </div>
+                        <svg class="card-chevron" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+                    </button>
+                    <div class="pilot-card-body" id="${id}-body">
+                        ${p.makers.length ? `<div class="pilot-detail-row"><span class="detail-label">Drones</span><span class="detail-val">${esc(p.makers.join(', '))}${p.fleet ? ` <span class="fleet-badge">${p.fleet} registered</span>` : ''}</span></div>` : ''}
+                        ${contact || (p.status !== 'v' ? '<div class="claim-prompt">No public contact on file. Run this business? <a href="verify.html">Add your contact details</a></div>' : '')}
+                        <div class="pilot-detail-row"><span class="detail-label">Source</span><span class="detail-val">${esc(p.sources.join(', '))}${p.seen ? `, seen ${esc(UDM.niceDate(p.seen))}` : ''}</span></div>
+                        <a href="${UDM.profileUrl(p)}" class="profile-link">View profile</a>
+                    </div>
+                </div>`;
+        }
         function renderPilots() {
-            const container = document.getElementById('pilotsContainer');
-            const countEl = document.getElementById('resultsCount');
-            
-            countEl.innerHTML = `Showing <strong>${filteredPilots.length.toLocaleString()}</strong> pilots`;
-            
-            if (filteredPilots.length === 0) {
-                container.innerHTML = `
-                    <div class="no-results" style="grid-column: 1 / -1;">
-                        <div class="no-results-icon">🔍</div>
-                        <h3>No pilots found</h3>
-                        <p>Try adjusting your search criteria or filters.</p>
-                        <button class="btn btn-primary" onclick="resetFilters()">Clear Filters</button>
-                    </div>`;
-                document.getElementById('pagination').innerHTML = '';
+            const container = $('pilotsContainer');
+            $('resultsCount').innerHTML = `Showing <strong>${shown.length.toLocaleString()}</strong> of ${all.length.toLocaleString()} operators`;
+            if (!shown.length) {
+                container.innerHTML = '<div class="no-results" style="grid-column: 1 / -1;"><h3>No operators match</h3><p>Try another state or service, or clear the search.</p><button class="btn btn-primary" type="button" id="clearFilters">Clear filters</button></div>';
+                $('clearFilters').addEventListener('click', resetFilters);
+                $('pagination').innerHTML = '';
                 return;
             }
-            
             const start = (currentPage - 1) * CONFIG.PER_PAGE;
-            const pagePilots = filteredPilots.slice(start, start + CONFIG.PER_PAGE);
-            
-            container.innerHTML = pagePilots.map((p, idx) => {
-                const phone = p.phoneEncoded ? decodeData(p.phoneEncoded) : p.phone;
-                const email = p.emailEncoded ? decodeData(p.emailEncoded) : p.email;
-                const services = p.industry.split(/[,;]/).map(s => s.trim()).filter(Boolean);
-                const cardId = 'card-' + idx + '-' + (start + idx);
-                const niceCity = (p.city && p.city === p.city.toUpperCase()) ? p.city.charAt(0) + p.city.slice(1).toLowerCase() : p.city;
-                const niceCompany = (p.company && p.company === p.company.toUpperCase() && p.company.length > 4) ? p.company.split(' ').map(w => w.length <= 3 ? w : w.charAt(0) + w.slice(1).toLowerCase()).join(' ') : p.company;
-                const fleet = p.fleet && p.fleet !== 'unknown' ? p.fleet : '';
-                const equipment = [p.manufacturer, p.model].filter(Boolean).join(' ').trim();
-                const hasContact = phone || email || p.website;
-                const profileSlug = slugify(`${p.company}-${p.city}-${p.state}`);
-
-                return `
-                    <div class="pilot-card ${p.verified ? 'verified' : ''}" id="${cardId}" data-expanded="false">
-                        <button type="button" class="pilot-card-header" onclick="toggleCard('${cardId}')" aria-expanded="false">
-                            <div class="pilot-card-main">
-                                <div class="pilot-header">
-                                    <div class="pilot-name">${sanitize(niceCompany)}</div>
-                                    ${p.verified ? '<span class="verified-badge">⭐ VERIFIED</span>' : ''}
-                                </div>
-                                <div class="pilot-location">
-                                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
-                                    ${sanitize(niceCity)}, ${sanitize(p.state)}
-                                </div>
-                                ${services.length ? `<div class="pilot-services">${services.slice(0, 3).map(s => `<span class="service-tag">${sanitize(s)}</span>`).join('')}</div>` : ''}
-                            </div>
-                            <svg class="card-chevron" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
-                        </button>
-                        <div class="pilot-card-body">
-                            ${equipment || fleet ? `<div class="pilot-detail-row"><span class="detail-label">Equipment</span><span class="detail-val">${sanitize(equipment) || '—'}${fleet ? ` <span class="fleet-badge">${sanitize(fleet)} drone${fleet === '1' ? '' : 's'}</span>` : ''}</span></div>` : ''}
-                            ${services.length > 3 ? `<div class="pilot-detail-row"><span class="detail-label">All services</span><span class="detail-val">${services.map(s => sanitize(s)).join(', ')}</span></div>` : ''}
-                            ${p.verified ? `
-                                ${phone ? `<div class="pilot-detail-row"><span class="detail-label">Phone</span><span class="detail-val"><a href="tel:${sanitize(phone).replace(/[^0-9+]/g,'')}">${sanitize(phone)}</a></span></div>` : ''}
-                                ${email ? `<div class="pilot-detail-row"><span class="detail-label">Email</span><span class="detail-val"><a href="mailto:${sanitize(email)}">${sanitize(email)}</a></span></div>` : ''}
-                                ${p.website ? `<div class="pilot-detail-row"><span class="detail-label">Website</span><span class="detail-val"><a href="https://${sanitize(p.website)}" target="_blank" rel="noopener">${sanitize(p.website)} ↗</a></span></div>` : ''}
-                                <a href="/verified-partners.html" class="verified-link">View on Verified Partners page →</a>
-                            ` : (hasContact ? `
-                                <div class="reveal-row">
-                                    ${phone ? `<button type="button" class="btn-reveal" onclick="revealContact(this, '${p.phoneEncoded || btoa(phone)}', 'phone')">📞 Show Number</button>` : ''}
-                                    ${email ? `<button type="button" class="btn-reveal" onclick="revealContact(this, '${p.emailEncoded || btoa(email)}', 'email')">✉ Show Email</button>` : ''}
-                                    ${p.website ? `<a href="https://${sanitize(p.website)}" target="_blank" rel="noopener" class="btn-website">🌐 Visit Site</a>` : ''}
-                                </div>
-                                <div class="claim-prompt">Run this business? <a href="/verify.html">Get Verified for $149/yr →</a></div>
-                            ` : `
-                                <div class="claim-prompt-block">
-                                    <strong>Run this business?</strong>
-                                    <p>Get Verified to display your services, equipment, phone, email, and website — and earn the ⭐ Verified badge with top placement.</p>
-                                    <a href="/verify.html" class="claim-cta">Get Verified — $149/yr →</a>
-                                </div>
-                            `)}
-                            <a href="/pilots/${profileSlug}.html" class="profile-link">View Full Profile →</a>
-                        </div>
-                    </div>`;
-            }).join('');
-
+            container.innerHTML = shown.slice(start, start + CONFIG.PER_PAGE).map((p, i) => card(p, start + i)).join('');
             renderPagination();
         }
-        
         function renderPagination() {
-            const totalPages = Math.ceil(filteredPilots.length / CONFIG.PER_PAGE);
-            if (totalPages <= 1) { document.getElementById('pagination').innerHTML = ''; return; }
-            
-            let html = '';
-            html += `<button class="page-btn" ${currentPage === 1 ? 'disabled' : ''} onclick="goToPage(${currentPage - 1})">← Prev</button>`;
-            
-            const maxVisible = 5;
-            let start = Math.max(1, currentPage - Math.floor(maxVisible / 2));
-            let end = Math.min(totalPages, start + maxVisible - 1);
-            if (end - start < maxVisible - 1) start = Math.max(1, end - maxVisible + 1);
-            
-            if (start > 1) { html += `<button class="page-btn" onclick="goToPage(1)">1</button>`; if (start > 2) html += `<span style="padding:10px">...</span>`; }
-            for (let i = start; i <= end; i++) { html += `<button class="page-btn ${i === currentPage ? 'active' : ''}" onclick="goToPage(${i})">${i}</button>`; }
-            if (end < totalPages) { if (end < totalPages - 1) html += `<span style="padding:10px">...</span>`; html += `<button class="page-btn" onclick="goToPage(${totalPages})">${totalPages}</button>`; }
-            
-            html += `<button class="page-btn" ${currentPage === totalPages ? 'disabled' : ''} onclick="goToPage(${currentPage + 1})">Next →</button>`;
-            document.getElementById('pagination').innerHTML = html;
+            const total = Math.ceil(shown.length / CONFIG.PER_PAGE);
+            if (total <= 1) { $('pagination').innerHTML = ''; return; }
+            const btn = (pg, label, extra = '') => `<button type="button" class="page-btn ${extra}" data-page="${pg}" ${extra === 'disabled' ? 'disabled' : ''}>${label}</button>`;
+            let html = btn(currentPage - 1, '← Prev', currentPage === 1 ? 'disabled' : '');
+            let s = Math.max(1, currentPage - 2), e = Math.min(total, s + 4);
+            s = Math.max(1, e - 4);
+            if (s > 1) { html += btn(1, '1'); if (s > 2) html += '<span style="padding:10px">...</span>'; }
+            for (let i = s; i <= e; i++) html += btn(i, i, i === currentPage ? 'active' : '');
+            if (e < total) { if (e < total - 1) html += '<span style="padding:10px">...</span>'; html += btn(total, total); }
+            html += btn(currentPage + 1, 'Next →', currentPage === total ? 'disabled' : '');
+            $('pagination').innerHTML = html;
         }
-        
-        function goToPage(page) {
-            currentPage = page;
-            renderPilots();
-            window.scrollTo({ top: 0, behavior: 'smooth' });
+        async function nearMe() {
+            const b = $('nearMeBtn');
+            b.disabled = true; b.textContent = 'Locating...';
+            try { userLoc = await UDM.locate(); $('sortSelect').value = 'distance'; applyFilters(); b.textContent = 'Sorted by distance'; }
+            catch (e) { alert(e.message); b.textContent = 'Near me'; }
+            b.disabled = false;
         }
-        
-        function parseUrlParams() {
-            const params = new URLSearchParams(window.location.search);
-            if (params.get('search')) document.getElementById('searchFilter').value = params.get('search');
-            if (params.get('state')) document.getElementById('stateFilter').value = params.get('state');
-            if (params.get('service')) document.getElementById('serviceFilter').value = params.get('service');
-            if (params.get('verified') === 'true') document.getElementById('verifiedFilter').checked = true;
+        function populate() {
+            const counts = {};
+            all.forEach(p => { counts[p.st] = (counts[p.st] || 0) + 1; });
+            const ss = $('stateFilter');
+            Object.keys(counts).sort((a, b) => (UDM.STATE_NAMES[a] || a).localeCompare(UDM.STATE_NAMES[b] || b)).forEach(st => ss.add(new Option(`${UDM.STATE_NAMES[st] || st} (${counts[st]})`, st)));
+            UDM.makers(all).forEach(m => $('makerFilter').add(new Option(m, m)));
+            const u = new URLSearchParams(location.search);
+            $('searchFilter').value = u.get('q') || u.get('search') || '';
+            if (u.get('state')) $('stateFilter').value = u.get('state').toUpperCase();
+            if (u.get('service')) $('serviceFilter').value = u.get('service');
+            if (u.get('maker')) $('makerFilter').value = u.get('maker');
+            $('contactFilter').checked = u.get('contact') === '1';
         }
-        
         function setupEventListeners() {
-            let debounce;
-            document.getElementById('searchFilter').addEventListener('input', () => { clearTimeout(debounce); debounce = setTimeout(applyFilters, 300); });
-            document.getElementById('stateFilter').addEventListener('change', applyFilters);
-            document.getElementById('serviceFilter').addEventListener('change', applyFilters);
-            document.getElementById('verifiedFilter').addEventListener('change', applyFilters);
-            document.getElementById('sortSelect').addEventListener('change', () => { sortPilots(); renderPilots(); });
-            
-            document.getElementById('cookieAccept').addEventListener('click', () => CookieConsent.setConsent(true));
-            document.getElementById('cookieDecline').addEventListener('click', () => CookieConsent.setConsent(false));
+            let t;
+            $('searchFilter').addEventListener('input', () => { clearTimeout(t); t = setTimeout(applyFilters, 250); });
+            ['stateFilter', 'serviceFilter', 'makerFilter', 'contactFilter'].forEach(id => $(id).addEventListener('change', () => applyFilters()));
+            $('sortSelect').addEventListener('change', () => { if ($('sortSelect').value === 'distance' && !userLoc) return nearMe(); applyFilters(); });
+            $('nearMeBtn').addEventListener('click', nearMe);
+            $('resetBtn').addEventListener('click', resetFilters);
+            $('pagination').addEventListener('click', e => { const b = e.target.closest('[data-page]'); if (b && !b.disabled) { currentPage = +b.dataset.page; renderPilots(); window.scrollTo({ top: 0, behavior: 'smooth' }); } });
+            $('pilotsContainer').addEventListener('click', e => {
+                const b = e.target.closest('.pilot-card-header'); if (!b) return;
+                const c = document.getElementById(b.dataset.card), open = c.getAttribute('data-expanded') === 'true';
+                c.setAttribute('data-expanded', open ? 'false' : 'true'); b.setAttribute('aria-expanded', open ? 'false' : 'true');
+            });
+            $('cookieAccept').addEventListener('click', () => CookieConsent.setConsent(true));
+            $('cookieDecline').addEventListener('click', () => CookieConsent.setConsent(false));
         }
-        
         async function init() {
             CookieConsent.init();
             MobileNav.init();
-            populateStateFilter();
-            parseUrlParams();
             setupEventListeners();
-            
             try {
-                const res = await fetch(`pilots.json?v=${CONFIG.PILOTS_VERSION}`);
-                const raw = await res.json();
-                allPilots = (Array.isArray(raw) ? raw : (raw.pilots || [])).map(transformPilot);
-                filteredPilots = [...allPilots];
+                const d = await UDM.load();
+                all = d.rows;
+                populate();
+                $('dataUpdated').textContent = 'Data updated ' + UDM.niceDate(d.updated) + '.';
                 applyFilters();
             } catch (err) {
                 console.error('Error:', err);
-                document.getElementById('pilotsContainer').innerHTML = '<div class="no-results" style="grid-column:1/-1"><h3>Error loading pilots</h3><p>Please try refreshing the page.</p></div>';
+                $('pilotsContainer').innerHTML = '<div class="no-results" style="grid-column:1/-1"><h3>Could not load listings</h3><p>Please refresh the page.</p></div>';
             }
         }
-
-        if (document.readyState === 'loading') {
-            document.addEventListener('DOMContentLoaded', init);
-        } else {
-            init();
-        }
-    
-        function toggleCard(cardId) {
-            const card = document.getElementById(cardId);
-            if (!card) return;
-            const isOpen = card.getAttribute('data-expanded') === 'true';
-            card.setAttribute('data-expanded', isOpen ? 'false' : 'true');
-            const btn = card.querySelector('.pilot-card-header');
-            if (btn) btn.setAttribute('aria-expanded', isOpen ? 'false' : 'true');
-        }
-        function revealContact(btn, encoded, kind) {
-            try {
-                const decoded = atob(encoded);
-                const span = document.createElement('span');
-                span.className = 'revealed-contact';
-                if (kind === 'phone') {
-                    const a = document.createElement('a');
-                    a.href = 'tel:' + decoded.replace(/[^0-9+]/g, '');
-                    a.textContent = '📞 ' + decoded;
-                    span.appendChild(a);
-                } else {
-                    const a = document.createElement('a');
-                    a.href = 'mailto:' + decoded;
-                    a.textContent = '✉ ' + decoded;
-                    span.appendChild(a);
-                }
-                btn.replaceWith(span);
-            } catch (e) {
-                btn.textContent = 'Error decoding';
-            }
-        }
+        if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
 
 </script>
 </body>

@@ -1,0 +1,50 @@
+name: Refresh data
+
+# Monthly refresh of the listings: FAA aircraft registry, public drone directories, then the site files.
+# Manual only for now. Proposed schedule (needs Sig's OK): the 3rd of each month, 09:17 UTC.
+#   schedule:
+#     - cron: '17 9 3 * *'
+on:
+  workflow_dispatch:
+    inputs:
+      directories:
+        description: 'Also collect from the public drone directories'
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-data
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Read the FAA aircraft registry
+        run: node tools/faa-registry.js
+      - name: Collect public directory listings
+        if: ${{ inputs.directories }}
+        # A failed or short source keeps its last good rows; the step itself should not stop the refresh.
+        run: node tools/collect-directories.js || echo "::warning::directory collector failed; last good rows kept"
+      - name: Merge and write site data (refuses a short read)
+        run: node tools/build-data.js
+      - name: Build state pages and sitemap
+        run: node tools/build-pages.js
+      - name: Tests
+        run: node --test tools/test/*.test.js
+      - name: Commit
+        run: |
+          git config user.name dnilgis
+          git config user.email dnilgis@users.noreply.github.com
+          git add -A data _store states sitemap.xml about.html
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git commit -m "Refresh listings $(date -u +%Y-%m-%d)"
+          git push
